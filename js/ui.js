@@ -11,72 +11,72 @@
   // ---------------------------------------------------------------------------
   const LIFT_META = {
     magic_carpet: {
-      name: "Covered Magic Carpet Conveyor",
-      shortName: "Magic Carpet",
-      badge: "Surface Conveyor",
+      name: "Cinta mágica cubierta",
+      shortName: "Cinta mágica",
+      badge: "Cinta de superficie",
       minLen: 2,
       iconCandidates: ["magic_carpet_base_ns_f0", "magic_carpet_mid_ns", "magic_carpet_base_ew_f0"],
     },
     rope_tow: {
-      name: "Beginner Surface Rope Tow",
-      shortName: "Rope Tow",
-      badge: "Surface Lift",
+      name: "Telesquí de cuerda principiante",
+      shortName: "Cuerda",
+      badge: "Remonte superficie",
       minLen: 3,
       iconCandidates: ["rope_tow_base_f0", "rope_tow_top_f0"],
     },
     tbar_lift: {
-      name: "Glacier Bowl Surface T-Bar",
-      shortName: "T-Bar Lift",
-      badge: "Surface T-Bar",
+      name: "Telesquí de percha glaciar",
+      shortName: "Percha T-Bar",
+      badge: "Percha de superficie",
       minLen: 3,
       iconCandidates: ["tbar_base_ns_f0", "tbar_pylon_ns", "tbar_base_ew_f0"],
     },
     classic_2chair: {
-      name: "Heritage Double Chairlift",
-      shortName: "2-Chair",
-      badge: "Aerial Chairlift",
+      name: "Telesilla doble clásico",
+      shortName: "Telesilla 2",
+      badge: "Telesilla aéreo",
       minLen: 3,
       iconCandidates: ["classic_2chair_base_ns_f0", "lift_pylon_ns", "classic_2chair_base_ew_f0"],
     },
     chairlift: {
-      name: "Detachable Quad Chairlift",
-      shortName: "Quad Chair",
-      badge: "Aerial Chairlift",
+      name: "Telesilla cuádruple desembragable",
+      shortName: "Telesilla 4",
+      badge: "Telesilla aéreo",
       minLen: 3,
       iconCandidates: ["chairlift_base_ns_f0", "lift_pylon_ns", "chairlift_base_ew_f0"],
     },
     bubble_6chair: {
-      name: "Express 6-Pack Bubble Chair",
-      shortName: "6-Bubble",
-      badge: "Heated Bubble Lift",
+      name: "Telesilla exprés 6 plazas burbuja",
+      shortName: "Burbuja 6",
+      badge: "Burbuja calefactada",
       minLen: 3,
       iconCandidates: ["bubble_6chair_base_ns_f0", "lift_pylon_ns", "bubble_6chair_base_ew_f0"],
     },
     egg_gondola: {
-      name: "Retro 4-Person Egg Gondola",
-      shortName: "Egg Gondola",
-      badge: "Aerial Gondola",
+      name: "Telecabina retro huevo 4 plazas",
+      shortName: "Cabina huevo",
+      badge: "Telecabina aéreo",
       minLen: 4,
       iconCandidates: ["egg_gondola_base_ns_f0", "gondola_pylon_ns", "egg_gondola_base_ew_f0"],
     },
     gondola: {
-      name: "Red Summit Express Gondola",
-      shortName: "Red Gondola",
-      badge: "Aerial Gondola",
+      name: "Telecabina rojo exprés cumbre",
+      shortName: "Telecabina rojo",
+      badge: "Telecabina aéreo",
       minLen: 4,
       iconCandidates: ["gondola_base_ns_f0", "gondola_pylon_ns", "gondola_base_ew_f0"],
     },
     tramway_3s: {
-      name: "Swiss 3S Panoramic Tramway",
-      shortName: "3S Tramway",
-      badge: "3S Tri-Cable Tram",
+      name: "Teleférico panorámico suizo 3S",
+      shortName: "Teleférico 3S",
+      badge: "Teleférico tricable",
       minLen: 4,
       iconCandidates: ["tramway_3s_base_ns_f0", "tramway_pylon_ns", "tramway_3s_base_ew_f0"],
     },
     cliff_funicular: {
-      name: "Stepped Cliff Cog Funicular",
+      name: "Funicular cremallera de acantilado",
       shortName: "Funicular",
-      badge: "Inclined Rail Lift",
+      badge: "Tren inclinado",
       minLen: 3,
       iconCandidates: ["funicular_base_ns_f0", "funicular_track_ns", "funicular_base_ew_f0"],
     },
@@ -91,21 +91,21 @@
     // =========================================================================
     {
       id: "sculpt",
-      label: "Sculpt & Snow",
+      label: "Terreno y nieve",
       subFilters: [
-        { id: "all", label: "All" },
-        { id: "brushes", label: "Brushes" },
-        { id: "snow", label: "Snow & Ice" },
-        { id: "paving", label: "Village Paving" },
-        { id: "water", label: "Water" },
+        { id: "all", label: "Todo" },
+        { id: "brushes", label: "Pinceles" },
+        { id: "snow", label: "Nieve y hielo" },
+        { id: "paving", label: "Pavimento" },
+        { id: "water", label: "Agua" },
       ],
       items: [
         // 11 Sculpt Brushes & Hero Landform Stamps (`sub: "brushes"`)
         {
           id: "sculpt_matterhorn_peak",
           sub: "brushes",
-          name: "Matterhorn Pyramid Horn (3x3)",
-          shortLabel: "Horn Peak",
+          name: "Pico piramidal Cervino (3x3)",
+          shortLabel: "Pico aguja",
           cost: 85,
           kind: "sculpt",
           sculptMode: "sculpt_matterhorn_peak",
@@ -119,13 +119,13 @@
           ],
           badgeText: "3x3▲",
           badgeColor: "#e6b968",
-          desc: "One-click 3×3 alpine horn stamp raising a dramatic pyramidal summit peak with granite scree flanks!",
+          desc: "Sello alpino 3×3 de un clic que eleva un pico piramidal con laderas de granito.",
         },
         {
           id: "sculpt_glacial_bowl",
           sub: "brushes",
-          name: "Glacial Ski Cirque Bowl (5x5)",
-          shortLabel: "Glacial Bowl",
+          name: "Circo glaciar de esquí (5x5)",
+          shortLabel: "Circo glaciar",
           cost: 95,
           kind: "sculpt",
           sculptMode: "sculpt_glacial_bowl",
@@ -139,13 +139,13 @@
           ],
           badgeText: "5x5∪",
           badgeColor: "#6cc4f8",
-          desc: "Carves a sweeping 5×5 U-shaped concave ski amphitheater framed by sheltered side ridges!",
+          desc: "Esculpe un amplio anfiteatro cóncavo 5×5 flanqueado por crestas resguardadas.",
         },
         {
           id: "sculpt_cliff_balcony",
           sub: "brushes",
-          name: "Walled Cliff Overlook Terrace (2x2)",
-          shortLabel: "Cliff Terrace",
+          name: "Terraza mirador amurallada (2x2)",
+          shortLabel: "Terraza",
           cost: 70,
           kind: "sculpt",
           sculptMode: "sculpt_cliff_balcony",
@@ -159,13 +159,13 @@
           ],
           badgeText: "2x2=",
           badgeColor: "#7ad99b",
-          desc: "Grades a 2×2 cliffside sun-terrace paved in Star Mosaic and auto-lines downhill drops with stone walls!",
+          desc: "Nivela un mirador 2×2 pavimentado con mosaico estelar y muros de piedra automáticos.",
         },
         {
           id: "sculpt_raise",
           sub: "brushes",
-          name: "Raise Mountain (+1 · 1x1)",
-          shortLabel: "Raise +1",
+          name: "Elevar montaña (+1 · 1x1)",
+          shortLabel: "Elevar +1",
           cost: 20,
           kind: "sculpt",
           sculptMode: "raise",
@@ -175,13 +175,13 @@
           spriteCandidates: ["untouched_powder_lv2_v0", "untouched_powder_lv1_v0"],
           badgeText: "+1",
           badgeColor: "#7ad99b",
-          desc: "Click or drag to raise single mountain cells up toward Summit Lv 4 granite cliffs.",
+          desc: "Haz clic o arrastra para elevar celdas hacia los riscos de granito de nivel 4.",
         },
         {
           id: "sculpt_lower",
           sub: "brushes",
-          name: "Carve Bowl (-1 · 1x1)",
-          shortLabel: "Lower -1",
+          name: "Excavar cuenca (-1 · 1x1)",
+          shortLabel: "Bajar -1",
           cost: 20,
           kind: "sculpt",
           sculptMode: "lower",
@@ -191,13 +191,13 @@
           spriteCandidates: ["groomed_piste_lv0_v0", "untouched_powder_lv0_v0"],
           badgeText: "-1",
           badgeColor: "#f2a65a",
-          desc: "Lower single mountain cells down toward Valley Lv 0 to carve ski bowls and creek beds.",
+          desc: "Rebaja celdas hacia el valle (nivel 0) para crear cuencas y cauces de arroyos.",
         },
         {
           id: "sculpt_level",
           sub: "brushes",
-          name: "Level Terrace (1x1)",
-          shortLabel: "Terrace",
+          name: "Nivelar terraza (1x1)",
+          shortLabel: "Nivelar",
           cost: 25,
           kind: "sculpt",
           sculptMode: "level",
@@ -207,13 +207,13 @@
           spriteCandidates: ["alpine_cobble_lv1_v0", "alpine_cobble_lv0_v0"],
           badgeText: "=",
           badgeColor: "#e6b968",
-          desc: "Drag across slopes to grade a crisp flat terrace for lift stations, chalets, or shops.",
+          desc: "Arrastra por las laderas para crear una terraza plana para estaciones, chalets o tiendas.",
         },
         {
           id: "sculpt_raise_3x3",
           sub: "brushes",
-          name: "Raise Alpine Massif (3x3)",
-          shortLabel: "3x3 Massif",
+          name: "Elevar macizo alpino (3x3)",
+          shortLabel: "Macizo 3x3",
           cost: 45,
           kind: "sculpt",
           sculptMode: "raise_3x3",
@@ -224,13 +224,13 @@
           spriteCandidates: ["untouched_powder_lv3_v0", "untouched_powder_lv2_v0"],
           badgeText: "3x3+",
           badgeColor: "#7ad99b",
-          desc: "Sculpt sweeping 3x3 mountain peaks and summit ridges in a single stroke.",
+          desc: "Esculpe amplias cumbres 3x3 y crestas montañosas de un solo trazo.",
         },
         {
           id: "sculpt_lower_3x3",
           sub: "brushes",
-          name: "Carve Glacial Cirque (3x3)",
-          shortLabel: "3x3 Cirque",
+          name: "Excavar circo glaciar (3x3)",
+          shortLabel: "Circo 3x3",
           cost: 45,
           kind: "sculpt",
           sculptMode: "lower_3x3",
@@ -241,13 +241,13 @@
           spriteCandidates: ["glacier_ice_lv1_v0", "untouched_powder_lv0_v0"],
           badgeText: "3x3-",
           badgeColor: "#f2a65a",
-          desc: "Excavate broad 3x3 alpine amphitheaters, glacier bowls, and valley lake basins.",
+          desc: "Excava anfiteatros alpinos 3x3, cuencas glaciares y lechos para lagos de valle.",
         },
         {
           id: "sculpt_level_3x3",
           sub: "brushes",
-          name: "Grade Village Plateau (3x3)",
-          shortLabel: "3x3 Plateau",
+          name: "Explanada de pueblo (3x3)",
+          shortLabel: "Explanada",
           cost: 50,
           kind: "sculpt",
           sculptMode: "level_3x3",
@@ -258,13 +258,13 @@
           spriteCandidates: ["red_brick_lv1_v0", "alpine_cobble_lv1_v0"],
           badgeText: "3x3=",
           badgeColor: "#e6b968",
-          desc: "Flatten a 3x3 terrace at the clicked elevation — ideal for 2x2 Grand Hotels & Spas!",
+          desc: "Aplana una terraza 3x3 a la altura elegida: ideal para hoteles y spas 2x2.",
         },
         {
           id: "sculpt_smooth",
           sub: "brushes",
-          name: "Smooth Skiable Grade (3x3)",
-          shortLabel: "Smooth",
+          name: "Suavizar pendiente esquiable (3x3)",
+          shortLabel: "Suavizar",
           cost: 30,
           kind: "sculpt",
           sculptMode: "smooth",
@@ -275,13 +275,13 @@
           spriteCandidates: ["groomed_piste_slope_1100_lv1", "groomed_piste_lv1_v0"],
           badgeText: "~",
           badgeColor: "#6cc4f8",
-          desc: "Blends sharp ledges toward neighbor elevations to create continuous skiable ramps.",
+          desc: "Fundirá desniveles bruscos con sus vecinos para crear rampas continuas esquiables.",
         },
         {
           id: "sculpt_corridor",
           sub: "brushes",
-          name: "2x2 Piste Trail Cutter",
-          shortLabel: "Trail Cut",
+          name: "Desbrozadora de pista 2x2",
+          shortLabel: "Abrir pista",
           cost: 40,
           kind: "sculpt",
           sculptMode: "corridor",
@@ -292,113 +292,113 @@
           spriteCandidates: ["groomed_piste_lv2_v0", "groomed_piste_lv1_v0"],
           badgeText: "2x2",
           badgeColor: "#6cc4f8",
-          desc: "Clears dense trees/boulders in a 2x2 swath and grooms fresh corduroy ski piste!",
+          desc: "Despeja árboles y rocas en una franja 2x2 y pisa una pista de pana recién hecha.",
         },
 
         // 8 Mountain Snow & Ice Surfaces (`sub: "snow"`)
         {
           id: "untouched_powder",
           sub: "snow",
-          name: "Deep Backcountry Powder",
-          shortLabel: "Powder",
+          name: "Nieve polvo virgen",
+          shortLabel: "Nieve polvo",
           cost: 10,
           kind: "surface",
           surfaceId: "untouched_powder",
           dragPaint: true,
           spriteCandidates: ["untouched_powder_lv1_v0", "untouched_powder_lv0_v0"],
-          desc: "Sparkling untouched alpine powder snow casting scalloped drifts onto village stone.",
+          desc: "Brillante nieve polvo alpina virgen con suaves ventisqueros sobre la piedra del pueblo.",
         },
         {
           id: "groomed_piste",
           sub: "snow",
-          name: "Groomed Corduroy Piste",
-          shortLabel: "Corduroy",
+          name: "Pista pisada de pana",
+          shortLabel: "Pista pana",
           cost: 20,
           kind: "surface",
           surfaceId: "groomed_piste",
           dragPaint: true,
           spriteCandidates: ["groomed_piste_lv1_v0", "groomed_piste_lv0_v0"],
-          desc: "Fast machine-ribbed corduroy ski run — connect from lift tops down to base lodges!",
+          desc: "Rápida pista acanalada por máquina: une las cimas de remontes con el refugio base.",
         },
         {
           id: "mogul_chute",
           sub: "snow",
-          name: "Black-Diamond Mogul Chute",
-          shortLabel: "Moguls",
+          name: "Canal de baches negra",
+          shortLabel: "Baches",
           cost: 25,
           kind: "surface",
           surfaceId: "mogul_chute",
           dragPaint: true,
           spriteCandidates: ["mogul_chute_lv2_v0", "mogul_chute_lv1_v0", "mogul_chute_lv0_v0"],
-          desc: "Bumpy sculpted mogul cushions on steep chutes for expert skiers.",
+          desc: "Montículos esculpidos en canales empinados para esquiadores expertos.",
         },
         {
           id: "glacier_ice",
           sub: "snow",
-          name: "Blue Alpine Glacier Sheet",
-          shortLabel: "Glacier Ice",
+          name: "Hielo glaciar azul alpino",
+          shortLabel: "Glaciar",
           cost: 28,
           kind: "surface",
           surfaceId: "glacier_ice",
           dragPaint: true,
           spriteCandidates: ["glacier_ice_lv3_v0", "glacier_ice_lv2_v0", "glacier_ice_lv0_v0"],
-          desc: "Luminous high-altitude cyan glacier ice with natural crystalline stress seams.",
+          desc: "Luminoso hielo cian de gran altitud con vetas cristalinas naturales.",
         },
         {
           id: "wind_hardpack",
           sub: "snow",
-          name: "Wind-Scoured Ridge Hardpack",
-          shortLabel: "Hardpack",
+          name: "Nieve dura de cresta",
+          shortLabel: "Nieve dura",
           cost: 18,
           kind: "surface",
           surfaceId: "wind_hardpack",
           dragPaint: true,
           spriteCandidates: ["wind_hardpack_lv2_v0", "wind_hardpack_lv1_v0", "wind_hardpack_lv0_v0"],
-          desc: "Crisp wind-rippled sastrugi snowpack along exposed upper ridges and race courses.",
+          desc: "Nieve compacta ondulada por el viento en crestas altas y trazados de carrera.",
         },
         {
           id: "spring_slush",
           sub: "snow",
-          name: "Sun-Warmed Corn Snow",
-          shortLabel: "Corn Snow",
+          name: "Nieve primavera soleada",
+          shortLabel: "Primavera",
           cost: 16,
           kind: "surface",
           surfaceId: "spring_slush",
           dragPaint: true,
           spriteCandidates: ["spring_slush_lv1_v0", "spring_slush_lv0_v0"],
-          desc: "Soft sun-kissed lower-valley spring snow for relaxed afternoon cruisers.",
+          desc: "Nieve suave templada por el sol en el valle para bajadas tranquilas por la tarde.",
         },
         {
           id: "tubing_chute",
           sub: "snow",
-          name: "Banked Snow-Tubing Lanes",
-          shortLabel: "Tubing Lane",
+          name: "Carriles de snow-tubing",
+          shortLabel: "Tubing",
           cost: 30,
           kind: "surface",
           surfaceId: "tubing_chute",
           dragPaint: true,
           spriteCandidates: ["tubing_chute_lv1_v0", "tubing_chute_lv0_v0"],
-          desc: "Twin sculpted U-channel snow chutes where inflatable snow-tubers spin downhill!",
+          desc: "Doble canal en U esculpido donde los flotadores giran cuesta abajo.",
         },
         {
           id: "nordic_track",
           sub: "snow",
-          name: "Nordic XC Classic Track",
-          shortLabel: "XC Track",
+          name: "Pista clásica de fondo",
+          shortLabel: "Fondo XC",
           cost: 22,
           kind: "surface",
           surfaceId: "nordic_track",
           dragPaint: true,
           spriteCandidates: ["nordic_track_lv1_v0", "nordic_track_lv0_v0"],
-          desc: "Machine-set parallel cross-country ski grooves winding through quiet pine glades.",
+          desc: "Huellas paralelas de esquí de fondo entre tranquilos claros de pinos.",
         },
 
         // 9 Village Paving, Festival Mosaic & Rock Surfaces (`sub: "paving"`)
         {
           id: "festive_mosaic_cobble",
           sub: "paving",
-          name: "Star-of-Zermatt Mosaic Plaza",
-          shortLabel: "Star Mosaic",
+          name: "Plaza mosaico Estrella de Zermatt",
+          shortLabel: "Mosaico",
           cost: 38,
           kind: "surface",
           surfaceId: "festive_mosaic_cobble",
@@ -408,13 +408,13 @@
             "festive_mosaic_cobble_lv1_v0",
             "alpine_cobble_lv0_v0",
           ],
-          desc: "Heated bicolored porphyry & compass-star stone mosaic for Winter Festival plazas.",
+          desc: "Mosaico calefactado de pórfido bicolor con rosa de los vientos para plazas festivas.",
         },
         {
           id: "crystal_ice_promenade",
           sub: "paving",
-          name: "Luminous Crystal Ice Promenade",
-          shortLabel: "Ice Walk",
+          name: "Paseo luminoso de hielo cristalino",
+          shortLabel: "Paseo hielo",
           cost: 42,
           kind: "surface",
           surfaceId: "crystal_ice_promenade",
@@ -424,99 +424,99 @@
             "crystal_ice_promenade_lv1_v0",
             "glacier_ice_lv0_v0",
           ],
-          desc: "Translucent frost-blue glacier block promenade glowing softly beside Ice Palaces & rinks.",
+          desc: "Paseo translúcido de bloques de hielo glaciar que brilla junto a pistas y palacios.",
         },
         {
           id: "alpine_cobble",
           sub: "paving",
-          name: "Heated European Cobblestone",
-          shortLabel: "Cobble",
+          name: "Adoquín europeo calefactado",
+          shortLabel: "Adoquín",
           cost: 30,
           kind: "surface",
           surfaceId: "alpine_cobble",
           dragPaint: true,
           spriteCandidates: ["alpine_cobble_lv0_v0", "alpine_cobble_lv1_v0"],
-          desc: "Snow-melted grey porphyry cobblestone streets for village shoppers & horse sleighs.",
+          desc: "Calles de pórfido gris sin nieve para paseantes y trineos de caballos.",
         },
         {
           id: "red_brick",
           sub: "paving",
-          name: "Herringbone Market Brick",
-          shortLabel: "Red Brick",
+          name: "Ladrillo en espiga de mercado",
+          shortLabel: "Ladrillo",
           cost: 32,
           kind: "surface",
           surfaceId: "red_brick",
           dragPaint: true,
           spriteCandidates: ["red_brick_lv0_v0", "red_brick_lv1_v0"],
-          desc: "Warm terracotta herringbone brick paving for festive Christmas Market squares.",
+          desc: "Cálido pavimento terracota en espiga para plazas de mercado navideño.",
         },
         {
           id: "packed_snow_path",
           sub: "paving",
-          name: "Boot-Packed Village Snow Lane",
-          shortLabel: "Snow Path",
+          name: "Camino de nieve pisada",
+          shortLabel: "Senda nieve",
           cost: 18,
           kind: "surface",
           surfaceId: "packed_snow_path",
           dragPaint: true,
           spriteCandidates: ["packed_snow_path_lv0_v0", "packed_snow_path_lv1_v0"],
-          desc: "Cozy compacted snow footpath for sled-pulling families, dog walkers & skiers.",
+          desc: "Acogedora senda compactada para familias con trineo, perros y esquiadores.",
         },
         {
           id: "timber_deck",
           sub: "paving",
-          name: "Honey-Cedar Sun Terrace Deck",
-          shortLabel: "Cedar Deck",
+          name: "Tarima soleada de cedro",
+          shortLabel: "Tarima",
           cost: 34,
           kind: "surface",
           surfaceId: "timber_deck",
           dragPaint: true,
           spriteCandidates: ["timber_deck_lv0_v0", "timber_deck_lv1_v0"],
-          desc: "Warm alpine cedar plank decking for outdoor fondue patios, hot tubs & Schirmbars.",
+          desc: "Cálido entarimado de cedro alpino para patios de fondue, jacuzzis y bares.",
         },
         {
           id: "slate_flagstone",
           sub: "paving",
-          name: "Alpine Slate Ashlar Plaza",
-          shortLabel: "Flagstone",
+          name: "Plaza de losas de pizarra",
+          shortLabel: "Pizarra",
           cost: 32,
           kind: "surface",
           surfaceId: "slate_flagstone",
           dragPaint: true,
           spriteCandidates: ["slate_flagstone_lv0_v0", "slate_flagstone_lv1_v0"],
-          desc: "Dressed dark mountain slate flagstones with crisp frost-limned mortar joints.",
+          desc: "Losas oscuras de pizarra alpina con nítidas juntas escarchadas.",
         },
         {
           id: "asphalt_road",
           sub: "paving",
-          name: "Plowed Resort Shuttle Road",
-          shortLabel: "Shuttle Rd",
+          name: "Carretera despejada de lanzadera",
+          shortLabel: "Carretera",
           cost: 28,
           kind: "surface",
           surfaceId: "asphalt_road",
           dragPaint: true,
           spriteCandidates: ["asphalt_road_lv0_v0", "asphalt_road_lv1_v0"],
-          desc: "Snow-plowed valley tarmac with dashed markings for electric ski-shuttle buses.",
+          desc: "Asfalto del valle limpio de nieve con marcas viales para autobuses eléctricos.",
         },
         {
           id: "alpine_scree",
           sub: "paving",
-          name: "Granite Talus & Scree",
-          shortLabel: "Scree Rock",
+          name: "Pedregal y roca de granito",
+          shortLabel: "Pedregal",
           cost: 15,
           kind: "surface",
           surfaceId: "alpine_scree",
           dragPaint: true,
           spriteCandidates: ["alpine_scree_lv3_v0", "alpine_scree_lv2_v0", "alpine_scree_lv0_v0"],
-          desc: "Exposed rugged granite talus and snow-dusted moraine rock along high ridges.",
+          desc: "Roca granítica expuesta y morrena espolvoreada de nieve en las crestas altas.",
         },
 
         // 4 Water, Creek, Waterfalls & Crevasses (`sub: "water"`)
         {
           id: "meltwater_brook",
           sub: "water",
-          name: "Rushing Creek & Waterfall",
-          shortLabel: "Waterfall",
+          name: "Arroyo bravo y cascada",
+          shortLabel: "Cascada",
           cost: 40,
           kind: "water",
           waterId: "meltwater_brook",
@@ -526,43 +526,43 @@
             "meltwater_brook_lv1_f0",
             "meltwater_brook_lv0_f0",
           ],
-          desc: "Unfrozen cerulean mountain stream — paint across 1100/1001 slopes for churning waterfalls!",
+          desc: "Arroyo alpino cerúleo: ¡pinta sobre pendientes 1100/1001 para crear cascadas!",
         },
         {
           id: "frozen_lake",
           sub: "water",
-          name: "Frozen Skating & Hockey Lake",
-          shortLabel: "Ice Lake",
+          name: "Lago helado de patinaje y hockey",
+          shortLabel: "Lago helado",
           cost: 35,
           kind: "water",
           waterId: "frozen_lake",
           dragPaint: true,
           spriteCandidates: ["frozen_lake_lv0_f0", "frozen_lake_lv1_f0"],
-          desc: "Mirror glacier ice lagoon for figure skaters, pond hockey & icefalls on slopes.",
+          desc: "Laguna glaciar espejo para patinaje artístico, hockey y cascadas de hielo.",
         },
         {
           id: "thermal_spring",
           sub: "water",
-          name: "Steaming Mineral Hot Spring",
-          shortLabel: "Hot Spring",
+          name: "Terma mineral humeante",
+          shortLabel: "Terma",
           cost: 55,
           kind: "water",
           waterId: "thermal_spring",
           dragPaint: true,
           spriteCandidates: ["thermal_spring_lv0_f0", "thermal_spring_lv1_f0"],
-          desc: "Turquoise geothermal spring framed by snowy boulders where bathers soak (Lv 0–2).",
+          desc: "Manantial geotermal turquesa entre rocas nevadas donde se relajan los visitantes (Niv. 0–2).",
         },
         {
           id: "glacier_crevasse",
           sub: "water",
-          name: "Deep Blue Glacier Crevasse",
-          shortLabel: "Crevasse",
+          name: "Grieta glaciar azul profunda",
+          shortLabel: "Grieta",
           cost: 45,
           kind: "water",
           waterId: "glacier_crevasse",
           dragPaint: true,
           spriteCandidates: ["glacier_crevasse_lv3_f0", "glacier_crevasse_lv2_f0", "glacier_crevasse_lv0_f0"],
-          desc: "Dramatic cobalt-cyan abyssal glacier fissure across high alpine icefields.",
+          desc: "Dramática fisura glaciar azul cobalto en los altos campos de hielo.",
         },
       ],
     },
@@ -572,140 +572,140 @@
     // =========================================================================
     {
       id: "lifts",
-      label: "Lifts & Transit",
+      label: "Remontes y tránsito",
       subFilters: [
-        { id: "all", label: "All" },
-        { id: "lifts", label: "Lifts & Trams" },
-        { id: "rail", label: "Mountain Rail" },
-        { id: "fleet", label: "Fleet & Bridges" },
+        { id: "all", label: "Todo" },
+        { id: "lifts", label: "Remontes" },
+        { id: "rail", label: "Tren alpino" },
+        { id: "fleet", label: "Flota y puentes" },
       ],
       items: [
         // 10 Drag-to-Build Uphill Lifts + 1 Mid-Mountain Transfer Hub = 11 (`sub: "lifts"`)
         {
           id: "magic_carpet",
           sub: "lifts",
-          name: "Covered Magic Carpet (Drag)",
-          shortLabel: "Carpet",
+          name: "Cinta mágica cubierta (Arrastrar)",
+          shortLabel: "Cinta mágica",
           cost: 280,
           kind: "lift",
           liftType: "magic_carpet",
           isLiftDrag: true,
           spriteCandidates: ["magic_carpet_base_ns_f0", "magic_carpet_mid_ns"],
-          desc: "Plexiglass-covered conveyor tunnel for ski-school ducklings & beginners (drag ≥2 tiles).",
+          desc: "Túnel cubierto de plexiglás para escuela de esquí y principiantes (arrastra ≥2 casillas).",
         },
         {
           id: "rope_tow",
           sub: "lifts",
-          name: "Beginner Rope Tow (Drag)",
-          shortLabel: "Rope Tow",
+          name: "Telesquí de cuerda (Arrastrar)",
+          shortLabel: "Cuerda",
           cost: 360,
           kind: "lift",
           liftType: "rope_tow",
           isLiftDrag: true,
           spriteCandidates: ["rope_tow_base_f0", "rope_tow_top_f0"],
-          desc: "Compact bunny-hill surface rope tow — click Base and drag uphill along N-S or E-W.",
+          desc: "Remonte compacto de cuerda para debutantes: haz clic en la base y arrastra en N-S o E-O.",
         },
         {
           id: "tbar_lift",
           sub: "lifts",
-          name: "Glacier Surface T-Bar (Drag)",
+          name: "Percha glaciar T-Bar (Arrastrar)",
           shortLabel: "T-Bar",
           cost: 520,
           kind: "lift",
           liftType: "tbar_lift",
           isLiftDrag: true,
           spriteCandidates: ["tbar_base_ns_f0", "tbar_pylon_ns"],
-          desc: "Wind-resistant high-glacier T-bar pulling paired skiers smoothly up snow bowls.",
+          desc: "Telesquí de percha resistente al viento que sube parejas suavemente por los circos.",
         },
         {
           id: "classic_2chair",
           sub: "lifts",
-          name: "Heritage Double Chair (Drag)",
-          shortLabel: "2-Chair",
+          name: "Telesilla doble clásico (Arrastrar)",
+          shortLabel: "Telesilla 2",
           cost: 620,
           kind: "lift",
           liftType: "classic_2chair",
           isLiftDrag: true,
           spriteCandidates: ["classic_2chair_base_ns_f0", "lift_pylon_ns"],
-          desc: "Classic fixed-grip timber-station 2-seater chairlift for scenic forest trails.",
+          desc: "Clásico telesilla biplaza de pinza fija y estación de madera para pistas de bosque.",
         },
         {
           id: "chairlift",
           sub: "lifts",
-          name: "Detachable Quad Chair (Drag)",
-          shortLabel: "Quad Chair",
+          name: "Telesilla cuádruple (Arrastrar)",
+          shortLabel: "Telesilla 4",
           cost: 720,
           kind: "lift",
           liftType: "chairlift",
           isLiftDrag: true,
           spriteCandidates: ["chairlift_base_ns_f0", "lift_pylon_ns"],
-          desc: "High-speed alpine 4-pack chairlift — click Base & drag uphill along N-S or E-W.",
+          desc: "Telesilla rápido de 4 plazas: haz clic en la base y arrastra cuesta arriba en N-S o E-O.",
         },
         {
           id: "bubble_6chair",
           sub: "lifts",
-          name: "6-Pack Orange Bubble Chair (Drag)",
-          shortLabel: "6-Bubble",
+          name: "Telesilla burbuja 6 plazas (Arrastrar)",
+          shortLabel: "Burbuja 6",
           cost: 920,
           kind: "lift",
           liftType: "bubble_6chair",
           isLiftDrag: true,
           spriteCandidates: ["bubble_6chair_base_ns_f0", "lift_pylon_ns"],
-          desc: "Heated flagship 6-person chairlift with bright orange weatherproof bubble domes!",
+          desc: "Telesilla insignia calefactado de 6 plazas con cúpula naranja cortavientos.",
         },
         {
           id: "egg_gondola",
           sub: "lifts",
-          name: "Retro 4-Seat Egg Gondola (Drag)",
-          shortLabel: "Egg Gondola",
+          name: "Telecabina huevo 4 plazas (Arrastrar)",
+          shortLabel: "Cabina huevo",
           cost: 1020,
           kind: "lift",
           liftType: "egg_gondola",
           isLiftDrag: true,
           spriteCandidates: ["egg_gondola_base_ns_f0", "gondola_pylon_ns"],
-          desc: "Vintage European rounded egg-cabin gondola linking village plazas to mid-mountain.",
+          desc: "Telecabina europeo vintage con cabinas ovaladas que une el pueblo con media montaña.",
         },
         {
           id: "gondola",
           sub: "lifts",
-          name: "Red Summit Gondola (Drag)",
-          shortLabel: "Red Gondola",
+          name: "Telecabina rojo cumbre (Arrastrar)",
+          shortLabel: "Cabina roja",
           cost: 1150,
           kind: "lift",
           liftType: "gondola",
           isLiftDrag: true,
           spriteCandidates: ["gondola_base_ns_f0", "gondola_pylon_ns"],
-          desc: "Swiss panoramic 8-person crimson cabins soaring from Base Lodge up to Lv 4!",
+          desc: "Cabinas panorámicas suizas carmesí de 8 plazas desde el refugio base hasta nivel 4.",
         },
         {
           id: "tramway_3s",
           sub: "lifts",
-          name: "Swiss 3S Peak Tramway (Drag)",
-          shortLabel: "3S Tram",
+          name: "Teleférico suizo 3S (Arrastrar)",
+          shortLabel: "Telef. 3S",
           cost: 1550,
           kind: "lift",
           liftType: "tramway_3s",
           isLiftDrag: true,
           spriteCandidates: ["tramway_3s_base_ns_f0", "tramway_pylon_ns"],
-          desc: "Monumental tri-cable aerial tramway with wide-span A-frame pylons & 30-guest cabins!",
+          desc: "Monumental teleférico tricable con torres en A y cabinas panorámicas para 30 personas.",
         },
         {
           id: "cliff_funicular",
           sub: "lifts",
-          name: "Stepped Cliff Funicular (Drag)",
+          name: "Funicular de acantilado (Arrastrar)",
           shortLabel: "Funicular",
           cost: 840,
           kind: "lift",
           liftType: "cliff_funicular",
           isLiftDrag: true,
           spriteCandidates: ["funicular_base_ns_f0", "funicular_track_ns"],
-          desc: "Inclined cog-rail funicular climbing steep terraces between village & upper hotels!",
+          desc: "Funicular de cremallera inclinado que sube terrazas empinadas hasta hoteles altos.",
         },
         {
           id: "mid_transfer_station",
           sub: "lifts",
-          name: "Mid-Mountain Lift Transfer Hub",
-          shortLabel: "Transfer Hub",
+          name: "Estación intermedia de transbordo",
+          shortLabel: "Transbordo",
           cost: 480,
           kind: "structure",
           rotMode: "axis",
@@ -714,38 +714,38 @@
             ew: "mid_transfer_station_ew",
           },
           spriteCandidates: ["mid_transfer_station_ns_f0", "mid_transfer_station_ew_f0"],
-          desc: "Chalet interchange deck connecting lower valley gondolas to upper glacier lifts ([R] rotates).",
+          desc: "Intercambiador de madera que conecta telecabinas del valle con remontes glaciares ([R] rota).",
         },
 
         // 8 Swiss Mountain Rail & Retaining Infrastructure (`sub: "rail"`)
         {
           id: "valley_train_station",
           sub: "rail",
-          name: "Swiss Valley Train Depot",
-          shortLabel: "Train Stn",
+          name: "Estación de tren suiza del valle",
+          shortLabel: "Estación tren",
           cost: 520,
           kind: "structure",
           spriteCandidates: ["valley_train_station_f0", "valley_train_station"],
-          desc: "Clocktower depot where the Bernina Express delivers waves of suitcase-rolling guests!",
+          desc: "Estación con torre del reloj donde el Bernina Express deja oleadas de viajeros.",
         },
         {
           id: "train_track_ns",
           sub: "rail",
-          name: "Cogwheel Rail Track",
-          shortLabel: "Rail Track",
+          name: "Vía de tren cremallera",
+          shortLabel: "Vía tren",
           cost: 40,
           kind: "structure",
           dragPaint: true,
           rotMode: "axis",
           variants: { ns: "train_track_ns", ew: "train_track_ew" },
           spriteCandidates: ["train_track_ns", "train_track_ew"],
-          desc: "Snow-cleared Swiss rack-railway sleepers & steel rails ([R] toggles N-S / E-W).",
+          desc: "Traviesas y raíles de cremallera despejados de nieve ([R] alterna N-S / E-O).",
         },
         {
           id: "train_track_curve",
           sub: "rail",
-          name: "Curved Cogwheel Track",
-          shortLabel: "Rail Curve",
+          name: "Curva de vía cremallera",
+          shortLabel: "Curva tren",
           cost: 45,
           kind: "structure",
           rotMode: "corner",
@@ -761,148 +761,148 @@
             "train_track_curve_sw",
             "train_track_curve_nw",
           ],
-          desc: "90° curved mountain rail turnout for looped valley railway circuits ([R] cycles NE/SE/SW/NW).",
+          desc: "Curva ferroviaria de 90° para circuitos cerrados en el valle ([R] alterna NE/SE/SO/NO).",
         },
         {
           id: "stone_viaduct",
           sub: "rail",
-          name: "Landwasser Stone Viaduct",
-          shortLabel: "Viaduct",
+          name: "Viaducto de piedra Landwasser",
+          shortLabel: "Viaducto",
           cost: 145,
           kind: "structure",
           dragPaint: true,
           rotMode: "axis",
           variants: { ns: "stone_viaduct_ns", ew: "stone_viaduct_ew" },
           spriteCandidates: ["stone_viaduct_ns", "stone_viaduct_ew"],
-          desc: "Arched granite railway viaduct carrying the Swiss train across creeks & gorges ([R] rotates).",
+          desc: "Viaducto de arcos de granito que cruza arroyos y desfiladeros ([R] rota).",
         },
         {
           id: "rail_tunnel_portal",
           sub: "rail",
-          name: "Granite Rail Tunnel Portal",
-          shortLabel: "Rail Tunnel",
+          name: "Boca de túnel ferroviario",
+          shortLabel: "Túnel tren",
           cost: 160,
           kind: "structure",
           rotMode: "dir",
           variants: { sw: "rail_tunnel_portal_sw", se: "rail_tunnel_portal_se" },
           spriteCandidates: ["rail_tunnel_portal_sw", "rail_tunnel_portal_se"],
-          desc: "Masonry mountain railway portal bored into steep alpine cliff walls ([R] toggles SW/SE).",
+          desc: "Portal de mampostería excavado en los acantilados alpinos ([R] alterna SO/SE).",
         },
         {
           id: "train_platform_ns",
           sub: "rail",
-          name: "Alpine Passenger Platform",
-          shortLabel: "Platform",
+          name: "Andén alpino de pasajeros",
+          shortLabel: "Andén",
           cost: 85,
           kind: "structure",
           rotMode: "axis",
           variants: { ns: "train_platform_ns", ew: "train_platform_ew" },
           spriteCandidates: ["train_platform_ns", "train_platform_ew"],
-          desc: "Lantern-lit stone passenger boarding platform beside railway tracks ([R] toggles N-S / E-W).",
+          desc: "Andén de piedra iluminado con faroles junto a las vías ([R] alterna N-S / E-O).",
         },
         {
           id: "rail_crossing_gate",
           sub: "rail",
-          name: "Swiss Rail Crossing Gate",
-          shortLabel: "Crossing",
+          name: "Paso a nivel suizo con barrera",
+          shortLabel: "Paso a nivel",
           cost: 75,
           kind: "structure",
           rotMode: "axis",
           variants: { ns: "rail_crossing_gate_ns", ew: "rail_crossing_gate_ew" },
           spriteCandidates: ["rail_crossing_gate_ns", "rail_crossing_gate_ew"],
-          desc: "Red-and-white striped grade crossing with St. Andrew's cross allowing walkers across tracks!",
+          desc: "Paso a nivel rojiblanco con cruz de San Andrés para peatones.",
         },
         {
           id: "retaining_wall",
           sub: "rail",
-          name: "Terrace Stone Retaining Wall",
-          shortLabel: "Stone Wall",
+          name: "Muro de contención de piedra",
+          shortLabel: "Muro piedra",
           cost: 40,
           kind: "amenity",
           dragPaint: true,
           rotMode: "axis",
           variants: { ns: "retaining_wall_ns", ew: "retaining_wall_ew" },
           spriteCandidates: ["retaining_wall_ns", "retaining_wall_ew"],
-          desc: "Dressed granite parapet wall framing multi-level alpine town terraces ([R] rotates).",
+          desc: "Parapeto de granito labrado que enmarca las terrazas del pueblo ([R] rota).",
         },
 
         // 11 Fleet Depots, Walkways, Escalators & Bridges (`sub: "fleet"`)
         {
           id: "groomer_garage",
           sub: "fleet",
-          name: "PistenBully Snowcat Barn",
-          shortLabel: "Snowcat",
+          name: "Cochera de pisapistas PistenBully",
+          shortLabel: "Pisapistas",
           cost: 420,
           kind: "structure",
           spriteCandidates: ["groomer_garage_f0", "groomer_garage"],
-          desc: "Dispatches red snowcats to re-groom worn ski pistes back to 100% velvet corduroy!",
+          desc: "Envía máquinas rojas para devolver las pistas gastadas al 100% de pana perfecta.",
         },
         {
           id: "winch_cat_bay",
           sub: "fleet",
-          name: "Steep-Chute Winch-Cat Bay",
-          shortLabel: "Winch Cat",
+          name: "Bahía de pisapistas con cabrestante",
+          shortLabel: "Cabrestante",
           cost: 460,
           kind: "structure",
           spriteCandidates: ["winch_cat_bay_f0", "winch_cat_bay"],
-          desc: "Deploys yellow crane-boom winch snowcats specialized for steep Black-Diamond chutes!",
+          desc: "Despliega máquinas amarillas con grúa especializadas en canales negros empinados.",
         },
         {
           id: "snowmobile_pad",
           sub: "fleet",
-          name: "Patrol Snowmobile Pad",
-          shortLabel: "Snowmobile",
+          name: "Base de motos de nieve patrulla",
+          shortLabel: "Moto nieve",
           cost: 280,
           kind: "structure",
           spriteCandidates: ["snowmobile_pad_f0", "snowmobile_pad"],
-          desc: "Rapid-response rescue snowmobile bay assisting yard-sale wipeouts across the mountain.",
+          desc: "Respuesta rápida en moto de nieve para asistir caídas en toda la montaña.",
         },
         {
           id: "horse_sleigh_stand",
           sub: "fleet",
-          name: "Velvet Horse-Sleigh Stand",
-          shortLabel: "Sleigh Stand",
+          name: "Parada de trineos de caballos",
+          shortLabel: "Trineo tiro",
           cost: 310,
           kind: "structure",
           spriteCandidates: ["horse_sleigh_stand_f0", "horse_sleigh_stand"],
-          desc: "Launches romantic plumed horse-drawn sleigh tours through car-free cobblestone streets!",
+          desc: "Ofrece románticos paseos en trineo por las calles empedradas sin coches.",
         },
         {
           id: "shuttle_bus_stop",
           sub: "fleet",
-          name: "Electric Ski-Shuttle Shelter",
-          shortLabel: "Bus Stop",
+          name: "Marquesina de autobús eléctrico",
+          shortLabel: "Parada bus",
           cost: 260,
           kind: "structure",
           spriteCandidates: ["shuttle_bus_stop_f0", "shuttle_bus_stop"],
-          desc: "Heated glass-and-timber bus stop served by roof-rack resort shuttle buses.",
+          desc: "Parada calefactada de madera y cristal para los autobuses lanzadera.",
         },
         {
           id: "summit_helipad",
           sub: "fleet",
-          name: "VIP & Rescue Summit Helipad",
-          shortLabel: "Helipad",
+          name: "Helipuerto VIP y rescate de cumbre",
+          shortLabel: "Helipuerto",
           cost: 680,
           kind: "structure",
           spriteCandidates: ["summit_helipad_f0", "summit_helipad"],
-          desc: "Illuminated high-peak H-pad welcoming VIP heli-ski drops (+$120) & mountain rescue!",
+          desc: "Plataforma H iluminada en lo alto para descensos heli-ski VIP (+$120) y rescate.",
         },
         {
           id: "town_walkway",
           sub: "fleet",
-          name: "Heated Stone Promenade",
-          shortLabel: "Walkway",
+          name: "Paseo peatonal de piedra calefactado",
+          shortLabel: "Paseo",
           cost: 25,
           kind: "amenity",
           dragPaint: true,
           spriteCandidates: ["town_walkway_ns", "town_walkway_cross", "town_walkway_ew"],
-          desc: "Drag 11-way auto-joining heated stone walkways linking chalets, shops & lift bases.",
+          desc: "Arrastra aceras de piedra que se unen automáticamente entre chalets, tiendas y remontes.",
         },
         {
           id: "snow_stairs",
           sub: "fleet",
-          name: "Cut-Stone Snow Stairs",
-          shortLabel: "Stairs",
+          name: "Escaleras talladas de piedra",
+          shortLabel: "Escaleras",
           cost: 45,
           kind: "amenity",
           dragPaint: true,
@@ -914,13 +914,13 @@
             w: "snow_stairs_w",
           },
           spriteCandidates: ["snow_stairs_s", "snow_stairs_w", "snow_stairs_n", "snow_stairs_e"],
-          desc: "Carved granite steps with timber handrails on sloped transitions ([R] cycles N/E/S/W).",
+          desc: "Escalones de granito con barandilla de madera en pendientes ([R] alterna N/E/S/O).",
         },
         {
           id: "covered_escalator",
           sub: "fleet",
-          name: "Covered Terrace Escalator",
-          shortLabel: "Escalator",
+          name: "Escalera mecánica cubierta",
+          shortLabel: "Mecánica",
           cost: 115,
           kind: "amenity",
           rotMode: "cardinal",
@@ -936,31 +936,31 @@
             "covered_escalator_n",
             "covered_escalator_e",
           ],
-          desc: "Warm-lit glass tube village escalator carrying ski-booted guests effortlessly uphill ([R]).",
+          desc: "Tubo de cristal iluminado que sube sin esfuerzo a esquiadores con botas ([R]).",
         },
         {
           id: "timber_bridge",
           sub: "fleet",
-          name: "Alpine Timber Creek Bridge",
-          shortLabel: "Wood Bridge",
+          name: "Puente alpino de madera",
+          shortLabel: "Puente mad.",
           cost: 95,
           kind: "amenity",
           rotMode: "axis",
           variants: { ns: "timber_bridge_ns", ew: "timber_bridge_ew" },
           spriteCandidates: ["timber_bridge_ns", "timber_bridge_ew"],
-          desc: "Crosses meltwater brooks, skating lakes & hot springs ([R] toggles N-S / E-W).",
+          desc: "Cruza arroyos de deshielo, lagos helados y termas ([R] alterna N-S / E-O).",
         },
         {
           id: "stone_arch_bridge",
           sub: "fleet",
-          name: "Granite Arch Promenade Bridge",
-          shortLabel: "Stone Bridge",
+          name: "Puente de arco de granito",
+          shortLabel: "Puente pied.",
           cost: 135,
           kind: "amenity",
           rotMode: "axis",
           variants: { ns: "stone_arch_bridge_ns", ew: "stone_arch_bridge_ew" },
           spriteCandidates: ["stone_arch_bridge_ns", "stone_arch_bridge_ew"],
-          desc: "Old-world arched granite bridge with wrought-iron lanterns over rushing creeks ([R]).",
+          desc: "Puente clásico de piedra con faroles de hierro sobre arroyos bravos ([R]).",
         },
       ],
     },
@@ -970,20 +970,20 @@
     // =========================================================================
     {
       id: "runs",
-      label: "Runs & Park",
+      label: "Pistas y parque",
       subFilters: [
-        { id: "all", label: "All" },
-        { id: "park", label: "Coaster & Park" },
-        { id: "race", label: "Gates & Race" },
-        { id: "safety", label: "Snow & Safety" },
+        { id: "all", label: "Todo" },
+        { id: "park", label: "Montaña y parque" },
+        { id: "race", label: "Carrera y puertas" },
+        { id: "safety", label: "Nieve y seguridad" },
       ],
       items: [
         // 3 v3 Mountain Coaster & Cliff Skybridge Thrill Rides (`sub: "park"`)
         {
           id: "mountain_coaster",
           sub: "park",
-          name: "Alpine Gravity Mountain Coaster",
-          shortLabel: "Mtn Coaster",
+          name: "Montaña rusa alpina de gravedad",
+          shortLabel: "Coaster alpino",
           cost: 165,
           kind: "structure",
           dragPaint: true,
@@ -995,13 +995,13 @@
             "mountain_coaster_ns",
             "train_track_ns",
           ],
-          desc: "Drag tubular steel coaster rails down wooded slopes — yellow solo sleds bank & zip downhill ([R])!",
+          desc: "Arrastra raíles tubulares de acero por el bosque: ¡los trineos bajan a toda velocidad ([R])!",
         },
         {
           id: "mountain_coaster_curve",
           sub: "park",
-          name: "Banked Mountain Coaster Turn",
-          shortLabel: "Coaster Turn",
+          name: "Curva peraltada de montaña rusa",
+          shortLabel: "Curva coaster",
           cost: 175,
           kind: "structure",
           rotMode: "corner",
@@ -1018,13 +1018,13 @@
             "mountain_coaster_curve_nw_f0",
             "train_track_curve_sw",
           ],
-          desc: "90° banked tubular coaster hairpin with LED chasers ([R] cycles NE/SE/SW/NW; drag auto-corners!).",
+          desc: "Curva peraltada de 90° con luces LED ([R] alterna NE/SE/SO/NO; arrastrar curva solo).",
         },
         {
           id: "suspension_skybridge",
           sub: "park",
-          name: "Peak-to-Peak Cliff Skybridge",
-          shortLabel: "Skybridge",
+          name: "Pasarela colgante de acantilado",
+          shortLabel: "Pasarela",
           cost: 220,
           kind: "structure",
           dragPaint: true,
@@ -1036,227 +1036,227 @@
             "suspension_skybridge_ew",
             "stone_viaduct_ew",
           ],
-          desc: "Swaying catenary cable footbridge hung with fluttering prayer flags over gorges & waterfalls ([R]).",
+          desc: "Puente colgante con banderas de oración sobre gargantas y cascadas ([R] rota).",
         },
 
         // 12 Trail Gates & World-Cup Racing (`sub: "race"`)
         {
           id: "gate_green_circle",
           sub: "race",
-          name: "Green Circle Beginner Gate",
-          shortLabel: "Green Gate",
+          name: "Puerta verde principiante",
+          shortLabel: "Puerta verde",
           cost: 40,
           kind: "flora",
           spriteCandidates: ["gate_green_circle"],
-          desc: "Designates gentle Green Circle runs for snowplow learners & ski-school ducklings.",
+          desc: "Marca pistas verdes suaves para principiantes y la escuela infantil de esquí.",
         },
         {
           id: "gate_blue_square",
           sub: "race",
-          name: "Blue Square Cruiser Gate",
-          shortLabel: "Blue Gate",
+          name: "Puerta azul intermedia",
+          shortLabel: "Puerta azul",
           cost: 45,
           kind: "flora",
           spriteCandidates: ["gate_blue_square"],
-          desc: "Designates sweeping Blue Square cruiser runs for parallel S-turn carvers.",
+          desc: "Marca amplias pistas azules para esquiadores que enlazan giros en paralelo.",
         },
         {
           id: "gate_black_diamond",
           sub: "race",
-          name: "Black Diamond Expert Gate",
-          shortLabel: "Black Gate",
+          name: "Puerta negra experta",
+          shortLabel: "Puerta negra",
           cost: 55,
           kind: "flora",
           spriteCandidates: ["gate_black_diamond"],
-          desc: "Designates steep expert summit pistes and mogul chutes (Black Diamond).",
+          desc: "Marca pistas negras empinadas de cumbre y canales de baches para expertos.",
         },
         {
           id: "gate_double_black",
           sub: "race",
-          name: "Double-Black Extreme Sign",
-          shortLabel: "2x Black",
+          name: "Señal doble diamante extrema",
+          shortLabel: "Doble negra",
           cost: 65,
           kind: "flora",
           spriteCandidates: ["gate_double_black"],
-          desc: "Twin-diamond warning portal for hair-raising cliff couloirs & glacier drops!",
+          desc: "Portal de advertencia para corredores extremos de acantilado y caídas glaciares.",
         },
         {
           id: "kids_forest_arch",
           sub: "race",
-          name: "Carved Bear Kids Forest Arch",
-          shortLabel: "Kids Arch",
+          name: "Arco del bosque infantil del oso",
+          shortLabel: "Arco infantil",
           cost: 75,
           kind: "flora",
           spriteCandidates: ["kids_forest_arch"],
-          desc: "Whimsical carved wooden bear & pine welcome arch for family adventure trails.",
+          desc: "Simpático arco tallado en madera con osos y pinos para recorridos familiares.",
         },
         {
           id: "nordic_signpost",
           sub: "race",
-          name: "Nordic XC Trail Signpost",
-          shortLabel: "XC Sign",
+          name: "Señal de pista de fondo",
+          shortLabel: "Señal XC",
           cost: 35,
           kind: "flora",
           spriteCandidates: ["nordic_signpost"],
-          desc: "Directional timber trail fingerpost guiding cross-country skiers & snowshoers.",
+          desc: "Poste indicador de madera que guía a esquiadores de fondo y raquetas de nieve.",
         },
         {
           id: "cliff_warning_rope",
           sub: "race",
-          name: "Cliff Bamboo Warning Rope",
-          shortLabel: "Cliff Rope",
+          name: "Cuerda de aviso de acantilado",
+          shortLabel: "Cuerda aviso",
           cost: 30,
           kind: "flora",
           dragPaint: true,
           rotMode: "axis",
           variants: { ns: "cliff_warning_rope_ns", ew: "cliff_warning_rope_ew" },
           spriteCandidates: ["cliff_warning_rope_ns", "cliff_warning_rope_ew"],
-          desc: "Bamboo poles with high-vis warning pennants along crevasses & drop-offs ([R] rotates).",
+          desc: "Postes de bambú con banderines de aviso junto a grietas y cortados ([R] rota).",
         },
         {
           id: "race_start_house",
           sub: "race",
-          name: "World-Cup Race Start Hut",
-          shortLabel: "Start Hut",
+          name: "Caseta de salida Copa del Mundo",
+          shortLabel: "Salida",
           cost: 140,
           kind: "flora",
           spriteCandidates: ["race_start_house"],
-          desc: "Elevated alpine racing start gate with countdown clock & timing wand!",
+          desc: "Puerta elevada de competición con cuenta atrás y varilla de cronometraje.",
         },
         {
           id: "slalom_poles_red_blue",
           sub: "race",
-          name: "Red & Blue Slalom Poles",
-          shortLabel: "Slalom",
+          name: "Palo de eslalon rojo y azul",
+          shortLabel: "Eslalon",
           cost: 50,
           kind: "flora",
           dragPaint: true,
           spriteCandidates: ["slalom_poles_red_blue"],
-          desc: "Spring-loaded red & blue slalom gates for tight rhythmic alpine racing.",
+          desc: "Puertas articuladas rojas y azules para carreras de eslalon rápidas y rítmicas.",
         },
         {
           id: "gs_panel_gates",
           sub: "race",
-          name: "Giant Slalom Panel Gates",
-          shortLabel: "GS Gates",
+          name: "Puertas de eslalon gigante",
+          shortLabel: "Gigante",
           cost: 60,
           kind: "flora",
           dragPaint: true,
           spriteCandidates: ["gs_panel_gates"],
-          desc: "Twin-pole fabric banner Giant Slalom gates for high-speed World Cup carvers.",
+          desc: "Puertas dobles con banderola para giros rápidos de gigante.",
         },
         {
           id: "finish_timing_arch",
           sub: "race",
-          name: "Swiss LED Finish Timing Arch",
-          shortLabel: "Finish Arch",
+          name: "Arco LED de meta cronometrada",
+          shortLabel: "Arco meta",
           cost: 165,
           kind: "flora",
           rotMode: "axis",
           variants: { ns: "finish_timing_arch_ns", ew: "finish_timing_arch_ew" },
           spriteCandidates: ["finish_timing_arch_ns", "finish_timing_arch_ew"],
-          desc: "Spanning alpine race finish gantry with glowing split-time scoreboard ([R] rotates).",
+          desc: "Pórtico de llegada con marcador luminoso de tiempos parciales ([R] rota).",
         },
         {
           id: "champions_podium",
           sub: "race",
-          name: "1-2-3 Medal Champions Podium",
-          shortLabel: "Podium",
+          name: "Podio de campeones 1-2-3",
+          shortLabel: "Podio",
           cost: 110,
           kind: "flora",
           spriteCandidates: ["champions_podium"],
-          desc: "Festive 1-2-3 timber victory podium where racers & selfie tourists celebrate!",
+          desc: "Festivo podio de madera donde celebran los ganadores y los turistas se hacen fotos.",
         },
 
         // 10 Pro Freestyle Terrain Park & Tubing (`sub: "park"`)
         {
           id: "park_kicker",
           sub: "park",
-          name: "Freestyle Medium Snow Kicker",
-          shortLabel: "Kicker",
+          name: "Salto kicker mediano de freestyle",
+          shortLabel: "Salto",
           cost: 110,
           kind: "flora",
           rotMode: "dir",
           variants: { sw: "park_kicker_sw", se: "park_kicker_se" },
           spriteCandidates: ["park_kicker_sw", "park_kicker_se"],
-          desc: "Shaped blue-lip tabletop jump boosting snowboarders & skiers into aerial grabs ([R]).",
+          desc: "Rampa con borde azul que lanza a riders y esquiadores a realizar trucos aéreos ([R]).",
         },
         {
           id: "big_air_kicker",
           sub: "park",
-          name: "Pro X-Games Big-Air Kicker",
+          name: "Salto gigante Big-Air Pro",
           shortLabel: "Big Air",
           cost: 175,
           kind: "flora",
           rotMode: "dir",
           variants: { sw: "big_air_kicker_sw", se: "big_air_kicker_se" },
           spriteCandidates: ["big_air_kicker_sw", "big_air_kicker_se"],
-          desc: "Towering pro competition snow wedge with evergreen takeoff markers ([R] toggles SW/SE).",
+          desc: "Enorme rampa de competición con marcadores de abeto ([R] alterna SO/SE).",
         },
         {
           id: "stunt_airbag",
           sub: "park",
-          name: "Pro Stunt Landing Airbag",
+          name: "Colchoneta airbag de acrobacias",
           shortLabel: "Airbag",
           cost: 160,
           kind: "flora",
           rotMode: "dir",
           variants: { sw: "stunt_airbag_sw", se: "stunt_airbag_se" },
           spriteCandidates: ["stunt_airbag_sw", "stunt_airbag_se"],
-          desc: "Giant cushioned red-and-gold stunt airbag below Big Air kickers ([R] toggles SW/SE).",
+          desc: "Gran airbag rojo y dorado para aterrizajes seguros bajo saltos Big Air ([R] alterna SO/SE).",
         },
         {
           id: "park_rail",
           sub: "park",
-          name: "Steel Jib Grind Box & Rail",
-          shortLabel: "Jib Rail",
+          name: "Barandilla y cajón de jib",
+          shortLabel: "Barandilla",
           cost: 85,
           kind: "flora",
           rotMode: "axis",
           variants: { ns: "park_rail_ns", ew: "park_rail_ew" },
           spriteCandidates: ["park_rail_ns", "park_rail_ew"],
-          desc: "Terrain-park steel grind rail & slick poly box for freestyle boardslides ([R] rotates).",
+          desc: "Barandilla de acero y cajón deslizante de snowpark para boardslides ([R] rota).",
         },
         {
           id: "rainbow_cbox",
           sub: "park",
-          name: "Arched Rainbow Jib C-Box",
-          shortLabel: "Rainbow Box",
+          name: "Cajón curvo arcoíris",
+          shortLabel: "Arcoíris",
           cost: 115,
           kind: "flora",
           rotMode: "axis",
           variants: { ns: "rainbow_cbox_ns", ew: "rainbow_cbox_ew" },
           spriteCandidates: ["rainbow_cbox_ns", "rainbow_cbox_ew"],
-          desc: "Vibrant multi-stripe arched rainbow box boosting freestyle park thrill ([R] rotates).",
+          desc: "Vistoso cajón arqueado multicolor que dispara la emoción del parque ([R] rota).",
         },
         {
           id: "kinked_stair_rail",
           sub: "park",
-          name: "Down-Flat-Down Stair Rail",
-          shortLabel: "Kink Rail",
+          name: "Barandilla quebrada de escalera",
+          shortLabel: "Rail doble",
           cost: 105,
           kind: "flora",
           rotMode: "axis",
           variants: { ns: "kinked_stair_rail_ns", ew: "kinked_stair_rail_ew" },
           spriteCandidates: ["kinked_stair_rail_ns", "kinked_stair_rail_ew"],
-          desc: "Street-style timber steps with twin steel kinked handrails ([R] toggles N-S / E-W).",
+          desc: "Escalones urbanos de madera con doble barandilla de acero ([R] alterna N-S / E-O).",
         },
         {
           id: "timber_wallride",
           sub: "park",
-          name: "Angled Timber Wallride",
+          name: "Muro inclinado de madera (wallride)",
           shortLabel: "Wallride",
           cost: 125,
           kind: "flora",
           rotMode: "dir",
           variants: { sw: "timber_wallride_sw", se: "timber_wallride_se" },
           spriteCandidates: ["timber_wallride_sw", "timber_wallride_se"],
-          desc: "Steeply banked log-frame freestyle wallride for high-arc snow spray ([R] rotates).",
+          desc: "Pared peraltada de troncos para maniobras verticales levantando nieve ([R] rota).",
         },
         {
           id: "halfpipe_wall",
           sub: "park",
-          name: "Sculpted Superpipe Wall",
+          name: "Pared de superpipe esculpida",
           shortLabel: "Superpipe",
           cost: 130,
           kind: "flora",
@@ -1264,144 +1264,144 @@
           rotMode: "axis",
           variants: { ns: "halfpipe_wall_ns", ew: "halfpipe_wall_ew" },
           spriteCandidates: ["halfpipe_wall_ns", "halfpipe_wall_ew"],
-          desc: "Curved Olympic snow halfpipe transition deck with blue dye lip ([R] rotates).",
+          desc: "Transición curva de halfpipe olímpico con borde pintado de azul ([R] rota).",
         },
         {
           id: "boardercross_berm",
           sub: "park",
-          name: "Banked Boardercross Berm",
-          shortLabel: "BX Berm",
+          name: "Peralte de boardercross",
+          shortLabel: "Peralte BX",
           cost: 95,
           kind: "flora",
           dragPaint: true,
           rotMode: "dir",
           variants: { sw: "boardercross_berm_sw", se: "boardercross_berm_se" },
           spriteCandidates: ["boardercross_berm_sw", "boardercross_berm_se"],
-          desc: "High-speed sculpted parabolic snow turn for boardercross & skicross packs ([R]).",
+          desc: "Curva parabólica de alta velocidad para duelos de boardercross ([R]).",
         },
         {
           id: "tubing_bale_corral",
           sub: "park",
-          name: "Snow-Tubing Hay Bale Corral",
-          shortLabel: "Tube Corral",
+          name: "Barrera de pacas para tubing",
+          shortLabel: "Meta tubing",
           cost: 70,
           kind: "flora",
           dragPaint: true,
           spriteCandidates: ["tubing_bale_corral"],
-          desc: "Padded golden straw bales & colorful pennants banking snow-tubing runouts.",
+          desc: "Pacas doradas acolchadas y banderines en la zona de frenado del snow-tubing.",
         },
 
         // 10 Snowmaking, Night Lights, Avalanche Safety & Ridge Flags (`sub: "safety"`)
         {
           id: "safety_net",
           sub: "safety",
-          name: "Orange Alpine Safety B-Net",
-          shortLabel: "Safety Net",
+          name: "Red naranja de seguridad B-Net",
+          shortLabel: "Red seg.",
           cost: 35,
           kind: "flora",
           dragPaint: true,
           rotMode: "axis",
           variants: { ns: "safety_net_ns", ew: "safety_net_ew" },
           spriteCandidates: ["safety_net_ns", "safety_net_ew"],
-          desc: "High-visibility orange catch fencing along race turns and cliff edges ([R] rotates).",
+          desc: "Valla protectora de alta visibilidad para curvas rápidas y bordes ([R] rota).",
         },
         {
           id: "tower_crash_pad",
           sub: "safety",
-          name: "Yellow Pylon Crash Mattress",
-          shortLabel: "Crash Pad",
+          name: "Colchón amarillo protector de torre",
+          shortLabel: "Protector",
           cost: 32,
           kind: "flora",
           spriteCandidates: ["tower_crash_pad"],
-          desc: "Thick padded safety cushion wrapped around high-speed ski corridor hazards.",
+          desc: "Acolchado grueso de seguridad para envolver obstáculos en pistas rápidas.",
         },
         {
           id: "wind_drift_fence",
           sub: "safety",
-          name: "Timber Snow-Drift Fence",
-          shortLabel: "Drift Fence",
+          name: "Valla paravientos de madera",
+          shortLabel: "Paravientos",
           cost: 34,
           kind: "flora",
           dragPaint: true,
           rotMode: "axis",
           variants: { ns: "wind_drift_fence_ns", ew: "wind_drift_fence_ew" },
           spriteCandidates: ["wind_drift_fence_ns", "wind_drift_fence_ew"],
-          desc: "Slatted larch wind fence trapping deep powder drifts on upper ridges ([R] rotates).",
+          desc: "Valla de alerce que retiene nieve polvo en las crestas altas ([R] rota).",
         },
         {
           id: "snow_cannon",
           sub: "safety",
-          name: "Yellow Fan Snow Cannon",
-          shortLabel: "Snow Gun",
+          name: "Cañón de nieve amarillo con turbina",
+          shortLabel: "Cañón nieve",
           cost: 145,
           kind: "flora",
           rotMode: "dir",
           variants: { sw: "snow_cannon_sw", se: "snow_cannon_se" },
           spriteCandidates: ["snow_cannon_sw_f0", "snow_cannon_se_f0", "snow_cannon_sw"],
-          desc: "Animated snowmaking fan gun blasting crystal plumes — slows piste wear by 58% ([R])!",
+          desc: "Cañón animado que lanza nieve artificial y reduce el desgaste un 58% ([R]).",
         },
         {
           id: "giraffe_snow_lance",
           sub: "safety",
-          name: "Tall Aluminum Snow Lance",
-          shortLabel: "Snow Lance",
+          name: "Lanza alta de innivación",
+          shortLabel: "Lanza nieve",
           cost: 130,
           kind: "flora",
           spriteCandidates: ["giraffe_snow_lance_f0", "giraffe_snow_lance"],
-          desc: "Slender inclined snowmaking lance dusting silent powder mist onto cruiser trails.",
+          desc: "Esbelta lanza de aluminio que espolvorea bruma de nieve sobre las pistas.",
         },
         {
           id: "slope_floodlight",
           sub: "safety",
-          name: "Night-Skiing Lattice Floodlight",
-          shortLabel: "Floodlight",
+          name: "Foco de pista para esquí nocturno",
+          shortLabel: "Foco pista",
           cost: 135,
           kind: "flora",
           spriteCandidates: ["slope_floodlight_f0", "slope_floodlight"],
-          desc: "Tall steel stadium mast bathing ski runs in crisp alpine white light during Night Ski!",
+          desc: "Torre metálica que baña las pistas con nítida luz blanca en el modo nocturno.",
         },
         {
           id: "neon_park_light",
           sub: "safety",
-          name: "Neon Freestyle Park LED Mast",
-          shortLabel: "Neon Mast",
+          name: "Torre LED neón para snowpark",
+          shortLabel: "Torre neón",
           cost: 150,
           kind: "flora",
           spriteCandidates: ["neon_park_light_f0", "neon_park_light"],
-          desc: "Electric cyan & magenta LED light tower casting vibrant glow across Night-Ski parks!",
+          desc: "Torre LED cian y magenta que ilumina el parque de freestyle de noche.",
         },
         {
           id: "gazex_blaster",
           sub: "safety",
-          name: "Summit Gazex Avalanche Blaster",
-          shortLabel: "Gazex Pipe",
+          name: "Cañón antialudes Gazex",
+          shortLabel: "Gazex",
           cost: 160,
           kind: "flora",
           spriteCandidates: ["gazex_blaster"],
-          desc: "Remote-triggered summit exploder tube & orange gas shelter keeping steep bowls safe.",
+          desc: "Detonador remoto de cumbre y caseta naranja para asegurar las laderas empinadas.",
         },
         {
           id: "weather_wind_mast",
           sub: "safety",
-          name: "Spinning Anemometer & Windsock",
-          shortLabel: "Wind Mast",
+          name: "Anemómetro y manga de viento",
+          shortLabel: "Est. meteo",
           cost: 90,
           kind: "flora",
           spriteCandidates: ["weather_wind_mast_f0", "weather_wind_mast"],
-          desc: "Summit weather station with spinning 3-cup anemometer & striped orange windsock.",
+          desc: "Estación meteorológica de cumbre con anemómetro giratorio y manga naranja.",
         },
         {
           id: "prayer_flags",
           sub: "safety",
-          name: "Alpine Ridge Prayer Flags",
-          shortLabel: "Ridge Flags",
+          name: "Banderas de oración de cresta",
+          shortLabel: "Banderines",
           cost: 40,
           kind: "flora",
           dragPaint: true,
           rotMode: "axis",
           variants: { ns: "prayer_flags_ns", ew: "prayer_flags_ew" },
           spriteCandidates: ["prayer_flags_ns", "prayer_flags_ew"],
-          desc: "Colorful fluttering high-altitude ridge flags strung between snowy cairns ([R] rotates).",
+          desc: "Coloridas banderas ondeando entre hitos de piedra en la alta montaña ([R] rota).",
         },
       ],
     },
@@ -1411,20 +1411,20 @@
     // =========================================================================
     {
       id: "town",
-      label: "Town & Chalets",
+      label: "Pueblo y chalets",
       subFilters: [
-        { id: "all", label: "All" },
-        { id: "hotels", label: "Hotels & Spas" },
-        { id: "shops", label: "Shops & Gear" },
-        { id: "dining", label: "Dining & Civic" },
+        { id: "all", label: "Todo" },
+        { id: "hotels", label: "Hoteles y spas" },
+        { id: "shops", label: "Tiendas y equipo" },
+        { id: "dining", label: "Restauración" },
       ],
       items: [
         // 4 Flagship `2x2` Composite Landmarks + 4 `1x1` Chalets/Suites = 8 (`sub: "hotels"`)
         {
           id: "sphinx_observatory_2x2",
           sub: "hotels",
-          name: "Jungfrau Sphinx Summit Observatory (2x2)",
-          shortLabel: "Observatory",
+          name: "Observatorio Sphinx de cumbre (2x2)",
+          shortLabel: "Observatorio",
           cost: 1320,
           kind: "structure",
           footprint: 2,
@@ -1438,13 +1438,13 @@
             "sphinx_observatory_2x2_nw_f0",
             "summit_restaurant_f0",
           ],
-          desc: "Iconic 2×2 rotating silver astronomical dome & cliffside sky-terrace for Lv 3–4 peaks!",
+          desc: "Icónica cúpula astronómica plateada 2×2 y mirador colgante para picos de nivel 3–4.",
         },
         {
           id: "grand_hotel_2x2",
           sub: "hotels",
-          name: "Grand Edelweiss Palace Hotel (2x2)",
-          shortLabel: "Grand Hotel",
+          name: "Gran Hotel Palacio Edelweiss (2x2)",
+          shortLabel: "Gran Hotel",
           cost: 1100,
           kind: "structure",
           footprint: 2,
@@ -1457,13 +1457,13 @@
             "grand_hotel_2x2_sw_f0",
             "grand_hotel_2x2_nw_f0",
           ],
-          desc: "Flagship 2×2 Belle-Époque palace hotel with copper Mansard turret & glowing suites!",
+          desc: "Majestuoso hotel palacio Belle-Époque 2×2 con mansarda de cobre y suites luminosas.",
         },
         {
           id: "thermal_spa_2x2",
           sub: "hotels",
-          name: "Copper-Dome Thermal Spa (2x2)",
-          shortLabel: "Thermal Spa",
+          name: "Spa termal cúpula de cobre (2x2)",
+          shortLabel: "Spa termal",
           cost: 1180,
           kind: "structure",
           footprint: 2,
@@ -1476,13 +1476,13 @@
             "thermal_spa_2x2_sw_f0",
             "thermal_spa_2x2_nw_f0",
           ],
-          desc: "Luxurious 2×2 oxidized copper-patina alpine bathhouse with steaming outdoor lagoon!",
+          desc: "Lujoso balneario alpino 2×2 de cobre oxidado con laguna exterior humeante.",
         },
         {
           id: "base_lodge_2x2",
           sub: "hotels",
-          name: "Terracotta Clock-Tower Base Lodge (2x2)",
-          shortLabel: "Base Lodge",
+          name: "Refugio base torre del reloj (2x2)",
+          shortLabel: "Refugio base",
           cost: 1050,
           kind: "structure",
           footprint: 2,
@@ -1495,167 +1495,167 @@
             "base_lodge_2x2_sw_f0",
             "base_lodge_2x2_nw_f0",
           ],
-          desc: "Bustling 2×2 timber-and-terracotta ski base lodge with sun deck & clock tower!",
+          desc: "Animado refugio de madera y terracota 2×2 con terraza soleada y torre del reloj.",
         },
         {
           id: "chalet_bnb",
           sub: "hotels",
-          name: "Frescoed Balcony Chalet B&B",
+          name: "Chalet B&B con balcones pintados",
           shortLabel: "Chalet B&B",
           cost: 420,
           kind: "structure",
           spriteCandidates: ["chalet_bnb_f0", "chalet_bnb"],
-          desc: "Carved larch guest chalet with flowerboxes, shuttered windows & chimney smoke.",
+          desc: "Chalet de alerce tallado con jardineras, contraventanas y chimenea humeante.",
         },
         {
           id: "aframe_cabin",
           sub: "hotels",
-          name: "Slate-Gable Pine A-Frame",
-          shortLabel: "A-Frame",
+          name: "Cabaña alpina en A de pizarra",
+          shortLabel: "Cabaña A",
           cost: 360,
           kind: "structure",
           spriteCandidates: ["aframe_cabin_f0", "aframe_cabin"],
-          desc: "Steep snow-shedding slate A-frame cabin with panoramic warm amber glass wall.",
+          desc: "Cabaña triangular de tejado inclinado con ventanal ámbar panorámico.",
         },
         {
           id: "stargaze_igloo",
           sub: "hotels",
-          name: "Geodesic Stargazing Glass Igloo",
-          shortLabel: "Glass Igloo",
+          name: "Iglú geodésico de cristal",
+          shortLabel: "Iglú cristal",
           cost: 390,
           kind: "structure",
           spriteCandidates: ["stargaze_igloo_f0", "stargaze_igloo"],
-          desc: "Heated faceted aurora-dome suite glowing warmly on snow-draped terraces.",
+          desc: "Suite calefactada bajo cúpula para observar estrellas desde terrazas nevadas.",
         },
         {
           id: "ice_hotel_suite",
           sub: "hotels",
-          name: "Sculpted Glacier Ice Hotel Suite",
-          shortLabel: "Ice Hotel",
+          name: "Suite esculpida de hotel de hielo",
+          shortLabel: "Hotel hielo",
           cost: 450,
           kind: "structure",
           spriteCandidates: ["ice_hotel_suite_f0", "ice_hotel_suite"],
-          desc: "Translucent glacier-block archway suite radiating crystalline cyan light at night!",
+          desc: "Suite en arco de bloques glaciares que brilla en tonos cian por la noche.",
         },
 
         // 10 Ski Gear, Tickets, School & European Boutiques (`sub: "shops"`)
         {
           id: "ski_rental_shop",
           sub: "shops",
-          name: "Alpine Ski & Board Rental",
-          shortLabel: "Ski Rental",
+          name: "Alquiler de esquís y snowboard",
+          shortLabel: "Alquiler",
           cost: 340,
           kind: "structure",
           spriteCandidates: ["ski_rental_shop_f0", "ski_rental_shop"],
-          desc: "Outfits arriving train & bus travelers with carved skis, boots & snowboards (+$24).",
+          desc: "Equipa a los viajeros de tren y bus con esquís, botas y tablas (+$24).",
         },
         {
           id: "lift_ticket_booth",
           sub: "shops",
-          name: "Lift Pass & Trail Ticket Booth",
-          shortLabel: "Tickets",
+          name: "Taquilla de forfaits y mapas",
+          shortLabel: "Forfaits",
           cost: 260,
           kind: "structure",
           spriteCandidates: ["lift_ticket_booth_f0", "lift_ticket_booth"],
-          desc: "Swiss chalet pass window selling day & night lift passes at valley plazas (+$35).",
+          desc: "Ventanilla suiza donde se venden forfaits de día y noche en las plazas (+$35).",
         },
         {
           id: "ski_school_lodge",
           sub: "shops",
-          name: "Kids Ski-School Duckling Lodge",
-          shortLabel: "Ski School",
+          name: "Escuela infantil de esquí",
+          shortLabel: "Escuela",
           cost: 370,
           kind: "structure",
           spriteCandidates: ["ski_school_lodge_f0", "ski_school_lodge"],
-          desc: "Home of neon-bib ski-school duckling trains following red-jacket instructors!",
+          desc: "Hogar de las filas de pequeños esquiadores que siguen a sus monitores rojos.",
         },
         {
           id: "wax_tuning_shop",
           sub: "shops",
-          name: "Hot-Wax & Edge Tuning Atelier",
-          shortLabel: "Wax Shop",
+          name: "Taller de encerado y cantos",
+          shortLabel: "Taller cera",
           cost: 300,
           kind: "structure",
           spriteCandidates: ["wax_tuning_shop_f0", "wax_tuning_shop"],
-          desc: "Precision stone-grind & hot-iron ski wax workshop boosting carver speed.",
+          desc: "Afilado y encerado en caliente que aumenta la velocidad de los esquiadores.",
         },
         {
           id: "gear_boutique",
           sub: "shops",
-          name: "Goggles & Down Parka Boutique",
+          name: "Boutique de gafas y abrigos",
           shortLabel: "Boutique",
           cost: 380,
           kind: "structure",
           spriteCandidates: ["gear_boutique_f0", "gear_boutique"],
-          desc: "Upscale alpine winterwear boutique with illuminated display windows (+$30).",
+          desc: "Exclusiva tienda de ropa alpina de invierno con escaparates iluminados (+$30).",
         },
         {
           id: "swiss_watchmaker",
           sub: "shops",
-          name: "Swiss Horology & Clockmaker",
-          shortLabel: "Watchmaker",
+          name: "Relojería suiza tradicional",
+          shortLabel: "Relojería",
           cost: 490,
           kind: "structure",
           spriteCandidates: ["swiss_watchmaker_f0", "swiss_watchmaker"],
-          desc: "Pastel cream-and-brass watchmaker facade with hanging gilded pocket-watch sign!",
+          desc: "Fachada crema y latón con reloj de bolsillo dorado colgante.",
         },
         {
           id: "chocolatier_shop",
           sub: "shops",
-          name: "Artisan Swiss Chocolatier",
-          shortLabel: "Chocolatier",
+          name: "Chocolatería artesanal suiza",
+          shortLabel: "Chocolate",
           cost: 360,
           kind: "structure",
           spriteCandidates: ["chocolatier_shop_f0", "chocolatier_shop"],
-          desc: "Burgundy-awned praline & truffle confiserie drawing sweet-toothed village queues!",
+          desc: "Confitería de pralinés y trufas con toldo burdeos que atrae largas colas.",
         },
         {
           id: "cheese_raclette_cellar",
           sub: "shops",
-          name: "Aged Gruyère & Raclette Cellar",
-          shortLabel: "Cheese Vault",
+          name: "Bodega de Gruyère y raclette",
+          shortLabel: "Quesería",
           cost: 390,
           kind: "structure",
           spriteCandidates: ["cheese_raclette_cellar_f0", "cheese_raclette_cellar"],
-          desc: "Vaulted stone cellar aging golden alpine cheese wheels & melting hot raclette.",
+          desc: "Bodega abovedada de piedra donde maduran ruedas de queso y se funde raclette.",
         },
         {
           id: "cowbell_souvenirs",
           sub: "shops",
-          name: "Brass Cowbell & Cuckoo Shop",
-          shortLabel: "Souvenirs",
+          name: "Tienda de cencerros y cucos",
+          shortLabel: "Recuerdos",
           cost: 290,
           kind: "structure",
           spriteCandidates: ["cowbell_souvenirs_f0", "cowbell_souvenirs"],
-          desc: "Cheerful sage-shuttered gift chalet hung with hand-forged Swiss cowbells.",
+          desc: "Chalet de regalos con contraventanas verdes y cencerros suizos forjados a mano.",
         },
         {
           id: "bookshop_roastery",
           sub: "shops",
-          name: "Fireside Bookshop & Roastery",
-          shortLabel: "Book Cafe",
+          name: "Librería y café tostador",
+          shortLabel: "Café libro",
           cost: 330,
           kind: "structure",
           spriteCandidates: ["bookshop_roastery_f0", "bookshop_roastery"],
-          desc: "Cozy timber bookshop & espresso roastery warming chilly afternoon strollers.",
+          desc: "Acogedora librería de madera con café expreso para entrar en calor.",
         },
 
         // 15 Mountain Dining, Civic Towers, Covered Bridges & Patrol (`sub: "dining"`)
         {
           id: "glockenspiel_tower",
           sub: "dining",
-          name: "Astronomical Glockenspiel Tower",
-          shortLabel: "Clock Tower",
+          name: "Torre astronómica del carillón",
+          shortLabel: "Reloj torre",
           cost: 540,
           kind: "structure",
           spriteCandidates: ["glockenspiel_tower_f0", "glockenspiel_tower", "town_rathaus_f0"],
-          desc: "Ornate Alpine clockwork bell spire with spinning golden figures & illuminated celestial dial!",
+          desc: "Ornamentada torre reloj con figuras doradas giratorias y esfera celeste iluminada.",
         },
         {
           id: "kapellbrucke_bridge",
           sub: "dining",
-          name: "Lucerne Covered Timber Bridge",
-          shortLabel: "Covered Brdg",
+          name: "Puente cubierto de madera Lucerna",
+          shortLabel: "Puente cub.",
           cost: 210,
           kind: "structure",
           dragPaint: true,
@@ -1667,13 +1667,13 @@
             "kapellbrucke_bridge_ew",
             "stone_viaduct_ew",
           ],
-          desc: "Snow-dusted gabled wooden footbridge with warm glowing interior lanterns over creeks ([R]).",
+          desc: "Pasarela cubierta nevada con cálidos faroles interiores sobre arroyos ([R]).",
         },
         {
           id: "raclette_hearth_stall",
           sub: "dining",
-          name: "Open-Fire Raclette & Almond Hearth",
-          shortLabel: "Raclette Fire",
+          name: "Hoguera de raclette y almendras",
+          shortLabel: "Brasa raclette",
           cost: 280,
           kind: "structure",
           spriteCandidates: [
@@ -1681,127 +1681,127 @@
             "raclette_hearth_stall",
             "cheese_raclette_cellar_f0",
           ],
-          desc: "Blazing copper fire brazier melting Alpine cheese wheels & roasting sugared almonds (+$26)!",
+          desc: "Brasero de cobre que funde queso alpino y tuesta almendras garrapiñadas (+$26).",
         },
         {
           id: "alpine_bakery",
           sub: "dining",
-          name: "Pretzel & Apple-Strudel Bakery",
-          shortLabel: "Bakery",
+          name: "Panadería de pretzels y strudel",
+          shortLabel: "Panadería",
           cost: 310,
           kind: "structure",
           spriteCandidates: ["alpine_bakery_f0", "alpine_bakery"],
-          desc: "Wood-oven village bakery with golden pretzel crest & cinnamon-sugar aroma (+$18).",
+          desc: "Horno de leña del pueblo con aroma a canela y manzana recién horneada (+$18).",
         },
         {
           id: "apres_tavern",
           sub: "dining",
-          name: "Fondue & Wood-Fired Après Tavern",
-          shortLabel: "Après Tavern",
+          name: "Taberna après-ski de fondue",
+          shortLabel: "Taberna",
           cost: 460,
           kind: "structure",
           spriteCandidates: ["apres_tavern_f0", "apres_tavern"],
-          desc: "Lively timber tavern with string-lit terrace where skiers toast fondue & cocoa!",
+          desc: "Animada taberna de madera con terraza iluminada donde brindan con fondue y cacao.",
         },
         {
           id: "craft_brewhouse",
           sub: "dining",
-          name: "Copper-Kettle Alpine Brewhouse",
-          shortLabel: "Brewhouse",
+          name: "Cervecería alpina de calderas",
+          shortLabel: "Cervecería",
           cost: 440,
           kind: "structure",
           spriteCandidates: ["craft_brewhouse_f0", "craft_brewhouse"],
-          desc: "Gabled brick-and-timber brewhouse gleaming with polished copper mash kettles.",
+          desc: "Edificio de ladrillo y madera con relucientes calderas de cobre.",
         },
         {
           id: "niseko_ramen_bar",
           sub: "dining",
-          name: "Niseko Red-Lantern Ramen Bar",
-          shortLabel: "Ramen Bar",
+          name: "Barra de ramen Niseko farol rojo",
+          shortLabel: "Ramen",
           cost: 410,
           kind: "structure",
           spriteCandidates: ["niseko_ramen_bar_f0", "niseko_ramen_bar"],
-          desc: "Charred-cedar Niseko noodle bar with noren curtains & glowing red chochin lanterns!",
+          desc: "Barra de cedro carbonizado estilo Niseko con cortinas noren y faroles rojos.",
         },
         {
           id: "waffle_hut",
           sub: "dining",
-          name: "Mid-Mountain Glühwein & Waffle Hut",
-          shortLabel: "Waffle Hut",
+          name: "Cabaña de gofres y vino caliente",
+          shortLabel: "Gofres",
           cost: 350,
           kind: "structure",
           spriteCandidates: ["waffle_hut_f0", "waffle_hut"],
-          desc: "Slope-side log cabin serving hot Liège waffles & spiced mulled wine at Lv 1–3.",
+          desc: "Refugio a pie de pista con gofres de Lieja calientes y glühwein (niv. 1–3).",
         },
         {
           id: "summit_restaurant",
           sub: "dining",
-          name: "Panoramic Summit Glass Restaurant",
-          shortLabel: "Summit Rest",
+          name: "Restaurante acristalado de cumbre",
+          shortLabel: "Rest. cumbre",
           cost: 640,
           kind: "structure",
           spriteCandidates: ["summit_restaurant_f0", "summit_restaurant"],
-          desc: "Cantilevered high-peak fine dining observatory overlooking glacier bowls (+$42).",
+          desc: "Observatorio gastronómico volado sobre los circos glaciares (+$42).",
         },
         {
           id: "eagles_nest_skywalk",
           sub: "dining",
-          name: "Eagle's Nest Glass Cliff Skywalk",
-          shortLabel: "Skywalk",
+          name: "Mirador de cristal Nido de Águila",
+          shortLabel: "Mirador",
           cost: 580,
           kind: "structure",
           spriteCandidates: ["eagles_nest_skywalk_f0", "eagles_nest_skywalk"],
-          desc: "Dramatic glass-floored summit viewing spur where selfie tourists snap flashes!",
+          desc: "Espectacular pasarela con suelo de cristal donde los turistas sacan fotos.",
         },
         {
           id: "stone_chapel",
           sub: "dining",
-          name: "Copper-Spire Stained-Glass Chapel",
-          shortLabel: "Chapel",
+          name: "Capilla de vidrieras y aguja cobre",
+          shortLabel: "Capilla",
           cost: 430,
           kind: "structure",
           spriteCandidates: ["stone_chapel_f0", "stone_chapel"],
-          desc: "Historic alpine parish chapel with glowing stained-glass lancets & bell spire.",
+          desc: "Histórica capilla alpina con vidrieras iluminadas y campanario de cobre.",
         },
         {
           id: "town_rathaus",
           sub: "dining",
-          name: "Frescoed Swiss Town Hall (Rathaus)",
-          shortLabel: "Rathaus",
+          name: "Ayuntamiento suizo con frescos",
+          shortLabel: "Ayuntam.",
           cost: 510,
           kind: "structure",
           spriteCandidates: ["town_rathaus_f0", "town_rathaus"],
-          desc: "Stepped-gable ochre civic hall with heraldic crests & illuminated turret clock.",
+          desc: "Casa consistorial ocre con escudos heráldicos y reloj de torre iluminado.",
         },
         {
           id: "watermill_lodge",
           sub: "dining",
-          name: "Turning-Wheel Creekside Mill Lodge",
-          shortLabel: "Watermill",
+          name: "Posada del molino junto al arroyo",
+          shortLabel: "Molino",
           cost: 470,
           kind: "structure",
           spriteCandidates: ["watermill_lodge_f0", "watermill_lodge"],
-          desc: "Half-timbered creekside inn with an animated turning wooden waterwheel!",
+          desc: "Posada de entramado junto al río con una rueda hidráulica animada.",
         },
         {
           id: "ski_patrol_hut",
           sub: "dining",
-          name: "Alpine Ski Patrol Rescue Cabin",
-          shortLabel: "Ski Patrol",
+          name: "Cabaña de patrulla y rescate",
+          shortLabel: "Patrulla",
           cost: 320,
           kind: "structure",
           spriteCandidates: ["ski_patrol_hut_f0", "ski_patrol_hut"],
-          desc: "Swiss Red-Cross mountain rescue cabin dispatching patrol skiers & St. Bernards.",
+          desc: "Puesto de socorro alpino que envía patrullas y perros San Bernardo.",
         },
         {
           id: "rescue_clinic",
           sub: "dining",
-          name: "Mountain First-Aid & Rescue Clinic",
-          shortLabel: "Clinic",
+          name: "Clínica de montaña y primeros auxilios",
+          shortLabel: "Clínica",
           cost: 430,
           kind: "structure",
           spriteCandidates: ["rescue_clinic_f0", "rescue_clinic"],
-          desc: "Modern alpine medical chalet keeping injured skiers warm, safe & cared for.",
+          desc: "Chalet médico moderno que mantiene seguros y atendidos a los esquiadores.",
         },
       ],
     },
@@ -1811,21 +1811,21 @@
     // =========================================================================
     {
       id: "apres",
-      label: "Après & Nature",
+      label: "Après y naturaleza",
       subFilters: [
-        { id: "all", label: "All" },
-        { id: "festival", label: "Winter Festival" },
-        { id: "market", label: "Après & Market" },
-        { id: "rink", label: "Rink & Fun" },
-        { id: "forest", label: "Forest & Crags" },
+        { id: "all", label: "Todo" },
+        { id: "festival", label: "Festival invierno" },
+        { id: "market", label: "Après y mercado" },
+        { id: "rink", label: "Pista y ocio" },
+        { id: "forest", label: "Bosque y riscos" },
       ],
       items: [
         // 10 Grand Winter Festival & Ice Carnival Showcase Items (`sub: "festival"`)
         {
           id: "festival_ferris_wheel_2x2",
           sub: "festival",
-          name: "Timber Gondola Ferris Wheel (2x2)",
-          shortLabel: "Ferris Wheel",
+          name: "Noria alpina de madera (2x2)",
+          shortLabel: "Noria",
           cost: 1250,
           kind: "structure",
           footprint: 2,
@@ -1839,43 +1839,43 @@
             "festival_ferris_wheel_2x2_nw_f0",
             "holiday_tree_f0",
           ],
-          desc: "Showstopping 2×2 wooden Christmas-market Ferris wheel with swinging mini-gondolas & star-lit rim!",
+          desc: "Espectacular noria navideña de madera 2×2 con cabinas balanceándose y aro estrellado.",
         },
         {
           id: "winter_carousel",
           sub: "festival",
-          name: "Vintage Alpine Winter Carousel",
-          shortLabel: "Carousel",
+          name: "Tiovivo vintage de invierno",
+          shortLabel: "Tiovivo",
           cost: 480,
           kind: "amenity",
           spriteCandidates: ["winter_carousel_f0", "winter_carousel", "schirmbar_umbrella_f0"],
-          desc: "Crimson-and-gold striped fairground pavilion spinning with painted horses & warm bulb strings!",
+          desc: "Pabellón de feria rojo y dorado con caballitos giratorios y guirnaldas cálidas.",
         },
         {
           id: "gluhwein_pyramid",
           sub: "festival",
-          name: "Spinning Glühwein Christmas Pyramid",
-          shortLabel: "Xmas Pyramid",
+          name: "Pirámide navideña de vino caliente",
+          shortLabel: "Pirámide nav.",
           cost: 340,
           kind: "amenity",
           spriteCandidates: ["gluhwein_pyramid_f0", "gluhwein_pyramid", "christmas_market_stall_f0"],
-          desc: "3-tier carved wooden Weihnachtspyramide with candle-spun rotor blades & mulled-wine counter!",
+          desc: "Pirámide tallada de 3 pisos con aspas giratorias y mostrador de glühwein.",
         },
         {
           id: "ice_palace_arch",
           sub: "festival",
-          name: "Illuminated Crystal Ice Palace",
-          shortLabel: "Ice Palace",
+          name: "Palacio de hielo cristalino iluminado",
+          shortLabel: "Palacio hielo",
           cost: 440,
           kind: "amenity",
           spriteCandidates: ["ice_palace_arch_f0", "ice_palace_arch", "ice_hotel_suite_f0"],
-          desc: "Translucent turquoise glacier-brick turrets & Gothic archway glowing cyan-violet at night!",
+          desc: "Torres translúcidas de hielo glaciar que brillan en tonos cian y violeta de noche.",
         },
         {
           id: "giant_snow_sculpture",
           sub: "festival",
-          name: "Festival Giant Snow Dragon",
-          shortLabel: "Snow Dragon",
+          name: "Dragón gigante de nieve del festival",
+          shortLabel: "Dragón nieve",
           cost: 310,
           kind: "amenity",
           spriteCandidates: [
@@ -1883,23 +1883,23 @@
             "giant_snow_sculpture",
             "crystal_ice_sculpture",
           ],
-          desc: "Monumental Sapporo-style carved snow dragon & Matterhorn centerpiece where ice artisans chisel!",
+          desc: "Monumental dragón tallado en nieve estilo Sapporo donde trabajan los escultores.",
         },
         {
           id: "fireworks_mortar",
           sub: "festival",
-          name: "Grand Fireworks Mortar Pad",
-          shortLabel: "Fireworks",
+          name: "Batería de fuegos artificiales",
+          shortLabel: "Pirotecnia",
           cost: 290,
           kind: "amenity",
           spriteCandidates: ["fireworks_mortar_f0", "fireworks_mortar", "gazex_blaster"],
-          desc: "Launches pixel-art golden willow & peony starburst shells (click in Inspect or press [F] Finale)!",
+          desc: "Lanza palmeras doradas y peonías de píxeles (haz clic al inspeccionar o pulsa [F]).",
         },
         {
           id: "festival_bunting_arch",
           sub: "festival",
-          name: "Festival Pennant & Bulb Canopy",
-          shortLabel: "Fest Bunting",
+          name: "Guirnalda festiva de banderines y luces",
+          shortLabel: "Banderines",
           cost: 75,
           kind: "amenity",
           dragPaint: true,
@@ -1911,135 +1911,135 @@
             "festival_bunting_arch_ns",
             "street_light_garland_ns_f0",
           ],
-          desc: "Drag crisscross Swiss/Bavarian carnival pennants & warm Edison bulbs along streets ([R] rotates).",
+          desc: "Arrastra banderines suizos y bombillas cálidas sobre las calles ([R] rota).",
         },
         {
           id: "gondola_dj_booth",
           sub: "festival",
-          name: "Upcycled Red Gondola DJ Booth",
-          shortLabel: "Gondola DJ",
+          name: "Cabina DJ en telecabina rojo",
+          shortLabel: "DJ Cabina",
           cost: 360,
           kind: "amenity",
           spriteCandidates: ["gondola_dj_booth_f0", "gondola_dj_booth", "alphorn_band_stage_f0"],
-          desc: "Vintage Zermatt gondola cabin on a snow deck with turntables, subwoofers & pulsing party lights!",
+          desc: "Antigua cabina de Zermatt reconvertida con platos, altavoces y luces de fiesta.",
         },
         {
           id: "snow_cinema_screen",
           sub: "festival",
-          name: "Snow-Bank Outdoor Winter Cinema",
-          shortLabel: "Snow Cinema",
+          name: "Cine de invierno al aire libre",
+          shortLabel: "Cine nieve",
           cost: 330,
           kind: "amenity",
           spriteCandidates: ["snow_cinema_screen_f0", "snow_cinema_screen", "trail_map_board"],
-          desc: "Timber projection screen playing pixel ski-jump films beside plaid-blanket log benches!",
+          desc: "Pantalla de madera que proyecta saltos de esquí frente a bancos con mantas de cuadros.",
         },
         {
           id: "alpine_photo_frame",
           sub: "festival",
-          name: "Panoramic Selfie Frame & Swing",
-          shortLabel: "Selfie Swing",
+          name: "Marco panorámico de selfies y columpio",
+          shortLabel: "Foto swing",
           cost: 195,
           kind: "amenity",
           spriteCandidates: ["alpine_photo_frame_f0", "alpine_photo_frame", "trail_map_board"],
-          desc: "Giant carved ZERMATT wooden frame & rope swing where guests & Yetis pose for flash selfies!",
+          desc: "Gran marco tallado de madera y columpio donde turistas y yetis posan para fotos.",
         },
 
         // 11 Après-Ski, Christmas Market, Wellness & Festoon Lighting (`sub: "market"`)
         {
           id: "schirmbar_umbrella",
           sub: "market",
-          name: "Glass-Walled Après Schirmbar",
+          name: "Bar paraguas après-ski acristalado",
           shortLabel: "Schirmbar",
           cost: 260,
           kind: "amenity",
           spriteCandidates: ["schirmbar_umbrella_f0", "schirmbar_umbrella"],
-          desc: "Iconic round glass-enclosed umbrella bar where après revelers clink mugs!",
+          desc: "Icónico bar circular bajo paraguas acristalado donde brindan los esquiadores.",
         },
         {
           id: "cocoa_kiosk",
           sub: "market",
-          name: "Steaming Hot Cocoa Kiosk",
-          shortLabel: "Cocoa Hut",
+          name: "Puesto de chocolate caliente humeante",
+          shortLabel: "Chocolate",
           cost: 160,
           kind: "amenity",
           spriteCandidates: ["cocoa_kiosk_f0", "cocoa_kiosk"],
-          desc: "Copper-pot marshmallow hot chocolate stand restoring +30% guest warmth.",
+          desc: "Puesto de cacao con nubes que restaura un +30% de calor a los visitantes.",
         },
         {
           id: "christmas_market_stall",
           sub: "market",
-          name: "Garland Christmas Market Stall",
-          shortLabel: "Xmas Stall",
+          name: "Puesto del mercado navideño",
+          shortLabel: "Puesto nav.",
           cost: 175,
           kind: "amenity",
           spriteCandidates: ["christmas_market_stall_f0", "christmas_market_stall"],
-          desc: "Pine-garlanded timber market booth selling gingerbread, ornaments & Glühwein!",
+          desc: "Caseta decorada con abeto que vende pan de jengibre, adornos y glühwein.",
         },
         {
           id: "chestnut_cart",
           sub: "market",
-          name: "Glowing Roasted-Chestnut Cart",
-          shortLabel: "Chestnuts",
+          name: "Carro de castañas asadas",
+          shortLabel: "Castañas",
           cost: 135,
           kind: "amenity",
           spriteCandidates: ["chestnut_cart_f0", "chestnut_cart"],
-          desc: "Spoked wooden street cart with glowing coal brazier roasting sweet marroni.",
+          desc: "Carro callejero de madera con brasero encendido asando dulces castañas.",
         },
         {
           id: "cedar_hottub",
           sub: "market",
-          name: "Steaming Cedar Barrel Hot Tub",
-          shortLabel: "Hot Tub",
+          name: "Bañera exterior de cedro humeante",
+          shortLabel: "Jacuzzi",
           cost: 210,
           kind: "amenity",
           spriteCandidates: ["cedar_hottub_f0", "cedar_hottub"],
-          desc: "Outdoor copper-banded cedar tub where happy bathers soak in rising steam!",
+          desc: "Tina de cedro con aros de cobre donde los huéspedes se bañan entre vapor.",
         },
         {
           id: "barrel_sauna",
           sub: "market",
-          name: "Nordic Cedar Barrel Sauna",
+          name: "Sauna nórdica de barril de cedro",
           shortLabel: "Sauna",
           cost: 230,
           kind: "amenity",
           spriteCandidates: ["barrel_sauna_f0", "barrel_sauna"],
-          desc: "Cozy horizontal pine barrel sauna with glowing stove porthole & snow roof.",
+          desc: "Acogedora sauna horizontal de pino con ojo de buey iluminado y techo nevado.",
         },
         {
           id: "firepit_lounge",
           sub: "market",
-          name: "Crackling Stone Firepit Lounge",
-          shortLabel: "Firepit",
+          name: "Hoguera circular de piedra",
+          shortLabel: "Hoguera",
           cost: 150,
           kind: "amenity",
           spriteCandidates: ["firepit_lounge_f0", "firepit_lounge"],
-          desc: "Circular granite fire ring with log benches casting warm flickering light.",
+          desc: "Anillo de granito con troncos de asiento alrededor de un cálido fuego crepitante.",
         },
         {
           id: "heated_patio_tables",
           sub: "market",
-          name: "Outdoor Fondue Patio & Heaters",
-          shortLabel: "Patio Dine",
+          name: "Terraza de fondue con estufas",
+          shortLabel: "Terraza bar",
           cost: 165,
           kind: "amenity",
           spriteCandidates: ["heated_patio_tables_f0", "heated_patio_tables"],
-          desc: "Sun-terrace tables under mushroom heat lamps where diners share cheese fondue!",
+          desc: "Mesas bajo estufas exteriores donde los comensales comparten fondue de queso.",
         },
         {
           id: "holiday_tree",
           sub: "market",
-          name: "Twinkling Village Holiday Tree",
-          shortLabel: "Holiday Tree",
+          name: "Abeto navideño iluminado de la plaza",
+          shortLabel: "Árbol nav.",
           cost: 140,
           kind: "amenity",
           spriteCandidates: ["holiday_tree_f0", "holiday_tree"],
-          desc: "Grand village spruce draped in twinkling fairy lights & a golden crest star!",
+          desc: "Gran abeto del pueblo envuelto en luces parpadeantes y una estrella dorada.",
         },
         {
           id: "street_light_garland",
           sub: "market",
-          name: "Edison-Bulb Garland Street Arch",
-          shortLabel: "Garland",
+          name: "Arco de guirnaldas y bombillas Edison",
+          shortLabel: "Guirnalda",
           cost: 65,
           kind: "amenity",
           dragPaint: true,
@@ -2053,274 +2053,274 @@
             "street_light_garland_ew_f0",
             "street_light_garland_ns",
           ],
-          desc: "Festive pine-and-bulb garland spanning cobblestone promenades ([R] rotates).",
+          desc: "Festiva guirnalda de pino y bombillas sobre los paseos empedrados ([R] rota).",
         },
         {
           id: "alpine_lamp",
           sub: "market",
-          name: "Wrought-Iron Village Lantern",
-          shortLabel: "Lantern",
+          name: "Farola clásica de hierro forjado",
+          shortLabel: "Farola",
           cost: 45,
           kind: "amenity",
           dragPaint: true,
           spriteCandidates: ["alpine_lamp_f0", "alpine_lamp"],
-          desc: "Classic brass-and-iron street lamp casting cozy golden pools on snowy paths.",
+          desc: "Lámpara tradicional de latón y hierro que proyecta luz dorada en la nieve.",
         },
 
         // 10 Pond Hockey, Curling, Ice Rink, Stage & Village Props (`sub: "rink"`)
         {
           id: "ice_rink_pad",
           sub: "rink",
-          name: "Timber-Boarded Ice Rink Pad",
-          shortLabel: "Ice Rink",
+          name: "Pista de patinaje con valla de madera",
+          shortLabel: "Pista hielo",
           cost: 190,
           kind: "amenity",
           dragPaint: true,
           spriteCandidates: ["ice_rink_pad_f0", "ice_rink_pad"],
-          desc: "Polished village skating rink welcoming figure skaters, penguin aids & Zambonis!",
+          desc: "Pista pulida del pueblo para patinaje artístico, ayudantes pingüino y Zamboni.",
         },
         {
           id: "ice_curling_lane",
           sub: "rink",
-          name: "Bavarian Ice Curling Sheet",
+          name: "Pista bávara de curling",
           shortLabel: "Curling",
           cost: 205,
           kind: "amenity",
           spriteCandidates: ["ice_curling_lane_f0", "ice_curling_lane"],
-          desc: "Painted red-and-blue bullseye house where curling players slide granite stones!",
+          desc: "Diana roja y azul donde los jugadores deslizan piedras de granito.",
         },
         {
           id: "pond_hockey_goal",
           sub: "rink",
-          name: "Red-Frame Pond Hockey Goal",
-          shortLabel: "Hockey Goal",
+          name: "Portería roja de hockey sobre hielo",
+          shortLabel: "Portería",
           cost: 95,
           kind: "amenity",
           rotMode: "axis",
           variants: { ns: "pond_hockey_goal_ns", ew: "pond_hockey_goal_ew" },
           spriteCandidates: ["pond_hockey_goal_ns", "pond_hockey_goal_ew"],
-          desc: "Sparks live 3v3 Red vs. Blue pond hockey games with sliding pucks & goal cheers ([R])!",
+          desc: "Activa partidos 3v3 en vivo con disco deslizante y vítores de gol ([R]).",
         },
         {
           id: "alphorn_band_stage",
           sub: "rink",
-          name: "Festive Swiss Alphorn Stage",
-          shortLabel: "Alphorn Stg",
+          name: "Escenario festivo de trompa alpina",
+          shortLabel: "Escenario",
           cost: 245,
           kind: "amenity",
           spriteCandidates: ["alphorn_band_stage_f0", "alphorn_band_stage"],
-          desc: "Garlanded wooden pavilion where traditional Alphorn musicians perform!",
+          desc: "Pabellón de madera engalanado donde tocan músicos de trompa suiza.",
         },
         {
           id: "ski_lockers",
           sub: "rink",
-          name: "Heated Base-Area Ski Lockers",
-          shortLabel: "Ski Lockers",
+          name: "Taquillas calefactadas de esquí",
+          shortLabel: "Taquillas",
           cost: 85,
           kind: "amenity",
           spriteCandidates: ["ski_lockers"],
-          desc: "Cedar gear cubbies & boot-warmer lockers beside lift terminals.",
+          desc: "Armarios de cedro y secabotas junto a las terminales de remonte.",
         },
         {
           id: "frozen_fountain",
           sub: "rink",
-          name: "Icicle-Draped Stone Fountain",
-          shortLabel: "Fountain",
+          name: "Fuente de piedra con carámbanos",
+          shortLabel: "Fuente",
           cost: 155,
           kind: "amenity",
           spriteCandidates: ["frozen_fountain_f0", "frozen_fountain"],
-          desc: "Tiered plaza fountain shimmering with crystalline icicles & bubbling spring water.",
+          desc: "Fuente de plaza escalonada con brillantes carámbanos y agua burbujeante.",
         },
         {
           id: "crystal_ice_sculpture",
           sub: "rink",
-          name: "Chiselled Ice Stag Sculpture",
-          shortLabel: "Ice Stag",
+          name: "Escultura de ciervo en hielo",
+          shortLabel: "Ciervo hielo",
           cost: 130,
           kind: "amenity",
           spriteCandidates: ["crystal_ice_sculpture"],
-          desc: "Translucent hand-carved alpine stag sculpture — a favorite selfie landmark!",
+          desc: "Escultura translúcida tallada a mano: uno de los puntos favoritos para fotos.",
         },
         {
           id: "trail_map_board",
           sub: "rink",
-          name: "Painted Mountain Panorama Map",
-          shortLabel: "Trail Map",
+          name: "Panel panorámico de pistas",
+          shortLabel: "Mapa pistas",
           cost: 55,
           kind: "amenity",
           spriteCandidates: ["trail_map_board"],
-          desc: "Gabled timber trail map board showing Green, Blue & Black-Diamond ski runs.",
+          desc: "Cartel de madera con el plano de pistas verdes, azules y negras.",
         },
         {
           id: "ski_rack_bench",
           sub: "rink",
-          name: "Cedar Ski-Rack & Boot Bench",
-          shortLabel: "Ski Rack",
+          name: "Banco y portaesquís de cedro",
+          shortLabel: "Portaesquís",
           cost: 40,
           kind: "amenity",
           rotMode: "dir",
           variants: { sw: "ski_rack_bench_sw", se: "ski_rack_bench_se" },
           spriteCandidates: ["ski_rack_bench_sw", "ski_rack_bench_se"],
-          desc: "Resting bench with colorful racked skis & poles outside lodges ([R] toggles SW/SE).",
+          desc: "Banco de descanso con esquís y bastones coloridos junto a refugios ([R] alterna SO/SE).",
         },
         {
           id: "snowman_trio",
           sub: "rink",
-          name: "Cheerful Alpine Snowman Trio",
-          shortLabel: "Snowmen",
+          name: "Trío alegre de muñecos de nieve",
+          shortLabel: "Muñecos",
           cost: 35,
           kind: "amenity",
           spriteCandidates: ["snowman_trio"],
-          desc: "Three scarf-wrapped snowmen where kids gather to roll snowballs & build!",
+          desc: "Tres muñecos con bufanda donde los niños juegan y hacen bolas de nieve.",
         },
 
         // 13 Multi-Scale Alpine Forests, Granite Crags, Ice Caves & Wildlife (`sub: "forest"`)
         {
           id: "spruce_tall_v0",
           sub: "forest",
-          name: "Towering Snow Norway Spruce",
-          shortLabel: "Tall Spruce",
+          name: "Abeto rojo gigante nevado",
+          shortLabel: "Abeto alto",
           cost: 25,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["spruce_tall_v0", "spruce_tall_v1"],
           spriteCandidates: ["spruce_tall_v0", "spruce_tall_v1"],
-          desc: "Old-growth evergreen heavily pillowed in fresh snow (auto-alternates v0/v1).",
+          desc: "Conífera centenaria cubierta de nieve fresca (alterna variantes v0/v1).",
         },
         {
           id: "spruce_med_v0",
           sub: "forest",
-          name: "Medium Alpine Spruce",
-          shortLabel: "Med Spruce",
+          name: "Abeto alpino mediano",
+          shortLabel: "Abeto medio",
           cost: 20,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["spruce_med_v0", "spruce_med_v1"],
           spriteCandidates: ["spruce_med_v0", "spruce_med_v1"],
-          desc: "Mid-canopy snow-laden conifer framing ski pistes & glades (auto-alternates v0/v1).",
+          desc: "Árbol nevado de porte medio para enmarcar pistas y claros (alterna v0/v1).",
         },
         {
           id: "golden_larch_v0",
           sub: "forest",
-          name: "Golden Winter Alpine Larch",
-          shortLabel: "Gold Larch",
+          name: "Alerce alpino dorado de invierno",
+          shortLabel: "Alerce dor.",
           cost: 26,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["golden_larch_v0", "golden_larch_v1"],
           spriteCandidates: ["golden_larch_v0", "golden_larch_v1"],
-          desc: "Warm amber-gold needles dusted with frost — adds rich color contrast against snow!",
+          desc: "Agujas ámbar y doradas con escarcha que dan un cálido contraste a la nieve.",
         },
         {
           id: "weeping_hemlock_v0",
           sub: "forest",
-          name: "Weeping Mountain Hemlock",
-          shortLabel: "Hemlock",
+          name: "Cicuta llorona de montaña",
+          shortLabel: "Cicuta",
           cost: 24,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["weeping_hemlock_v0", "weeping_hemlock_v1"],
           spriteCandidates: ["weeping_hemlock_v0", "weeping_hemlock_v1"],
-          desc: "Graceful drooping blue-green hemlock boughs heavy with alpine powder.",
+          desc: "Elegantes ramas verdeazules caídas bajo el peso de la nieve polvo.",
         },
         {
           id: "dwarf_krummholz_v0",
           sub: "forest",
-          name: "Timberline Dwarf Krummholz",
-          shortLabel: "Krummholz",
+          name: "Pino enano de límite arbóreo",
+          shortLabel: "Pino enano",
           cost: 16,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["dwarf_krummholz_v0", "dwarf_krummholz_v1"],
           spriteCandidates: ["dwarf_krummholz_v0", "dwarf_krummholz_v1"],
-          desc: "Wind-sculpted low timberline mugo pine cushions for high ridges (Lv 2–4).",
+          desc: "Cojines bajos de pino moldeados por el viento para crestas altas (niv. 2–4).",
         },
         {
           id: "frosted_birch_v0",
           sub: "forest",
-          name: "Frosted Silver Paper Birch",
-          shortLabel: "Silver Birch",
+          name: "Abedul plateado escarchado",
+          shortLabel: "Abedul",
           cost: 22,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["frosted_birch_v0", "frosted_birch_v1"],
           spriteCandidates: ["frosted_birch_v0", "frosted_birch_v1"],
-          desc: "Delicate white-barked winter birch clump with hoarfrost twigs along creeks.",
+          desc: "Delicados troncos blancos con ramitas escarchadas junto a los arroyos.",
         },
         {
           id: "alpine_shrub_cluster",
           sub: "forest",
-          name: "Winter Heather & Snowberry Shrubs",
-          shortLabel: "Shrubs",
+          name: "Arbustos de brezo y bayas de nieve",
+          shortLabel: "Arbustos",
           cost: 14,
           kind: "flora",
           dragPaint: true,
           spriteCandidates: ["alpine_shrub_cluster"],
-          desc: "Low russet heather & snowberry underbrush breaking up bare snow clearings.",
+          desc: "Maleza baja invernal para dar textura a los claros nevados.",
         },
         {
           id: "fallen_snow_log",
           sub: "forest",
-          name: "Snow-Blanketed Fallen Pine Log",
-          shortLabel: "Snow Log",
+          name: "Tronco de pino caído nevado",
+          shortLabel: "Tronco nev.",
           cost: 15,
           kind: "flora",
           spriteCandidates: ["fallen_snow_log"],
-          desc: "Mossy weathered larch trunk pillowed in deep forest powder.",
+          desc: "Viejo tronco musgoso cubierto por un manto de nieve profunda.",
         },
         {
           id: "summit_crag_v0",
           sub: "forest",
-          name: "Matterhorn Granite Crag",
-          shortLabel: "Granite Crag",
+          name: "Risco de granito tipo Cervino",
+          shortLabel: "Risco",
           cost: 35,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["summit_crag_v0", "summit_crag_v1"],
           spriteCandidates: ["summit_crag_v0", "summit_crag_v1"],
-          desc: "Jagged snow-veined granite spire for dramatic summit skylines & cliffs.",
+          desc: "Aguja afilada de granito veteada de nieve para recortar el horizonte de cumbres.",
         },
         {
           id: "snow_boulder_v0",
           sub: "forest",
-          name: "Glacial Erratic Snow Boulder",
-          shortLabel: "Boulder",
+          name: "Roca errática glaciar nevada",
+          shortLabel: "Roca",
           cost: 18,
           kind: "flora",
           dragPaint: true,
           naturalPair: ["snow_boulder_v0", "snow_boulder_v1"],
           spriteCandidates: ["snow_boulder_v0", "snow_boulder_v1"],
-          desc: "Chiseled alpine granite boulders capped with wind-packed snow.",
+          desc: "Bloques tallados de granito alpino coronados por nieve compacta.",
         },
         {
           id: "glacier_ice_cave",
           sub: "forest",
-          name: "Glowing Blue Glacier Ice Cave",
-          shortLabel: "Ice Cave",
+          name: "Cueva glaciar azul luminosa",
+          shortLabel: "Cueva hielo",
           cost: 95,
           kind: "flora",
           spriteCandidates: ["glacier_ice_cave"],
-          desc: "Three-spire turquoise serac grotto glowing with ethereal blue ice light — draws hikers!",
+          desc: "Gruta de seracs turquesa con brillo azul etéreo que atrae excursionistas.",
         },
         {
           id: "wildlife_feeding_rack",
           sub: "forest",
-          name: "Alpine Deer & Ibex Hay Crib",
-          shortLabel: "Deer Crib",
+          name: "Comedero de heno para ciervos e íbices",
+          shortLabel: "Comedero",
           cost: 45,
           kind: "flora",
           spriteCandidates: ["wildlife_feeding_rack"],
-          desc: "Roofed timber hay manger attracting wild Red Deer & Alpine Ibex to forest glades!",
+          desc: "Pesebre techado que atrae ciervos rojos e íbices alpinos a los claros del bosque.",
         },
         {
           id: "eagle_eyrie_crag",
           sub: "forest",
-          name: "Golden Eagle Eyrie Spire",
-          shortLabel: "Eagle Eyrie",
+          name: "Aguja nido del águila real",
+          shortLabel: "Nido águila",
           cost: 85,
           kind: "flora",
           spriteCandidates: ["eagle_eyrie_crag"],
-          desc: "High granite pinnacle with cliffside twig eyrie where Golden Eagles soar overhead!",
+          desc: "Alto pináculo con nido de ramas donde sobrevuelan las águilas reales.",
         },
       ],
     },
@@ -2332,12 +2332,12 @@
   const SPECIAL_TOOLS = {
     bulldoze: {
       id: "bulldoze",
-      name: "Clear Structure, Lift or Tree",
-      shortLabel: "Clear",
+      name: "Demoler edificio, remonte o árbol",
+      shortLabel: "Demoler",
       cost: 0,
       kind: "bulldoze",
       dragPaint: true,
-      desc: "Click or drag to clear buildings, walkways, trees, or demolish an entire ski lift line.",
+      desc: "Haz clic o arrastra para borrar edificios, paseos, árboles o una línea entera de remonte.",
     },
   };
 
@@ -2385,70 +2385,70 @@
   // Rich Inspector Biographies for All v3 Festival, Sky, Slope & Sled Entities (#125 & #139)
   const ENTITY_INSPECTOR_DEFAULTS = {
     hot_air_balloon: {
-      name: "Montgolfier Alpine Balloon",
-      badge: "Hot-Air Balloon",
-      action: "Drifting serenely above the Matterhorn amphitheater",
-      thought: "Look at the Ferris Wheel and ski trails glowing across the valley!",
+      name: "Globo alpino Montgolfier",
+      badge: "Globo aerostático",
+      action: "Flotando serenamente sobre el anfiteatro del Cervino",
+      thought: "¡Mira cómo brillan la noria y las pistas iluminadas en el valle!",
     },
     alpine_paraglider: {
-      name: "Thermal Ridge Paraglider",
-      badge: "Summit Paraglider",
-      action: "Banking graceful figure-8 thermals off the summit crags",
-      thought: "Best view in the Swiss Alps — soaring right beside the gondolas!",
+      name: "Parapente de cresta térmica",
+      badge: "Parapente cumbre",
+      action: "Trazando elegantes ochos en las corrientes térmicas",
+      thought: "¡La mejor vista de los Alpes suizos, volando junto a las cabinas!",
     },
     torchlight_skier: {
-      name: "Torchlight Parade Instructor",
-      badge: "Torchlight Parade",
-      action: "Carving synchronized S-turns with a blazing magnesium flare",
-      thought: "A ribbon of golden fire winding from the summit down to town!",
+      name: "Monitor del descenso de antorchas",
+      badge: "Desfile antorchas",
+      action: "Enlazando giros sincronizados con una bengala ardiente",
+      thought: "¡Un río de fuego dorado bajando desde la cumbre hasta el pueblo!",
     },
     retro_neon_skier: {
-      name: "80s Neon Freestyle Hotdogger",
-      badge: "Retro Freestyler",
-      action: "Throwing daffy & spread-eagle tricks off terrain-park kickers",
-      thought: "Electric neon chevron suit and fresh corduroy — totally radical!",
+      name: "Freestyler neón de los 80",
+      badge: "Freestyle retro",
+      action: "Clavando trucos daffy y saltos abiertos en los kickers",
+      thought: "¡Mono neón retro y pista de pana fresca: una pasada total!",
     },
     davos_toboggan_pair: {
-      name: "Davos Wooden Toboggan Pair",
-      badge: "Family Sledders",
-      action: "Zipping down the snow lane on a classic ash-wood Davos sled",
-      thought: "Lean into the snowy berm — hold onto your pom-pom beanie!",
+      name: "Pareja en trineo de madera Davos",
+      badge: "Trineo familiar",
+      action: "Bajando a toda velocidad por el carril nevado en trineo de fresno",
+      thought: "¡Inclínate en la curva y sujétate bien el gorro!",
     },
     husky_dogsled: {
-      name: "Siberian Husky Dogsled Team",
-      badge: "Husky Musher",
-      action: "Mushing briskly along frosted Nordic pine trails",
-      thought: "Good dogs! Crisp powder underfoot and sleigh bells echoing.",
+      name: "Trineo de huskies siberianos",
+      badge: "Musher de huskies",
+      action: "Avanzando con brío por las sendas heladas de pinos",
+      thought: "¡Buen equipo! Nieve crujiente y cascabeles resonando.",
     },
     coaster_sled: {
-      name: "Alpine Gravity Coaster Rider",
-      badge: "Mountain Coaster",
-      action: "Banking full-tilt along tubular steel mountain-coaster rails",
-      thought: "Hands in the air through the hairpin turn — what a rush!",
+      name: "Piloto de montaña rusa alpina",
+      badge: "Montaña rusa",
+      action: "Tomando curvas peraltadas sobre los raíles tubulares de acero",
+      thought: "¡Manos arriba en la horquilla, vaya subidón!",
     },
     yeti_mascot: {
-      name: "Barni the Alpine Yeti",
-      badge: "Resort Mascot",
-      action: "Waving to delighted kids & posing for Winter Festival selfies",
-      thought: "Warm striped scarf, roasted almonds, and high-fives for everyone!",
+      name: "Barni el Yeti alpino",
+      badge: "Mascota estación",
+      action: "Saludando a los niños y posando para selfies del festival",
+      thought: "¡Bufanda a rayas calentita, almendras tostadas y choques de mano!",
     },
     festival_parade_trio: {
-      name: "Trycheln & Accordion Folk Trio",
-      badge: "Festival Parade",
-      action: "Ringing Swiss brass cowbells & playing festive folk polkas",
-      thought: "Accordion melodies echoing off timber chalets warm the whole square!",
+      name: "Trío folclórico de cencerros y acordeón",
+      badge: "Desfile festivo",
+      action: "Haciendo sonar cencerros suizos y tocando alegres polcas",
+      thought: "¡Las melodías de acordeón calientan toda la plaza!",
     },
     ice_artisan: {
-      name: "Sapporo Ice-Carving Artisan",
-      badge: "Master Sculptor",
-      action: "Chiseling crystalline facets on snow dragons & glacier arches",
-      thought: "Just one more bevel so the dragon wing catches the lantern light!",
+      name: "Maestro escultor de hielo Sapporo",
+      badge: "Maestro escultor",
+      action: "Tallando facetas cristalinas en dragones de nieve y arcos",
+      thought: "¡Solo un bisel más para que el ala refleje los faroles!",
     },
     slope_photographer: {
-      name: "Alpine Action Photographer",
-      badge: "Pro Telephoto",
-      action: "Framing crisp strobe-lit powder turns & summit portraits",
-      thought: "Nailed the powder roostertail right in front of the Matterhorn!",
+      name: "Fotógrafo alpino de acción",
+      badge: "Teleobjetivo Pro",
+      action: "Captando nítidos giros con flash y retratos de cumbre",
+      thought: "¡Estela de nieve clavada justo delante del Cervino!",
     },
   };
 
@@ -2456,74 +2456,74 @@
   const FALLBACK_CHALLENGES = [
     {
       id: "first_chairlift",
-      title: "First Mountain Lift",
-      desc: "Operate at least 1 Chairlift, Gondola, or Tram hauling skiers uphill.",
+      title: "Primer remonte de montaña",
+      desc: "Opera al menos 1 telesilla, telecabina o teleférico subiendo esquiadores.",
       reward: 350,
     },
     {
       id: "summit_gondola",
-      title: "Matterhorn Summit Observatory",
-      desc: "Connect a Summit Gondola/3S Tram or crown Lv 3–4 with a Sphinx Observatory.",
+      title: "Observatorio de cumbre del Cervino",
+      desc: "Conecta un telecabina/3S o corona el niv. 3–4 con el Observatorio Sphinx.",
       reward: 650,
     },
     {
       id: "ski_school_ducklings",
-      title: "Ski-School Duckling Parade",
-      desc: "Pair a Kids Ski-School Lodge with a Magic Carpet or Green Run.",
+      title: "Desfile de la escuela infantil",
+      desc: "Combina la escuela de esquí con una cinta mágica o una pista verde.",
       reward: 400,
     },
     {
       id: "terrain_park",
-      title: "Mountain Coaster & Freestyle Park",
-      desc: "Thrill riders with a Mountain Coaster, Big-Air kickers, or rainbow rails.",
+      title: "Montaña rusa y parque freestyle",
+      desc: "Emociona a los visitantes con un coaster alpino, saltos Big-Air o cajones.",
       reward: 500,
     },
     {
       id: "world_cup_race",
-      title: "World-Cup Slalom Classic",
-      desc: "Set a Race Start Hut, Slalom/GS gates & LED Finish Timing Arch.",
+      title: "Clásico de eslalon Copa del Mundo",
+      desc: "Coloca caseta de salida, puertas de eslalon/gigante y arco LED de meta.",
       reward: 500,
     },
     {
       id: "pond_hockey_classic",
-      title: "Frozen Lagoon Classic",
-      desc: "Host Pond Hockey, Curling, or Ice Skating on the frozen lake.",
+      title: "Clásico de la laguna helada",
+      desc: "Acoge hockey sobre hielo, curling o patinaje en el lago helado.",
       reward: 450,
     },
     {
       id: "cascading_hydrology",
-      title: "Skybridge & Waterfall Gorge",
-      desc: "Span a rushing Meltwater Waterfall with a Skybridge, Viaduct, or Covered Bridge.",
+      title: "Pasarela y garganta de cascadas",
+      desc: "Cruza una cascada de deshielo con pasarela, viaducto o puente cubierto.",
       reward: 450,
     },
     {
       id: "night_lights",
-      title: "Night Mode 2.0 & Torchlight Ski",
-      desc: "Illuminate pistes with Slope Floodlights, Neon Masts & Festival Bunting.",
+      title: "Modo noche 2.0 y antorchas",
+      desc: "Ilumina las pistas con focos, torres de neón y banderines festivos.",
       reward: 450,
     },
     {
       id: "fresh_corduroy",
-      title: "Velvet Corduroy Fleet",
-      desc: "Maintain 85%+ piste quality with Snowcat & Winch-Cat Garages.",
+      title: "Flota de pana aterciopelada",
+      desc: "Mantén las pistas al 85%+ con cocheras de pisapistas y cabrestantes.",
       reward: 500,
     },
     {
       id: "grand_hospitality",
-      title: "Winter Festival & 2×2 Landmarks",
-      desc: "Operate a Timber Ferris Wheel, Grand Hotel, Thermal Spa, or Winter Carousel.",
+      title: "Festival de invierno e hitos 2×2",
+      desc: "Opera una noria de madera, Gran Hotel, spa termal o tiovivo invernal.",
       reward: 750,
     },
     {
       id: "peak_rush",
-      title: "190-Guest Winter Carnival",
-      desc: "Host a bustling resort of skiers, coaster riders, balloons & festival strollers.",
+      title: "Carnaval de invierno de 190 invitados",
+      desc: "Acoge a esquiadores, pilotos de coaster, globos y paseantes festivos.",
       reward: 650,
     },
     {
       id: "five_star_resort",
-      title: "4.7★ Premier Alpine Peak",
-      desc: "Achieve a 4.7★+ Resort Reputation across runs, lifts & festival village.",
+      title: "Estación alpina 4.7★ de prestigio",
+      desc: "Alcanza 4.7★+ de reputación entre pistas, remontes y pueblo festivo.",
       reward: 900,
     },
   ];
@@ -3339,7 +3339,7 @@
           if (this.dom.dockCollapseGlyph) this.dom.dockCollapseGlyph.innerHTML = "&#9662;";
         }
       }
-      this._setText(this.dom.gridExpandLabel, `${n}-Row`);
+      this._setText(this.dom.gridExpandLabel, `${n} filas`);
       this._syncDockSafeClearance();
       this._updateTrayScrollArrows();
       return this.dockRows;
@@ -3391,7 +3391,7 @@
     _ensureSubFilterChips(tab) {
       let list = this._subFilterBtnsByTab.get(tab.id);
       if (list) return list;
-      const filters = (tab && tab.subFilters) || [{ id: "all", label: "All" }];
+      const filters = (tab && tab.subFilters) || [{ id: "all", label: "Todo" }];
       list = [];
       for (let i = 0; i < filters.length; i++) {
         const sf = filters[i];
@@ -3429,7 +3429,7 @@
           pill.type = "button";
           pill.className = "subfilter-chip active";
           const lblSpan = document.createElement("span");
-          lblSpan.textContent = "Search All 5 Tabs";
+          lblSpan.textContent = "Buscar en 5 pestañas";
           const cntSpan = document.createElement("span");
           cntSpan.className = "subfilter-count";
           pill.appendChild(lblSpan);
@@ -3492,7 +3492,7 @@
       if (item.isLiftDrag) {
         const dragTag = document.createElement("span");
         dragTag.className = "palette-drag-tag";
-        dragTag.textContent = "DRAG";
+        dragTag.textContent = "ARR.";
         btn.appendChild(dragTag);
       } else if (item.rotMode) {
         rotBadgeEl = document.createElement("span");
@@ -3613,7 +3613,7 @@
         }
         this._setText(
           this._emptyTrayEl,
-          `No alpine items match "${this.searchQuery}" across 174 varieties.`
+          `No hay artículos que coincidan con "${this.searchQuery}" entre las 174 variedades.`
         );
         this.dom.dockTray.replaceChildren(this._emptyTrayEl);
         this._updateTrayScrollArrows();
@@ -3642,7 +3642,7 @@
           rec.card.classList.toggle("unaffordable", unaffordable);
         }
 
-        const wantCost = isSandbox ? "FREE" : rec.paidCostText;
+        const wantCost = isSandbox ? "GRATIS" : rec.paidCostText;
         if (rec.costText !== wantCost) {
           rec.costText = wantCost;
           this._setText(rec.costBadgeEl, wantCost);
@@ -3776,11 +3776,11 @@
         this.dom.tooltipCost,
         item.cost > 0
           ? isSandbox
-            ? "Free-Build"
+            ? "Modo libre"
             : item.isLiftDrag
-            ? `$${item.cost}+ line`
+            ? `$${item.cost}+ línea`
             : item.paidCostText || `$${item.cost}`
-          : "Tool"
+          : "Herram."
       );
       this._setText(this.dom.tooltipDesc, item.desc || "");
       if (this._tooltipHidden) {
@@ -4004,8 +4004,20 @@
       if (this.dom.mobBtnRotate) {
         this.dom.mobBtnRotate.classList.toggle("hidden", !canRotate);
       }
-      this._setText(this.dom.rotateBadge, rotTok);
-      this._setText(this.dom.mobRotateBadge, rotTok);
+      const rotDisp =
+        rotTok === "EW"
+          ? "E-O"
+          : rotTok === "NS"
+          ? "N-S"
+          : rotTok === "SW"
+          ? "SO"
+          : rotTok === "NW"
+          ? "NO"
+          : rotTok === "W"
+          ? "O"
+          : rotTok;
+      this._setText(this.dom.rotateBadge, rotDisp);
+      this._setText(this.dom.mobRotateBadge, rotDisp);
 
       if (this.canvas) {
         const panCur = Boolean(this.isPanning || this.spaceHeld);
@@ -4089,12 +4101,12 @@
 
       if (this.dom.liftDragBanner && !this.thumbMode) {
         const label = this.activeTool.shortLabel || meta.shortName || liftType;
-        const costStr = this._isSandbox() ? "Free" : `$${estCost}`;
+        const costStr = this._isSandbox() ? "Gratis" : `$${estCost}`;
         if (!isValid) {
-          this.dom.liftDragBanner.textContent = `${label}: Drag ≥${meta.minLen} tiles along N-S or E-W (${r1},${c1}) → (${r2},${c2}) · [Esc] cancel`;
+          this.dom.liftDragBanner.textContent = `${label}: Arrastra ≥${meta.minLen} casillas en N-S o E-O (${r1},${c1}) → (${r2},${c2}) · [Esc] cancelar`;
           this.dom.liftDragBanner.classList.add("invalid");
         } else {
-          this.dom.liftDragBanner.textContent = `${label}: (${r1},${c1}) → (${r2},${c2}) · ${len} tiles · ${costStr} · Release/Click to build`;
+          this.dom.liftDragBanner.textContent = `${label}: (${r1},${c1}) → (${r2},${c2}) · ${len} casillas · ${costStr} · Suelta/Clic para construir`;
           this.dom.liftDragBanner.classList.remove("invalid");
         }
         this._liftBannerVisible = true;
@@ -4149,8 +4161,8 @@
 
       if (!this._canAfford(cost)) {
         this.showToast({
-          eyebrow: "Insufficient Treasury",
-          message: `Need $${cost} to construct ${tool.name || liftType}.`,
+          eyebrow: "Fondos insuficientes",
+          message: `Necesitas $${cost} para construir ${tool.name || liftType}.`,
         });
         return false;
       }
@@ -4168,8 +4180,8 @@
         this._notifyWorldMutated();
       } else {
         this.showToast({
-          eyebrow: "Lift Alignment",
-          message: `Drag at least ${meta.minLen} clear tiles along N-S or E-W from Base to Upper Station.`,
+          eyebrow: "Alineación del remonte",
+          message: `Arrastra al menos ${meta.minLen} casillas despejadas en N-S o E-O desde la base hasta la estación superior.`,
         });
       }
       return ok;
@@ -4222,8 +4234,8 @@
       if (tool.kind !== "bulldoze" && !this._canAfford(cost)) {
         if (!opts.isDrag) {
           this.showToast({
-            eyebrow: "Insufficient Treasury",
-            message: `Need $${cost} for ${tool.name} (toggle Free-Build for unlimited budget).`,
+            eyebrow: "Fondos insuficientes",
+            message: `Necesitas $${cost} para ${tool.name} (activa Modo libre para presupuesto ilimitado).`,
           });
         }
         return false;
@@ -4668,8 +4680,8 @@
         }
       }
       this.showToast({
-        eyebrow: "Pyrotechnic Mortar Battery",
-        message: "Starburst Fireworks Shell Launched Over Alpine Peak!",
+        eyebrow: "Batería pirotécnica",
+        message: "¡Lanzamiento de fuegos artificiales sobre Alpine Peak!",
         iconKey: "fireworks_mortar_f0",
       });
       return launched;
@@ -4826,7 +4838,7 @@
         this.dom.btnInspFollow.classList.toggle("active", this.followEntity);
       }
       if (this.dom.inspFollowLabel) {
-        this._setText(this.dom.inspFollowLabel, this.followEntity ? "Following ●" : "Follow");
+        this._setText(this.dom.inspFollowLabel, this.followEntity ? "Siguiendo ●" : "Seguir");
       }
     }
 
@@ -5010,14 +5022,14 @@
             ent.stateLabel ||
             ent.action ||
             (defBio && defBio.action) ||
-            "Enjoying Alpine Peak Resort"
+            "Disfrutando de la estación Alpine Peak"
         );
         const rawThought = ent.thoughtText || (defBio && defBio.thought) || "";
         this._setText(
           this.dom.inspThought,
           rawThought
             ? `\u201C${String(rawThought).replace(/^["\u201C]|["\u201D]$/g, "")}\u201D`
-            : "\u201CCrisp winter mountain air and fresh snow!\u201D"
+            : "\u201C¡Aire puro de invierno y nieve recién caída!\u201D"
         );
 
         const hasMeters = typeof ent.warmth === "number" || typeof ent.thrill === "number";
@@ -5029,18 +5041,18 @@
           const warmth = Math.max(0, Math.min(100, Math.round(ent.warmth ?? 85)));
           const thrill = Math.max(0, Math.min(100, Math.round(ent.thrill ?? 80)));
           this._setFillScale(this.dom.inspWarmthFill, warmth);
-          this._setText(this.dom.inspWarmthVal, `Warmth ${warmth}%`);
+          this._setText(this.dom.inspWarmthVal, `Calor ${warmth}%`);
           this._setFillScale(this.dom.inspThrillFill, thrill);
-          this._setText(this.dom.inspThrillVal, `Thrill ${thrill}%`);
+          this._setText(this.dom.inspThrillVal, `Emoción ${thrill}%`);
         }
 
         const spent = ent.cashSpent !== undefined ? ent.cashSpent : ent.spent;
         this._setText(
           this.dom.inspMeta,
-          typeof spent === "number" ? `Spent $${Math.round(spent)}` : "Active"
+          typeof spent === "number" ? `Gastado $${Math.round(spent)}` : "Activo"
         );
         this.dom.btnInspFollow.dataset.mode = "follow";
-        this._setText(this.dom.inspFollowLabel, this.followEntity ? "Following ●" : "Follow");
+        this._setText(this.dom.inspFollowLabel, this.followEntity ? "Siguiendo ●" : "Seguir");
         this.dom.btnInspFollow.classList.toggle("active", this.followEntity);
         this.dom.inspectorCard.classList.remove("hidden");
         return;
@@ -5058,21 +5070,21 @@
         const lvTop = lift.topLevel !== undefined ? lift.topLevel : 3;
         this._setText(
           this.dom.inspAction,
-          `Hauling Guests Uphill (Lv ${lvBase} \u2192 Lv ${lvTop})`
+          `Subiendo esquiadores (Niv. ${lvBase} \u2192 Niv. ${lvTop})`
         );
         this._setText(
           this.dom.inspThought,
-          "\u201CCable & sheave tension nominal \u00B7 Smooth continuous loop.\u201D"
+          "\u201CTensión de cable y poleas óptima \u00B7 Circuito continuo.\u201D"
         );
         this.dom.inspMeters.classList.add("hidden");
         if (this.dom.inspStaticHeader) this.dom.inspStaticHeader.classList.remove("hidden");
         const towerCount = Array.isArray(lift.towers)
           ? lift.towers.length
           : (lift.lengthCells || 3) + 1;
-        this._setText(this.dom.inspMeta, `${towerCount} Nodes`);
+        this._setText(this.dom.inspMeta, `${towerCount} torres`);
         this.dom.btnInspFollow.dataset.mode = "center";
         this.dom.btnInspFollow.classList.remove("active");
-        this._setText(this.dom.inspFollowLabel, "Center Top");
+        this._setText(this.dom.inspFollowLabel, "Ir a cima");
         this.dom.inspectorCard.classList.remove("hidden");
         return;
       }
@@ -5121,7 +5133,7 @@
             this.getEntityPortraitDataUrl(spriteCand, true)
         );
         this._setText(this.dom.inspName, (toolMeta && toolMeta.name) || this._humanizeId(cleanId));
-        this._setText(this.dom.inspBadge, `(${r},${c}) Lv${elev}`);
+        this._setText(this.dom.inspBadge, `(${r},${c}) Niv.${elev}`);
         const wearPct =
           typeof cell.pisteQuality === "number"
             ? Math.round(cell.pisteQuality)
@@ -5134,21 +5146,21 @@
             (cell.surface === "groomed_piste" ||
               cell.surface === "mogul_chute" ||
               cell.surface === "tubing_chute")
-            ? `Snow Surface Quality: ${wearPct}% Corduroy`
-            : (toolMeta && toolMeta.desc) || "Alpine mountain terrain & village parcel."
+            ? `Calidad de la nieve: ${wearPct}% pana`
+            : (toolMeta && toolMeta.desc) || "Terreno de montaña alpina y parcela del pueblo."
         );
         this._setText(
           this.dom.inspThought,
           cleanId.startsWith("fireworks_mortar")
-            ? "\u201CClick this mortar pad again or press [F] to launch celebratory fireworks!\u201D"
-            : "\u201CSelect any of the 174 palette items below to build or groom.\u201D"
+            ? "\u201CHaz clic de nuevo en la batería o pulsa [F] para lanzar fuegos artificiales.\u201D"
+            : "\u201CElige cualquiera de las 174 variedades del catálogo inferior para construir o pisar.\u201D"
         );
         this.dom.inspMeters.classList.add("hidden");
         if (this.dom.inspStaticHeader) this.dom.inspStaticHeader.classList.remove("hidden");
-        this._setText(this.dom.inspMeta, `Lv ${elev}`);
+        this._setText(this.dom.inspMeta, `Niv. ${elev}`);
         this.dom.btnInspFollow.dataset.mode = "center";
         this.dom.btnInspFollow.classList.remove("active");
-        this._setText(this.dom.inspFollowLabel, "Center");
+        this._setText(this.dom.inspFollowLabel, "Centrar");
         this.dom.inspectorCard.classList.remove("hidden");
       }
     }
@@ -5234,8 +5246,8 @@
         this.dom.presetSelect &&
         this.dom.presetSelect.querySelector(`option[value="${this.currentPreset}"]`);
       this.showToast({
-        eyebrow: "Fresh 28×28 Alpine Peak",
-        message: `Generated ${opt ? opt.textContent : this.currentPreset} (Seed #${nextSeed})`,
+        eyebrow: "Nuevo pico alpino 28×28",
+        message: `Generado ${opt ? opt.textContent : this.currentPreset} (Semilla #${nextSeed})`,
       });
       return nextSeed;
     }
@@ -5278,10 +5290,10 @@
         this._setText(
           this.dom.atmoActiveLabel,
           canonical === "alpenglow"
-            ? "Alpenglow"
+            ? "Arrebol"
             : canonical === "night"
-            ? "Night Ski"
-            : "Bluebird Day"
+            ? "Nocturno"
+            : "Día despejado"
         );
       }
       return canonical;
@@ -5348,8 +5360,8 @@
         }, 14100);
       }
       this.showToast({
-        eyebrow: "Grand Winter Festival",
-        message: "Winter Festival Finale — Fireworks, Torchlight Ski Parade & Balloons!",
+        eyebrow: "Gran Festival de Invierno",
+        message: "¡Final festivo: fuegos artificiales, descenso de antorchas y globos!",
         iconKey: "fireworks_mortar_f0",
       });
       return true;
@@ -5401,8 +5413,8 @@
       this._syncShowcaseButton(active);
       if (active) {
         this.showToast({
-          eyebrow: "60 FPS Showcase Tour",
-          message: "Gliding across Winter Festival Square, Waterfalls & Matterhorn Summit ([C] or pan to exit).",
+          eyebrow: "Recorrido panorámico",
+          message: "Sobrevolando la plaza festiva, las cascadas y la cumbre ([C] o arrastra para salir).",
           iconKey: "sphinx_observatory_2x2_se_f0",
         });
       }
@@ -5438,7 +5450,7 @@
       const cash = Math.max(0, Math.round(this._getCash()));
       for (const entry of this._cardElsById.values()) {
         const item = entry.item;
-        const wantCost = flag ? "FREE" : entry.paidCostText || `$${item.cost}`;
+        const wantCost = flag ? "GRATIS" : entry.paidCostText || `$${item.cost}`;
         if (entry.costBadgeEl && entry.costText !== wantCost) {
           entry.costText = wantCost;
           this._setText(entry.costBadgeEl, wantCost);
@@ -5513,7 +5525,7 @@
       if (this.dom.mobSoundLabel) {
         this._setText(
           this.dom.mobSoundLabel,
-          muted ? "\uD83D\uDD07 Muted" : "\uD83D\uDD0A Sound On"
+          muted ? "\uD83D\uDD07 Silenciado" : "\uD83D\uDD0A Sonido activado"
         );
       }
       if (this.dom.mobBtnSound) {
@@ -5553,8 +5565,8 @@
       if (this.audio && typeof this.audio.playClick === "function") this.audio.playClick();
       const dataUrl = this.renderer.exportDioramaPNG();
       this.showToast({
-        eyebrow: "1:1 Mountain Panorama Saved",
-        message: "Exported crisp full-resort pixel-art PNG!",
+        eyebrow: "Panorama alpino guardado",
+        message: "¡Captura PNG completa exportada en arte de píxeles!",
       });
       return dataUrl;
     }
@@ -5562,7 +5574,7 @@
     // -------------------------------------------------------------------------
     // 11. Resort Guide Drawer, Live Stats & Toast Notifications
     // -------------------------------------------------------------------------
-    showToast({ eyebrow = "Alpine Peak Dispatch", message = "", reward = "", iconKey = null }) {
+    showToast({ eyebrow = "Aviso de Alpine Peak", message = "", reward = "", iconKey = null }) {
       if (this.thumbMode || !this.dom.toastContainer || !message) return;
 
       while (this.dom.toastContainer.children.length >= 3) {
@@ -5634,8 +5646,8 @@
           if (ch.id) this._knownCompletedChallenges.add(ch.id);
           const bonus = evt.reward || ch.reward || 450;
           this.showToast({
-            eyebrow: "Resort Milestone Unlocked",
-            message: ch.title || evt.title || "Alpine Milestone Complete!",
+            eyebrow: "Hito de la estación desbloqueado",
+            message: ch.title || evt.title || "¡Hito alpino completado!",
             reward: `+$${bonus}`,
             iconKey: "grand_hotel_2x2_se_f0",
           });
@@ -5646,14 +5658,14 @@
           this.refreshUI(true, false);
         } else if (evt.type === "train_arrival") {
           this.showToast({
-            eyebrow: "Bernina Express Arrived",
-            message: `${evt.passengers || 6} new travelers stepped onto the valley platform!`,
+            eyebrow: "Llegada del Bernina Express",
+            message: `¡${evt.passengers || 6} nuevos viajeros bajaron al andén del valle!`,
             iconKey: "alpine_train_sw_f0",
           });
         } else if (evt.type === "heli_arrival") {
           this.showToast({
-            eyebrow: "Summit VIP Heli-Drop",
-            message: "VIP powder skiers touched down at the Summit Helipad!",
+            eyebrow: "Llegada VIP en helicóptero",
+            message: "¡Esquiadores VIP aterrizaron en el helipuerto de cumbre!",
             reward: evt.reward ? `+$${evt.reward}` : "+$120",
             iconKey: "vip_helicopter_sw_f0",
           });
@@ -5712,7 +5724,7 @@
       if (Array.isArray(raw) && raw.length > 0) {
         return raw.map((c, idx) => ({
           id: c.id || `m_${idx}`,
-          title: c.title || c.name || "Resort Milestone",
+          title: c.title || c.name || "Hito de la estación",
           desc: c.desc || c.description || "",
           reward: c.reward || c.bonus || 450,
           completed: Boolean(c.completed || c.unlocked),
@@ -5732,15 +5744,15 @@
 
       this._setText(
         this.dom.guideSubtitle,
-        `${doneCount} of ${challenges.length} Resort Milestones Completed \u00B7 \u2605 ${stats.resortRating.toFixed(1)} Rating`
+        `${doneCount} de ${challenges.length} hitos completados \u00B7 \u2605 ${stats.resortRating.toFixed(1)} valoración`
       );
       if (this.dom.milestonesEyebrow) {
-        this._setText(this.dom.milestonesEyebrow, `Resort Milestones (${challenges.length})`);
+        this._setText(this.dom.milestonesEyebrow, `Hitos de la estación (${challenges.length})`);
       }
 
       this._setText(
         this.dom.econCash,
-        this._isSandbox() ? "\u221E Free" : `$${Math.round(stats.cash).toLocaleString()}`
+        this._isSandbox() ? "\u221E Gratis" : `$${Math.round(stats.cash).toLocaleString()}`
       );
       this._setText(this.dom.econWarmth, `${Math.round(stats.avgWarmth)}%`);
       this._setText(this.dom.econThrill, `${Math.round(stats.avgThrill)}%`);
@@ -5749,11 +5761,11 @@
         this._setText(
           this.dom.econTrainEta,
           stats.trainEtaSec <= 1
-            ? "Swiss Train: At Platform"
-            : `Next Train: ${Math.ceil(stats.trainEtaSec)}s`
+            ? "Tren suizo: en andén"
+            : `Próximo tren: ${Math.ceil(stats.trainEtaSec)}s`
         );
       } else {
-        this._setText(this.dom.econTrainEta, "Swiss Train: Active");
+        this._setText(this.dom.econTrainEta, "Tren suizo: activo");
       }
 
       // Active Lifts & Piste Status (in-place keyed reconciliation — zero innerHTML tear-down)
@@ -5763,7 +5775,7 @@
           : [];
       const totalRuns =
         (stats.runCounts.green || 0) + (stats.runCounts.blue || 0) + (stats.runCounts.black || 0);
-      this._setText(this.dom.liftsCountMeta, `${lifts.length} Lifts \u00B7 ${totalRuns} Rated Runs`);
+      this._setText(this.dom.liftsCountMeta, `${lifts.length} remontes \u00B7 ${totalRuns} pistas`);
 
       if (this.dom.liftsStatusList) {
         if (lifts.length === 0) {
@@ -5773,7 +5785,7 @@
           if (!this._guideEmptyLiftEl) {
             const empty = document.createElement("div");
             empty.className = "challenge-card";
-            empty.innerHTML = `<div class="challenge-info"><div class="challenge-title">No Ski Lifts Operating Yet</div><div class="challenge-desc">Choose any of the 10 Lift Systems in Tab 2 and drag uphill!</div></div>`;
+            empty.innerHTML = `<div class="challenge-info"><div class="challenge-title">Aún no hay remontes en marcha</div><div class="challenge-desc">Elige cualquiera de los 10 remontes en la pestaña 2 y arrastra cuesta arriba.</div></div>`;
             this._guideEmptyLiftEl = empty;
           }
           if (
@@ -5803,7 +5815,7 @@
             const titleStr = lift.name || `${meta.shortName} #${idx + 1}`;
             const bLv = lift.baseLevel !== undefined ? lift.baseLevel : 0;
             const tLv = lift.topLevel !== undefined ? lift.topLevel : 2;
-            const subStr = `Lv ${bLv} \u2192 Lv ${tLv} \u00B7 Click to view`;
+            const subStr = `Niv. ${bLv} \u2192 Niv. ${tLv} \u00B7 Clic para ver`;
 
             let entry = this._guideLiftRows.get(key);
             if (!entry) {
@@ -5842,7 +5854,7 @@
 
               const statusEl = document.createElement("span");
               statusEl.className = "lift-status-pill";
-              statusEl.textContent = "Running";
+              statusEl.textContent = "Activo";
 
               row.appendChild(left);
               row.appendChild(statusEl);
@@ -5902,7 +5914,7 @@
 
             const rewEl = document.createElement("span");
             rewEl.className = "challenge-reward";
-            rewEl.textContent = ch.completed ? "Claimed" : `+$${ch.reward}`;
+            rewEl.textContent = ch.completed ? "Completado" : `+$${ch.reward}`;
 
             card.appendChild(info);
             card.appendChild(rewEl);
@@ -5927,7 +5939,7 @@
             }
             this._setText(entry.titleEl, `${ch.completed ? "\u2713 " : ""}${ch.title}`);
             this._setText(entry.descEl, ch.desc);
-            this._setText(entry.rewEl, ch.completed ? "Claimed" : `+$${ch.reward}`);
+            this._setText(entry.rewEl, ch.completed ? "Completado" : `+$${ch.reward}`);
           }
         }
       }
@@ -5948,7 +5960,7 @@
       if (this.dom.mobStatRating) {
         this._setText(this.dom.mobStatRating, stats.resortRating.toFixed(1));
       }
-      const cashDisplay = isSandbox ? "\u221E Free" : `$${cashRounded.toLocaleString()}`;
+      const cashDisplay = isSandbox ? "\u221E Gratis" : `$${cashRounded.toLocaleString()}`;
       if (this.dom.statCash) {
         this._setText(this.dom.statCash, cashDisplay);
       }
@@ -5997,11 +6009,11 @@
       const warmthPct = Math.max(0, Math.min(100, Math.round(stats.avgWarmth ?? 86)));
       const thrillPct = Math.max(0, Math.min(100, Math.round(stats.avgThrill ?? 88)));
       if (this.dom.hudWarmthFill) this._setFillScale(this.dom.hudWarmthFill, warmthPct);
-      if (this.dom.hudWarmthLabel) this._setText(this.dom.hudWarmthLabel, `Warmth ${warmthPct}%`);
+      if (this.dom.hudWarmthLabel) this._setText(this.dom.hudWarmthLabel, `Calor ${warmthPct}%`);
       if (this.dom.hudThrillFill) this._setFillScale(this.dom.hudThrillFill, thrillPct);
-      if (this.dom.hudThrillLabel) this._setText(this.dom.hudThrillLabel, `Thrill ${thrillPct}%`);
+      if (this.dom.hudThrillLabel) this._setText(this.dom.hudThrillLabel, `Emoción ${thrillPct}%`);
 
-      const modeText = isSandbox ? "Free-Build" : "Tycoon Mode";
+      const modeText = isSandbox ? "Modo libre" : "Modo gestión";
       if (this.dom.btnModeToggle) this.dom.btnModeToggle.classList.toggle("free-build", isSandbox);
       if (this.dom.modeLabel) this._setText(this.dom.modeLabel, modeText);
       if (this.dom.mobBtnMode) this.dom.mobBtnMode.classList.toggle("free-build", isSandbox);
@@ -6017,7 +6029,7 @@
             entry.unaffordable = unaff;
             entry.card.classList.toggle("unaffordable", unaff);
           }
-          const wantCost = isSandbox ? "FREE" : entry.paidCostText || `$${entry.item.cost}`;
+          const wantCost = isSandbox ? "GRATIS" : entry.paidCostText || `$${entry.item.cost}`;
           if (entry.costBadgeEl && entry.costText !== wantCost) {
             entry.costText = wantCost;
             this._setText(entry.costBadgeEl, wantCost);
@@ -6033,7 +6045,7 @@
           this._knownCompletedChallenges.add(ch.id);
           if (this._bootCompleted) {
             this.showToast({
-              eyebrow: "Resort Milestone Unlocked",
+              eyebrow: "Hito de la estación desbloqueado",
               message: ch.title,
               reward: `+$${ch.reward}`,
             });
@@ -6336,10 +6348,10 @@
         if (this.audio && typeof this.audio.playClick === "function") this.audio.playClick();
         const isFree = this.toggleSandbox();
         this.showToast({
-          eyebrow: isFree ? "Free-Build Sandbox Enabled" : "Resort Tycoon Economy",
+          eyebrow: isFree ? "Modo libre activado" : "Economía de la estación",
           message: isFree
-            ? "Unlimited Swiss Francs — build all 174 alpine varieties freely!"
-            : "Earn revenue from lift tickets, rentals, mountain dining & train/heli arrivals.",
+            ? "¡Presupuesto ilimitado para construir las 174 variedades alpinas!"
+            : "Gana ingresos con forfaits, alquileres, restaurantes y llegadas de tren/helicóptero.",
         });
       });
 
@@ -6606,10 +6618,10 @@
           if (this.audio && typeof this.audio.playClick === "function") this.audio.playClick();
           const isFree = this.toggleSandbox();
           this.showToast({
-            eyebrow: isFree ? "Free-Build Sandbox Enabled" : "Resort Tycoon Economy",
+            eyebrow: isFree ? "Modo libre activado" : "Economía de la estación",
             message: isFree
-              ? "Unlimited Swiss Francs — build all 174 alpine varieties freely!"
-              : "Earn revenue from lift tickets, rentals, mountain dining & train/heli arrivals.",
+              ? "¡Presupuesto ilimitado para construir las 174 variedades alpinas!"
+              : "Gana ingresos con forfaits, alquileres, restaurantes y llegadas de tren/helicóptero.",
           });
         });
       }

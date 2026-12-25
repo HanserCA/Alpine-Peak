@@ -38,100 +38,100 @@
     magic_carpet: {
       zCable: 1.5, sep: 0, sag: 0.0, spacingTiles: 1.45, speedTiles: 0.85,
       aerial: false, isConveyor: true, upSprite: "ski_school_kid", dnSprite: null,
-      label: "Covered Magic Carpet",
+      label: "Cinta mágica cubierta",
     },
     cliff_funicular: {
       zCable: 2.0, sep: 0, sag: 0.0, spacingTiles: 99, speedTiles: 1.35,
       aerial: false, isFunicular: true, upSprite: "funicular_car", dnSprite: "funicular_car",
-      label: "Stepped Cliff Cog Funicular",
+      label: "Funicular de cremallera",
     },
     rope_tow: {
       zCable: 3.0, sep: 5, sag: 0.6, spacingTiles: 1.85, speedTiles: 0.96,
       aerial: false, isSurfaceTow: true, upSprite: "skier_beginner", dnSprite: null,
-      label: "Surface Rope Tow",
+      label: "Telecuerda de superficie",
     },
     tbar_lift: {
       zCable: 7.5, sep: 7, sag: 0.9, spacingTiles: 2.15, speedTiles: 1.12,
       aerial: false, isSurfaceTow: true, upSprite: "tbar_skier_pair", dnSprite: null,
-      label: "Glacier Bowl T-Bar",
+      label: "Telesquí de glaciar",
     },
     classic_2chair: {
       zCable: 11.0, sep: 10, sag: 1.5, spacingTiles: 2.25, speedTiles: 1.05,
       aerial: true, upSprite: "chairlift_rider", dnSprite: "chairlift_empty",
-      label: "Heritage Fixed-Grip 2-Chair",
+      label: "Telesilla clásico de 2 plazas",
     },
     chairlift: {
       zCable: 11.0, sep: 10, sag: 1.5, spacingTiles: 2.15, speedTiles: 1.15,
       aerial: true, upSprite: "chairlift_rider", dnSprite: "chairlift_empty",
-      label: "Detachable Quad Chairlift",
+      label: "Telesilla desembragable de 4",
     },
     bubble_6chair: {
       zCable: 11.0, sep: 10, sag: 1.5, spacingTiles: 2.35, speedTiles: 1.28,
       aerial: true, upSprite: "bubble_chair_orange", dnSprite: "bubble_chair_orange",
-      label: "Express 6-Pack Bubble Chair",
+      label: "Telesilla exprés de 6 con cúpula",
     },
     egg_gondola: {
       zCable: 14.0, sep: 12, sag: 1.5, spacingTiles: 2.65, speedTiles: 1.22,
       aerial: true, upSprite: "egg_gondola_cabin", dnSprite: "egg_gondola_cabin",
-      label: "Retro Alpine Egg Gondola",
+      label: "Telecabina retro alpina",
     },
     gondola: {
       zCable: 14.0, sep: 12, sag: 1.5, spacingTiles: 2.75, speedTiles: 1.32,
       aerial: true, upSprite: "gondola_cabin", dnSprite: "gondola_cabin",
-      label: "Red Summit Express Gondola",
+      label: "Telecabina roja Exprés Cima",
     },
     tramway_3s: {
       zCable: 16.0, sep: 13, sag: 1.5, spacingTiles: 7.5, speedTiles: 1.42,
       aerial: true, is3S: true, upSprite: "tram_cabin_3s", dnSprite: "tram_cabin_3s",
-      label: "Swiss 3S Panoramic Tramway",
+      label: "Teleférico panorámico suizo 3S",
     },
   };
 
   // Revenue, Warmth & Thrill Synergies for All Alpine Peak v2 Buildings & Amenities
   const SHOP_PRICES = {
-    ski_rental_shop: { price: 25, label: "+$25 Rental", cat: "rentals", warm: 20, thrill: 6, act: "Fitting Carving Skis" },
-    wax_tuning_shop: { price: 22, label: "+$22 Hot Wax", cat: "rentals", warm: 25, thrill: 10, act: "Hot-Waxing & Edge Tuning" },
-    lift_ticket_booth: { price: 45, label: "+$45 Lift Pass", cat: "tickets", warm: 10, thrill: 8, act: "Buying All-Mountain Lift Pass" },
-    ski_school_lodge: { price: 38, label: "+$38 Ski Lesson", cat: "tickets", warm: 45, thrill: 12, act: "Checking In at Ski School" },
-    apres_tavern: { price: 32, label: "+$32 Fondue", cat: "apres", warm: 100, thrill: 14, act: "Sharing Swiss Cheese Fondue" },
-    cheese_raclette_cellar: { price: 34, label: "+$34 Raclette", cat: "apres", warm: 100, thrill: 15, act: "Savoring Melted Gruyere Raclette" },
-    craft_brewhouse: { price: 26, label: "+$26 Alpine Ale", cat: "apres", warm: 92, thrill: 14, act: "Toasting Copper-Kettle Craft Ale" },
-    niseko_ramen_bar: { price: 28, label: "+$28 Miso Ramen", cat: "apres", warm: 100, thrill: 15, act: "Slurping Steaming Niseko Ramen" },
-    watermill_lodge: { price: 30, label: "+$30 Mill Roast", cat: "apres", warm: 96, thrill: 14, act: "Dining Beside Turning Waterwheel" },
-    waffle_hut: { price: 18, label: "+$18 Waffles", cat: "apres", warm: 90, thrill: 10, act: "Eating Hot Mountain Waffles" },
-    summit_restaurant: { price: 38, label: "+$38 Panorama", cat: "apres", warm: 100, thrill: 18, act: "Dining at Summit Glass Panorama" },
-    schirmbar_umbrella: { price: 24, label: "+$24 Gluhwein", cat: "apres", warm: 88, thrill: 16, act: "Clinking Mugs at Schirmbar" },
-    heated_patio_tables: { price: 26, label: "+$26 Patio Fondue", cat: "apres", warm: 92, thrill: 13, act: "Dining Outdoors Under Heat Lamps" },
-    christmas_market_stall: { price: 16, label: "+$16 Gingerbread", cat: "apres", warm: 76, thrill: 12, act: "Browsing Christmas Market Stall" },
-    cocoa_kiosk: { price: 12, label: "+$12 Hot Cocoa", cat: "apres", warm: 82, thrill: 8, act: "Sipping Marshmallow Hot Cocoa" },
-    chestnut_cart: { price: 14, label: "+$14 Chestnuts", cat: "apres", warm: 78, thrill: 8, act: "Buying Roasted Hot Chestnuts" },
-    alpine_bakery: { price: 16, label: "+$16 Strudel", cat: "shops", warm: 75, thrill: 9, act: "Warming Up with Apple Strudel" },
-    chocolatier_shop: { price: 24, label: "+$24 Pralines", cat: "shops", warm: 68, thrill: 12, act: "Tasting Swiss Truffle Pralines" },
-    gear_boutique: { price: 42, label: "+$42 Parka", cat: "shops", warm: 65, thrill: 11, act: "Shopping Pro Alpine Parkas" },
-    swiss_watchmaker: { price: 58, label: "+$58 Chronograph", cat: "shops", warm: 60, thrill: 16, act: "Admiring Swiss Chronographs" },
-    cowbell_souvenirs: { price: 20, label: "+$20 Cowbell", cat: "shops", warm: 55, thrill: 10, act: "Shopping Brass Alpine Cowbells" },
-    bookshop_roastery: { price: 18, label: "+$18 Espresso", cat: "shops", warm: 85, thrill: 10, act: "Reading by Espresso Roaster" },
-    grand_hotel_2x2: { price: 68, label: "+$68 Palace Suite", cat: "hotel", warm: 100, thrill: 18, act: "Checking Into Grand Edelweiss Hotel" },
-    thermal_spa_2x2: { price: 56, label: "+$56 Thermal Spa", cat: "apres", warm: 100, thrill: 20, act: "Soaking at Copper-Dome Thermal Spa" },
-    base_lodge_2x2: { price: 36, label: "+$36 Base Lodge", cat: "apres", warm: 100, thrill: 15, act: "Warming Up at Clock-Tower Base Lodge" },
-    chalet_bnb: { price: 46, label: "+$46 Chalet B&B", cat: "hotel", warm: 100, thrill: 14, act: "Resting at Frescoed Chalet B&B" },
-    aframe_cabin: { price: 40, label: "+$40 A-Frame", cat: "hotel", warm: 100, thrill: 14, act: "Cozying Up in Pine A-Frame Cabin" },
-    stargaze_igloo: { price: 52, label: "+$52 Glass Igloo", cat: "hotel", warm: 100, thrill: 20, act: "Stargazing in Geodesic Dome Igloo" },
-    ice_hotel_suite: { price: 55, label: "+$55 Ice Suite", cat: "hotel", warm: 92, thrill: 22, act: "Marveling Inside Sculpted Ice Hotel" },
-    cedar_hottub: { price: 22, label: "+$22 Hot Tub", cat: "apres", warm: 100, thrill: 18, act: "Soaking in Steaming Cedar Hot Tub" },
-    barrel_sauna: { price: 24, label: "+$24 Sauna", cat: "apres", warm: 100, thrill: 16, act: "Relaxing in Cedar Steam Sauna" },
-    firepit_lounge: { price: 12, label: "+$12 Spiced Cider", cat: "apres", warm: 90, thrill: 10, act: "Warming Hands by Stone Firepit" },
-    eagles_nest_skywalk: { price: 20, label: "+$20 Skywalk", cat: "shops", warm: 45, thrill: 24, act: "Stepping Out on Glass Summit Skywalk" },
+    ski_rental_shop: { price: 25, label: "+$25 Alquiler", cat: "rentals", warm: 20, thrill: 6, act: "Ajustando esquís de carving" },
+    wax_tuning_shop: { price: 22, label: "+$22 Encerado", cat: "rentals", warm: 25, thrill: 10, act: "Encerando en caliente y afilando cantos" },
+    lift_ticket_booth: { price: 45, label: "+$45 Forfait", cat: "tickets", warm: 10, thrill: 8, act: "Comprando forfait para toda la montaña" },
+    ski_school_lodge: { price: 38, label: "+$38 Clase", cat: "tickets", warm: 45, thrill: 12, act: "Registrándose en la escuela de esquí" },
+    apres_tavern: { price: 32, label: "+$32 Fondue", cat: "apres", warm: 100, thrill: 14, act: "Compartiendo fondue de queso suizo" },
+    cheese_raclette_cellar: { price: 34, label: "+$34 Raclette", cat: "apres", warm: 100, thrill: 15, act: "Saboreando raclette de Gruyère fundido" },
+    craft_brewhouse: { price: 26, label: "+$26 Cerveza alpina", cat: "apres", warm: 92, thrill: 14, act: "Brindando con cerveza artesanal" },
+    niseko_ramen_bar: { price: 28, label: "+$28 Ramen miso", cat: "apres", warm: 100, thrill: 15, act: "Disfrutando un ramen Niseko humeante" },
+    watermill_lodge: { price: 30, label: "+$30 Asado", cat: "apres", warm: 96, thrill: 14, act: "Comiendo junto a la rueda del molino" },
+    waffle_hut: { price: 18, label: "+$18 Gofres", cat: "apres", warm: 90, thrill: 10, act: "Comiendo gofres calientes de montaña" },
+    summit_restaurant: { price: 38, label: "+$38 Panorámico", cat: "apres", warm: 100, thrill: 18, act: "Cenando en el mirador acristalado" },
+    schirmbar_umbrella: { price: 24, label: "+$24 Glühwein", cat: "apres", warm: 88, thrill: 16, act: "Brindando en el bar Schirmbar" },
+    heated_patio_tables: { price: 26, label: "+$26 Fondue en terraza", cat: "apres", warm: 92, thrill: 13, act: "Comiendo al aire libre bajo calefactores" },
+    christmas_market_stall: { price: 16, label: "+$16 Jengibre", cat: "apres", warm: 76, thrill: 12, act: "Recorriendo el puesto navideño" },
+    cocoa_kiosk: { price: 12, label: "+$12 Chocolate", cat: "apres", warm: 82, thrill: 8, act: "Tomando chocolate caliente con nubes" },
+    chestnut_cart: { price: 14, label: "+$14 Castañas", cat: "apres", warm: 78, thrill: 8, act: "Comprando castañas asadas calientes" },
+    alpine_bakery: { price: 16, label: "+$16 Strudel", cat: "shops", warm: 75, thrill: 9, act: "Entrando en calor con strudel de manzana" },
+    chocolatier_shop: { price: 24, label: "+$24 Pralinés", cat: "shops", warm: 68, thrill: 12, act: "Probando pralinés de trufa suiza" },
+    gear_boutique: { price: 42, label: "+$42 Parka", cat: "shops", warm: 65, thrill: 11, act: "Comprando parkas alpinas profesionales" },
+    swiss_watchmaker: { price: 58, label: "+$58 Cronógrafo", cat: "shops", warm: 60, thrill: 16, act: "Admirando cronógrafos suizos" },
+    cowbell_souvenirs: { price: 20, label: "+$20 Cencerro", cat: "shops", warm: 55, thrill: 10, act: "Comprando cencerros alpinos de latón" },
+    bookshop_roastery: { price: 18, label: "+$18 Espresso", cat: "shops", warm: 85, thrill: 10, act: "Leyendo junto al tostador de café" },
+    grand_hotel_2x2: { price: 68, label: "+$68 Suite Real", cat: "hotel", warm: 100, thrill: 18, act: "Registrándose en el Gran Hotel Edelweiss" },
+    thermal_spa_2x2: { price: 56, label: "+$56 Spa termal", cat: "apres", warm: 100, thrill: 20, act: "Relajándose en el spa de cúpula de cobre" },
+    base_lodge_2x2: { price: 36, label: "+$36 Refugio base", cat: "apres", warm: 100, thrill: 15, act: "Entrando en calor en el refugio del reloj" },
+    chalet_bnb: { price: 46, label: "+$46 Chalet B&B", cat: "hotel", warm: 100, thrill: 14, act: "Descansando en el chalet con frescos" },
+    aframe_cabin: { price: 40, label: "+$40 Cabaña A", cat: "hotel", warm: 100, thrill: 14, act: "Disfrutando la cabaña de pino en A" },
+    stargaze_igloo: { price: 52, label: "+$52 Iglú cristal", cat: "hotel", warm: 100, thrill: 20, act: "Observando estrellas en el iglú geodésico" },
+    ice_hotel_suite: { price: 55, label: "+$55 Suite hielo", cat: "hotel", warm: 92, thrill: 22, act: "Asombrándose dentro del hotel de hielo" },
+    cedar_hottub: { price: 22, label: "+$22 Jacuzzi", cat: "apres", warm: 100, thrill: 18, act: "Remojándose en jacuzzi de cedro humeante" },
+    barrel_sauna: { price: 24, label: "+$24 Sauna", cat: "apres", warm: 100, thrill: 16, act: "Relajándose en la sauna de vapor de cedro" },
+    firepit_lounge: { price: 12, label: "+$12 Sidra", cat: "apres", warm: 90, thrill: 10, act: "Calentando manos junto a la hoguera" },
+    eagles_nest_skywalk: { price: 20, label: "+$20 Pasarela", cat: "shops", warm: 45, thrill: 24, act: "Asomándose a la pasarela de cristal" },
     // v3 Landmarks, Winter Festival & Mountain Attractions
-    festival_ferris_wheel_2x2: { price: 32, label: "+$32 Ferris Wheel", cat: "apres", warm: 72, thrill: 38, act: "Soaring High on the Timber Gondola Ferris Wheel" },
-    sphinx_observatory_2x2: { price: 38, label: "+$38 Observatory", cat: "tickets", warm: 88, thrill: 34, act: "Stargazing from the Lv 4 Sphinx Observatory Dome" },
-    glockenspiel_tower: { price: 18, label: "+$18 Clock Chime", cat: "shops", warm: 65, thrill: 18, act: "Watching Golden Glockenspiel Clockwork Figures" },
-    raclette_hearth_stall: { price: 24, label: "+$24 Fire Raclette", cat: "apres", warm: 98, thrill: 16, act: "Savoring Open-Fire Copper Wheel Raclette" },
-    winter_carousel: { price: 22, label: "+$22 Carousel", cat: "apres", warm: 70, thrill: 28, act: "Riding Painted Horses on the Winter Carousel" },
-    gluhwein_pyramid: { price: 20, label: "+$20 Gluhwein", cat: "apres", warm: 95, thrill: 18, act: "Sipping Mulled Wine at the Spinning Weihnachtspyramide" },
-    ice_palace_arch: { price: 24, label: "+$24 Ice Palace", cat: "apres", warm: 60, thrill: 30, act: "Exploring Illuminated Turquoise Ice-Palace Turrets" },
-    gondola_dj_booth: { price: 26, label: "+$26 DJ Party", cat: "apres", warm: 84, thrill: 34, act: "Dancing in Ski Boots at the Upcycled Gondola DJ Booth" },
-    snow_cinema_screen: { price: 20, label: "+$20 Snow Cinema", cat: "apres", warm: 86, thrill: 22, act: "Watching Ski Films Under Tartan Blankets at Snow Cinema" },
+    festival_ferris_wheel_2x2: { price: 32, label: "+$32 Noria", cat: "apres", warm: 72, thrill: 38, act: "Subiendo a lo alto de la noria de madera" },
+    sphinx_observatory_2x2: { price: 38, label: "+$38 Observatorio", cat: "tickets", warm: 88, thrill: 34, act: "Observando estrellas desde el Observatorio Esfinge" },
+    glockenspiel_tower: { price: 18, label: "+$18 Carrillón", cat: "shops", warm: 65, thrill: 18, act: "Contemplando las figuras del reloj Glockenspiel" },
+    raclette_hearth_stall: { price: 24, label: "+$24 Raclette al fuego", cat: "apres", warm: 98, thrill: 16, act: "Probando raclette fundida a la brasa" },
+    winter_carousel: { price: 22, label: "+$22 Tiovivo", cat: "apres", warm: 70, thrill: 28, act: "Montando en el tiovivo invernal" },
+    gluhwein_pyramid: { price: 20, label: "+$20 Glühwein", cat: "apres", warm: 95, thrill: 18, act: "Bebiendo vino caliente en la pirámide giratoria" },
+    ice_palace_arch: { price: 24, label: "+$24 Palacio hielo", cat: "apres", warm: 60, thrill: 30, act: "Explorando las torres iluminadas del palacio de hielo" },
+    gondola_dj_booth: { price: 26, label: "+$26 Fiesta DJ", cat: "apres", warm: 84, thrill: 34, act: "Bailando con botas de esquí en la cabina DJ" },
+    snow_cinema_screen: { price: 20, label: "+$20 Cine nieve", cat: "apres", warm: 86, thrill: 22, act: "Viendo cine de esquí bajo mantas de cuadros" },
   };
 
   const HOTEL_IDS = new Set([
@@ -215,15 +215,15 @@
   const MAX_TORCH_EMBERS = 96;
   const MAX_FINALE_SCHEDULE = 24;
   const PARK_FEATURE_BONUSES = {
-    park_kicker: { jumpZ: 2.9, bonus: 18, label: "Indy Grab! +$18", actLabel: "Landing Indy Grab!" },
-    big_air_kicker: { jumpZ: 4.1, bonus: 28, label: "Cork 720 Big Air! +$28", actLabel: "Landing Cork 720 Big Air!" },
-    stunt_airbag: { jumpZ: 3.6, bonus: 24, label: "Backflip to Airbag! +$24", actLabel: "Landing Backflip to Airbag!" },
-    park_rail: { jumpZ: 1.2, bonus: 14, label: "50-50 Rail Grind! +$14", actLabel: "Landing 50-50 Rail Grind!" },
-    rainbow_cbox: { jumpZ: 1.9, bonus: 22, label: "Rainbow Box Press! +$22", actLabel: "Landing Rainbow Box Press!" },
-    kinked_stair_rail: { jumpZ: 1.5, bonus: 20, label: "Kinked Rail Slide! +$20", actLabel: "Landing Kinked Rail Slide!" },
-    timber_wallride: { jumpZ: 2.4, bonus: 22, label: "Timber Wallride! +$22", actLabel: "Landing Timber Wallride!" },
-    halfpipe_wall: { jumpZ: 3.2, bonus: 24, label: "Superpipe Alley-Oop! +$24", actLabel: "Landing Superpipe Alley-Oop!" },
-    boardercross_berm: { jumpZ: 1.0, bonus: 16, label: "Banked Berm Carve! +$16", actLabel: "Landing Banked Berm Carve!" },
+    park_kicker: { jumpZ: 2.9, bonus: 18, label: "¡Indy Grab! +$18", actLabel: "¡Aterrizando Indy Grab!" },
+    big_air_kicker: { jumpZ: 4.1, bonus: 28, label: "¡Cork 720 Big Air! +$28", actLabel: "¡Aterrizando Cork 720 Big Air!" },
+    stunt_airbag: { jumpZ: 3.6, bonus: 24, label: "¡Mortal atrás al airbag! +$24", actLabel: "¡Aterrizando mortal al airbag!" },
+    park_rail: { jumpZ: 1.2, bonus: 14, label: "¡Grind 50-50 en baranda! +$14", actLabel: "¡Aterrizando grind 50-50!" },
+    rainbow_cbox: { jumpZ: 1.9, bonus: 22, label: "¡Cajón arcoíris! +$22", actLabel: "¡Deslizando por cajón arcoíris!" },
+    kinked_stair_rail: { jumpZ: 1.5, bonus: 20, label: "¡Baranda angular! +$20", actLabel: "¡Aterrizando baranda angular!" },
+    timber_wallride: { jumpZ: 2.4, bonus: 22, label: "¡Wallride de madera! +$22", actLabel: "¡Aterrizando wallride!" },
+    halfpipe_wall: { jumpZ: 3.2, bonus: 24, label: "¡Alley-oop en superpipe! +$24", actLabel: "¡Aterrizando en superpipe!" },
+    boardercross_berm: { jumpZ: 1.0, bonus: 16, label: "¡Peralte de vértigo! +$16", actLabel: "¡Trazando peralte!" },
   };
 
   // Pre-expanded O(1) lookup table across all directional/variant suffixes (zero hot-path RegExp)
@@ -268,85 +268,85 @@
   const CHALLENGE_DEFS = [
     {
       id: "first_chairlift",
-      title: "First Mountain Lift",
-      description: "Operate at least 1 Uphill Lift (Carpet, Chair, Gondola, Tram, or Funicular)",
+      title: "Primer remonte",
+      description: "Opera al menos 1 remonte (cinta, telesilla, telecabina, teleférico o funicular)",
       reward: 400,
       icon: "chairlift_base_ns",
     },
     {
       id: "summit_cableway",
-      title: "High-Summit Cableway",
-      description: "Run a Gondola, Bubble 6-Chair, or 3S Tramway reaching Lv 3+ summit slopes",
+      title: "Teleférico de alta cima",
+      description: "Opera una telecabina, telesilla de 6 o teleférico 3S hasta laderas de nivel 3+",
       reward: 650,
       icon: "tramway_3s_base_ns",
     },
     {
       id: "diverse_lift_fleet",
-      title: "Grand Swiss Lift Network",
-      description: "Operate 4+ distinct uphill lift systems simultaneously across the mountain",
+      title: "Gran red suiza de remontes",
+      description: "Opera 4 o más sistemas distintos de remontes simultáneamente en la montaña",
       reward: 750,
       icon: "bubble_6chair_base_ns",
     },
     {
       id: "fresh_corduroy",
-      title: "Fresh Corduroy & Winch Crew",
-      description: "Maintain 28+ Groomed Piste or Chute tiles at 84%+ corduroy quality",
+      title: "Pana fresca y equipo winch",
+      description: "Mantén 28+ casillas de pista pisada o corredor con 84%+ de calidad",
       reward: 450,
       icon: "groomer_garage",
     },
     {
       id: "terrain_park_shredders",
-      title: "X-Games Freestyle Park",
-      description: "Land 8+ freestyle tricks on Kickers, Big Air, Airbags, C-Boxes, or Halfpipes",
+      title: "Snowpark freestyle X-Games",
+      description: "Completa 8+ trucos en saltos, Big Air, airbags, cajones o halfpipes",
       reward: 550,
       icon: "big_air_kicker_sw",
     },
     {
       id: "ski_school_ducklings",
-      title: "Duckling Ski-School Parade",
-      description: "Lead Ski-School Duckling squads along gentle runs with a Magic Carpet or School Lodge",
+      title: "Desfile de patitos de esquí",
+      description: "Guía grupos de la escuela por pistas suaves con cinta mágica o refugio escolar",
       reward: 500,
       icon: "ski_school_lodge",
     },
     {
       id: "winter_lake_festival",
-      title: "Frozen Lake Hockey & Curling",
-      description: "Host live 3v3 Pond Hockey & Ice Curling on Frozen Lake / Rink Pads",
+      title: "Hockey y curling en lago helado",
+      description: "Organiza partidos de hockey 3v3 y curling en el lago helado o pista",
       reward: 550,
       icon: "pond_hockey_goal_ns",
     },
     {
       id: "flagship_triad",
-      title: "Grand Alpine Landmarks",
-      description: "Operate 2+ Flagship 2x2 Landmarks (Grand Hotel, Thermal Spa, or Base Lodge)",
+      title: "Grandes hitos alpinos",
+      description: "Opera 2+ edificios emblemáticos 2x2 (Gran Hotel, Spa termal o Refugio base)",
       reward: 700,
       icon: "grand_hotel_2x2_sw",
     },
     {
       id: "rack_railway_viaduct",
-      title: "Glacier Express Railway",
-      description: "Run the Swiss Rack-Railway across 14+ track/viaduct tiles with a Valley Station",
+      title: "Ferrocarril Glacier Express",
+      description: "Opera el tren de cremallera por 14+ vías o viaductos con estación en el valle",
       reward: 600,
       icon: "stone_viaduct_ew",
     },
     {
       id: "vip_heli_summit",
-      title: "VIP Heli-Ski & Skywalk",
-      description: "Welcome VIP Helicopter drops at a Summit Helipad or Eagle's Nest Skywalk",
+      title: "Heliesquí VIP y mirador",
+      description: "Recibe llegadas de helicóptero VIP en un helipuerto de cima o pasarela de cristal",
       reward: 650,
       icon: "summit_helipad",
     },
     {
       id: "night_skiing_lights",
-      title: "Floodlit Night Festival",
-      description: "Illuminate pistes & promenades with 10+ Floodlights, Neon Masts, or Garlands",
+      title: "Festival nocturno iluminado",
+      description: "Ilumina pistas y paseos con 10+ focos, mástiles de neón o guirnaldas",
       reward: 500,
       icon: "neon_park_light",
     },
     {
       id: "bustling_peak_150",
-      title: "Bustling 150-Guest Peak",
-      description: "Host 150+ active skiers, rink athletes, and village guests at 4.6★+ Rating",
+      title: "Cima vibrante de 150 visitantes",
+      description: "Aloja 150+ esquiadores, atletas y visitantes con una valoración de 4.6★+",
       reward: 950,
       icon: "summit_restaurant",
     },
@@ -2272,9 +2272,9 @@
               id: car.id,
               spriteType: "funicular_car",
               category: "fleet",
-              name: "Cliff Cog Funicular",
+              name: "Funicular de acantilado",
               roleLabel: spec.label,
-              skill: "Transit",
+              skill: "Tránsito",
               heading,
               frame: 0,
               r: s.r,
@@ -2284,7 +2284,7 @@
               z: s.groundZ + 0.35,
               extraZ: 0,
               activityText: "",
-              thoughtText: "Effortless Swiss cog-rail ascent from valley to terrace!",
+              thoughtText: "¡Ascenso suizo de cremallera sin esfuerzo desde el valle!",
               warmth: 98,
               thrill: 88,
               cashSpent: 0,
@@ -2305,7 +2305,7 @@
           mv.v = s.v;
           mv.z = s.groundZ + 0.35;
           mv.hasLitCabin = true;
-          mv.activityText = car.dwell > 0 ? "Boarding Passengers at Funicular Station" : "Climbing Stepped Cliff Cog Track";
+          mv.activityText = car.dwell > 0 ? "Embarcando pasajeros en la estación" : "Subiendo por la vía de cremallera";
           this.surfaceMovers.push(mv);
           continue;
         }
@@ -2335,9 +2335,9 @@
                 id: cObj.id,
                 spriteType,
                 category: "guest",
-                name: lift.type === "tbar_lift" ? "Glacier T-Bar Pair" : "Surface Lift Rider",
+                name: lift.type === "tbar_lift" ? "Pareja en telesquí" : "Usuario de remonte",
                 roleLabel: spec.label,
-                skill: lift.type === "tbar_lift" ? "Cruiser" : "Beginner",
+                skill: lift.type === "tbar_lift" ? "Intermedio" : "Principiante",
                 heading: s.heading,
                 frame: skiFrame,
                 r: s.r,
@@ -2346,8 +2346,8 @@
                 v: s.v,
                 z: s.groundZ + (lift.type === "magic_carpet" ? 0.2 : 0.05),
                 extraZ: 0,
-                activityText: `Riding ${spec.label} Uphill`,
-                thoughtText: "Smooth glide up to the top of the piste!",
+                activityText: `Subiendo en ${spec.label}`,
+                thoughtText: "¡Subida suave hasta la cima de la pista!",
                 warmth: 90,
                 thrill: 84,
                 cashSpent: 45,
@@ -2490,8 +2490,8 @@
         spriteType,
         baseSprite: opts.baseSprite || spriteType,
         name: opts.name || this._nextGuestName(),
-        roleLabel: opts.roleLabel || "Resort Visitor",
-        skill: opts.skill || "Cruiser",
+        roleLabel: opts.roleLabel || "Visitante de la estación",
+        skill: opts.skill || "Intermedio",
         state: opts.state || "active",
         heading: opts.heading || "sw",
         maxFrames,
@@ -2531,8 +2531,8 @@
         thrill: opts.thrill ?? 84 + (uid % 15),
         cashSpent: opts.cashSpent ?? 45,
         runsCompleted: opts.runsCompleted ?? (uid % 4),
-        activityText: opts.activityText || "Exploring Alpine Peak",
-        thoughtText: opts.thoughtText || "Crisp mountain air and fresh corduroy!",
+        activityText: opts.activityText || "Explorando Alpine Peak",
+        thoughtText: opts.thoughtText || "¡Aire puro de montaña y nieve recién pisada!",
         meta: opts.meta || {},
       };
     }
@@ -2609,9 +2609,9 @@
             roleGroup: "fleet",
             role: "train",
             spriteType: "alpine_train",
-            name: "Glacier Express Rack-Train",
-            roleLabel: poi.trainIsLoop ? "Looped Mountain Rack-Railway" : "Valley Express Railway",
-            skill: "Transit",
+            name: "Tren de cremallera Glacier Express",
+            roleLabel: poi.trainIsLoop ? "Ferrocarril circular de montaña" : "Tren expreso del valle",
+            skill: "Tránsito",
             state: "cruising",
             r: cell.r,
             c: cell.c,
@@ -2620,8 +2620,8 @@
             heading: "se",
             hasHeadlights: true,
             hasLitCabin: true,
-            activityText: "Gliding Over Stone Viaducts & Valley Loop",
-            thoughtText: "Next stop: Alpine Peak Valley Depot!",
+            activityText: "Cruzando viaductos de piedra y el circuito del valle",
+            thoughtText: "Próxima parada: ¡estación del valle Alpine Peak!",
             meta: {
               pathPos: startIdx,
               dwellTimer: 0,
@@ -2652,11 +2652,11 @@
       // -----------------------------------------------------------------------
       const mountainQuota = Math.round(35 * scale);
       const mountainTypes = [
-        { sprite: "skier_carver", skill: "Cruiser", label: "Blue-Run Carver" },
-        { sprite: "skier_expert", skill: "Expert", label: "Black-Diamond Expert" },
-        { sprite: "snowboarder", skill: "Freestyle", label: "Terrain-Park Snowboarder" },
-        { sprite: "skier_beginner", skill: "Beginner", label: "Green-Run Skier" },
-        { sprite: "snow_tuber", skill: "Family", label: "Snow-Tubing Rider" },
+        { sprite: "skier_carver", skill: "Intermedio", label: "Esquiador de pista azul" },
+        { sprite: "skier_expert", skill: "Experto", label: "Experto de diamante negro" },
+        { sprite: "snowboarder", skill: "Freestyle", label: "Snowboarder de snowpark" },
+        { sprite: "skier_beginner", skill: "Principiante", label: "Esquiador de pista verde" },
+        { sprite: "snow_tuber", skill: "Familiar", label: "Visitante en snow-tubing" },
       ];
       const slopedPistes = poi.pisteCells.filter((p) => p.avgLv >= 0.5);
       const pistePool = slopedPistes.length > 0 ? slopedPistes : [defaultPiste];
@@ -2692,14 +2692,14 @@
             heading: i % 2 === 0 ? "sw" : "se",
             speed: spec.sprite === "skier_expert" ? 2.15 : spec.sprite === "snowboarder" ? 1.95 : 1.65,
             activityText: strolling
-              ? "Strolling Heated Village Promenade"
+              ? "Paseando por la avenida climatizada del pueblo"
               : spec.sprite === "snow_tuber"
-              ? "Spinning Down Banked Snow-Tubing Chute!"
-              : `Carving S-Turns Down ${spec.skill} Run`,
+              ? "¡Bajando girando por el tobogán de tubing!"
+              : `Bajando en giros S por pista ${spec.skill}`,
             thoughtText:
               spec.sprite === "snowboarder"
-                ? "Spotting the next Big-Air kicker and Rainbow C-Box!"
-                : "Fresh corduroy under my edges — pure Alpine bliss!",
+                ? "¡Buscando el próximo Big Air y el cajón arcoíris!"
+                : "Pana recién pisada bajo los cantos: ¡pura magia alpina!",
             meta: {
               carvePhase: i * 0.9,
               carveAmp: spec.sprite === "skier_beginner" ? 1.15 : 0.85,
@@ -2737,8 +2737,8 @@
               role: "lift_queue_skier",
               spriteType: "skier_walking",
               baseSprite: "skier_walking",
-              skill: slot % 2 === 0 ? "Cruiser" : "Expert",
-              roleLabel: "Lift Corral Skier",
+              skill: slot % 2 === 0 ? "Intermedio" : "Experto",
+              roleLabel: "Esquiador en fila del remonte",
               state: "lift_queue",
               r: qCellR,
               c: qCellC,
@@ -2748,8 +2748,8 @@
               anchorC: qCellC,
               heading: hd,
               timer: 1.6 + slot * 0.65,
-              activityText: `Queuing in Corral for ${LIFT_SPECS[base.type]?.label || "Ski Lift"}`,
-              thoughtText: "Line is moving super fast — scanning my RFID ski pass!",
+              activityText: `Haciendo fila para ${LIFT_SPECS[base.type]?.label || "remonte"}`,
+              thoughtText: "¡La fila avanza rápido, escaneando mi forfait!",
               meta: { slot, totalSlots: perQueue, liftId: base.liftId },
             })
           );
@@ -2771,7 +2771,7 @@
           role: "ski_instructor",
           spriteType: "ski_patrol",
           name: `Instructor ${["Beat", "Ursula", "Gian"][s % 3]}`,
-          roleLabel: "Swiss Ski-School Instructor",
+          roleLabel: "Instructor de escuela suiza",
           skill: "Instructor",
           state: "leading_ducklings",
           r: startCell.r,
@@ -2780,8 +2780,8 @@
           v: 4.0,
           heading: "sw",
           speed: 1.18,
-          activityText: "Leading Ski-School Duckling Wedge Turn Drill",
-          thoughtText: "Hands on knees, pizza wedge — great job, little ducklings!",
+          activityText: "Dirigiendo práctica en cuña de los patitos",
+          thoughtText: "¡Manos en las rodillas, en cuña: muy bien, pequeños!",
           meta: { squadIdx: s },
         });
         this.crew.push(leader);
@@ -2806,16 +2806,16 @@
             role: "ski_school_kid",
             spriteType: "ski_school_kid",
             baseSprite: "ski_school_kid",
-            roleLabel: `Ski-School Duckling #${k + 1}`,
-            skill: "Duckling",
+            roleLabel: `Patito de esquí #${k + 1}`,
+            skill: "Patito",
             state: "following_instructor",
             r: sample.r,
             c: sample.c,
             u: sample.u,
             v: sample.v,
             heading: sample.heading,
-            activityText: "Following Ski School Instructor!",
-            thoughtText: k % 2 === 0 ? "Pizza... French fries... Pizza!" : "Look Mom, no poles in my neon bib!",
+            activityText: "¡Siguiendo al instructor de esquí!",
+            thoughtText: k % 2 === 0 ? "¡Cuña... paralelo... cuña!" : "¡Mira mamá, sin bastones con mi peto neón!",
             meta: { lagSteps: (k + 1) * 6 },
           });
           kids.push(kid);
@@ -2837,15 +2837,15 @@
             roleGroup: "nordic",
             role: "nordic_xc_skier",
             spriteType: "nordic_xc_skier",
-            roleLabel: "Nordic Cross-Country Skier",
-            skill: "Nordic",
+            roleLabel: "Esquiador de fondo nórdico",
+            skill: "Nórdico",
             r: cell.r,
             c: cell.c,
             u: 2.5 + (i % 3) * 1.4,
             v: 2.5 + ((i + 1) % 3) * 1.4,
             speed: 1.38,
-            activityText: "Double-Poling Along Groomed Nordic Loop",
-            thoughtText: "Rhythmic kick-and-glide through silent snow-laden larches!",
+            activityText: "Avanzando por el circuito nórdico pisado",
+            thoughtText: "¡Ritmo constante entre alerces cubiertos de nieve!",
           })
         );
       }
@@ -2860,15 +2860,15 @@
             roleGroup: "nordic",
             role: "snowshoer_hiker",
             spriteType: "snowshoer_hiker",
-            roleLabel: "Backcountry Snowshoer",
-            skill: "Explorer",
+            roleLabel: "Excursionista con raquetas",
+            skill: "Explorador",
             r: cell.r,
             c: cell.c,
             u: 3.0 + (i % 3) * 1.1,
             v: 3.0 + ((i + 2) % 3) * 1.1,
             speed: 0.92,
-            activityText: cell.isCave ? "Marveling at Glowing Blue Glacier Ice Cave" : "Trekking Backcountry Powder Glade",
-            thoughtText: "Untouched pine glades and shimmering blue glacier ice!",
+            activityText: cell.isCave ? "Admirando la brillante cueva glaciar azul" : "Recorriendo claros de nieve virgen",
+            thoughtText: "¡Claros de pinos intactos y reluciente hielo glaciar!",
           })
         );
       }
@@ -2890,7 +2890,7 @@
             roleGroup: "rink",
             role: "hockey_player",
             spriteType: "hockey_player_red",
-            roleLabel: "Zermatt Red Pond-Hockey Forward",
+            roleLabel: "Delantero rojo de hockey",
             skill: "Hockey",
             r: rRed,
             c: cRed,
@@ -2898,8 +2898,8 @@
             v: 3.2 + k * 0.9,
             heading: "sw",
             speed: 1.95,
-            activityText: "Skating 3v3 Pond Hockey — Stickhandling Puck!",
-            thoughtText: "Tape-to-tape pass — top-shelf wrister incoming!",
+            activityText: "Jugando hockey 3v3: ¡controlando el disco!",
+            thoughtText: "¡Pase preciso y tiro directo a la escuadra!",
             meta: { team: "red", slot: k },
           });
           reds.push(pRed);
@@ -2912,7 +2912,7 @@
             roleGroup: "rink",
             role: "hockey_player",
             spriteType: "hockey_player_blue",
-            roleLabel: "Glacier Blue Pond-Hockey Defender",
+            roleLabel: "Defensa azul de hockey",
             skill: "Hockey",
             r: rBlue,
             c: cBlue,
@@ -2920,8 +2920,8 @@
             v: 3.4 + k * 0.8,
             heading: "ne",
             speed: 1.95,
-            activityText: "Skating 3v3 Pond Hockey — Poke-Checking!",
-            thoughtText: "Protect the crease and break out up the boards!",
+            activityText: "Jugando hockey 3v3: ¡bloqueando el pase!",
+            thoughtText: "¡Proteger la portería y salir rápido por la banda!",
             meta: { team: "blue", slot: k },
           });
           blues.push(pBlue);
@@ -2966,15 +2966,15 @@
             roleGroup: "rink",
             role: "curling_player",
             spriteType: "curling_player",
-            roleLabel: isSweeper ? "Bavarian Curling Sweeper" : "Bavarian Curling Skip",
+            roleLabel: isSweeper ? "Barredor de curling" : "Capitán de curling",
             skill: "Curling",
             r: cell.r,
             c: cell.c,
             u: isSweeper ? 4.4 : 2.1,
             v: 2.6 + (i % 2) * 2.4,
             heading: isSweeper ? "sw" : "se",
-            activityText: isSweeper ? "Furiously Sweeping Ice Ahead of Granite Stone!" : "Sliding Polished Granite Curling Stone Toward Button!",
-            thoughtText: "Hurry hard!! Curl right onto the bullseye button!",
+            activityText: isSweeper ? "¡Barriendo el hielo con energía ante la piedra!" : "¡Lanzando la piedra de granito hacia la diana!",
+            thoughtText: "¡¡Rápido, rápido!! ¡Que gire justo al centro!",
           });
           this.guests.push(player);
           if (!isSweeper) {
@@ -3004,14 +3004,14 @@
               roleGroup: "rink",
               role: "ice_skater",
               spriteType: "ice_skater",
-              roleLabel: "Village Figure Skater",
-              skill: "Skater",
+              roleLabel: "Patinador artístico del pueblo",
+              skill: "Patinaje",
               r: rc.r,
               c: rc.c,
               u: 2.5 + (i % 3) * 1.4,
               v: 2.5 + ((i + 1) % 3) * 1.4,
-              activityText: "Gliding & Figure-Spinning Across Frozen Lagoon",
-              thoughtText: "Lantern reflections shimmering on freshly resurfaced ice!",
+              activityText: "Deslizándose y girando sobre la laguna helada",
+              thoughtText: "¡Los reflejos de los faroles brillan en el hielo recién pulido!",
             })
           );
         }
@@ -3025,15 +3025,15 @@
               roleGroup: "rink",
               role: "penguin_aid_skater",
               spriteType: "penguin_aid_skater",
-              roleLabel: "Junior Penguin-Aid Skater",
-              skill: "Junior",
+              roleLabel: "Patinador infantil con pingüino",
+              skill: "Infantil",
               r: rc.r,
               c: rc.c,
               u: 3.2 + i * 0.9,
               v: 3.5 + i * 0.7,
               speed: 0.72,
-              activityText: "Pushing Orange Penguin Skating Aid on the Rink",
-              thoughtText: "Steady, steady — my orange penguin keeps me upright!",
+              activityText: "Empujando el pingüino naranja en la pista",
+              thoughtText: "¡Despacio, despacio: mi pingüino me mantiene en pie!",
             })
           );
         }
@@ -3048,15 +3048,15 @@
               roleGroup: "rink",
               role: "ice_fisherman",
               spriteType: "ice_fisherman",
-              roleLabel: "Alpine Lake Ice Angler",
-              skill: "Angler",
+              roleLabel: "Pescador en hielo alpino",
+              skill: "Pesca",
               r: fc.r,
               c: fc.c,
               u: 2.3 + i * 3.1,
               v: 5.8 - i * 2.2,
               heading: i % 2 === 0 ? "se" : "sw",
-              activityText: "Jigging Ice-Fishing Rod Beside Auger Hole",
-              thoughtText: "Thermos of hot tea and a nibble from an Arctic char!",
+              activityText: "Pescando con caña junto al agujero en el hielo",
+              thoughtText: "¡Termo de té caliente y una picada de trucha ártica!",
             })
           );
         }
@@ -3069,16 +3069,16 @@
             roleGroup: "fleet",
             role: "mini_zamboni",
             spriteType: "mini_zamboni",
-            name: "Olympia Mini-Zamboni",
-            roleLabel: "Lagoon Ice Resurfacer",
-            skill: "Crew",
+            name: "Mini-Zamboni Olympia",
+            roleLabel: "Pulidora de hielo de la laguna",
+            skill: "Equipo",
             r: zCell.r,
             c: zCell.c,
             u: 4.0,
             v: 4.0,
             speed: 0.95,
-            activityText: "Polishing Mirror-Glass Ice Sheet Across Rink",
-            thoughtText: "Laying down warm floodwater for silky figure-skating blades!",
+            activityText: "Puliendo el hielo hasta dejarlo como un espejo",
+            thoughtText: "¡Aplicando agua tibia para un deslizamiento sedoso!",
           })
         );
       }
@@ -3099,17 +3099,17 @@
         const [su, sv, shd] = seatOffsets[i % seatOffsets.length];
         const dishText =
           spot.id === "niseko_ramen_bar"
-            ? "Slurping Steaming Niseko Miso Ramen Outdoors!"
+            ? "¡Disfrutando ramen miso humeante al aire libre!"
             : spot.id === "waffle_hut"
-            ? "Enjoying Hot Belgian Waffles & Gluhwein on Sun Deck!"
-            : "Sharing Swiss Cheese Fondue Outdoors!";
+            ? "¡Saboreando gofres calientes y Glühwein en la terraza!"
+            : "¡Compartiendo fondue de queso suizo al sol!";
         this.guests.push(
           this._makeActor({
             category: "guest",
             roleGroup: "dining",
             role: "outdoor_diner",
             spriteType: "outdoor_diner",
-            roleLabel: "Sun-Terrace Patio Diner",
+            roleLabel: "Comensal en terraza soleada",
             skill: "Gourmet",
             r: spot.r,
             c: spot.c,
@@ -3118,7 +3118,7 @@
             heading: shd,
             warmth: 98,
             activityText: dishText,
-            thoughtText: "Bubbling Gruyere fondue under glowing patio heat lamps!",
+            thoughtText: "¡Fondue de Gruyère burbujeante bajo los calefactores!",
             meta: { spotId: spot.id },
           })
         );
@@ -3135,16 +3135,16 @@
             roleGroup: "apres",
             role: "apres_reveler",
             spriteType: "apres_reveler",
-            roleLabel: "Apres-Ski Schirmbar Reveler",
-            skill: "Apres",
+            roleLabel: "Fiestero de après-ski",
+            skill: "Après",
             r: hub.r,
             c: hub.c,
             u: clamp(4.4 + Math.cos(angle) * 2.1, 1.4, 6.8),
             v: clamp(4.4 + Math.sin(angle) * 2.1, 1.4, 6.8),
             heading: i % 2 === 0 ? "sw" : "se",
             warmth: 96,
-            activityText: "Clinking Gluhwein & Craft Steins at Apres-Ski!",
-            thoughtText: "Prost! Best powder day of the winter!",
+            activityText: "¡Brindando con Glühwein y jarras en el après-ski!",
+            thoughtText: "¡Salud! ¡El mejor día de nieve polvo del invierno!",
             meta: { hubId: hub.id },
           })
         );
@@ -3163,16 +3163,16 @@
               roleGroup: "snack_queue",
               role: "snack_queue_guest",
               spriteType: "town_shopper",
-              roleLabel: "Village Snack-Stand Shopper",
-              skill: "Foodie",
+              roleLabel: "Cliente de puesto gastronómico",
+              skill: "Gourmet",
               r: qR,
               c: qC,
               u: clamp(2.1 + slot * 1.9, 1.5, 6.6),
               v: clamp(3.6 + (slot % 2) * 0.9, 1.5, 6.6),
               heading: "ne",
               timer: 2.4 + slot * 1.5 + k * 0.9,
-              activityText: `Queuing for Fresh Treats at ${SHOP_PRICES[kiosk.id]?.act?.replace(/^[A-Za-z]+ /, "") || "Kiosk"}`,
-              thoughtText: "Can smell the roasted chestnuts, cocoa, and warm strudel!",
+              activityText: `Haciendo fila: ${SHOP_PRICES[kiosk.id]?.act || "puesto del pueblo"}`,
+              thoughtText: "¡Huele a castañas asadas, chocolate y strudel caliente!",
               meta: { kioskR: kiosk.r, kioskC: kiosk.c, kioskId: kiosk.id, slot },
             })
           );
@@ -3199,15 +3199,15 @@
             roleGroup: "snowplay",
             role: "snowball_kid",
             spriteType: "snowball_kid",
-            roleLabel: "Playful Snowball-Fight Kid",
-            skill: "Playful",
+            roleLabel: "Niño jugando a bolas de nieve",
+            skill: "Juguetón",
             r: center.r,
             c: center.c,
             u: ku,
             v: kv,
             heading: khd,
-            activityText: "Packing & Tossing Arcing Snowballs with Friends!",
-            thoughtText: "Duck behind the snowbank — incoming powder snowball!",
+            activityText: "¡Haciendo y lanzando bolas de nieve con amigos!",
+            thoughtText: "¡Cúbrete detrás del montón: allá va una bola!",
           });
           kids.push(kid);
           this.guests.push(kid);
@@ -3232,15 +3232,15 @@
             roleGroup: "snowplay",
             role: "snowman_builder",
             spriteType: "snowman_builder",
-            roleLabel: "Family Snowman Sculptor",
-            skill: "Creative",
+            roleLabel: "Escultor familiar de muñecos",
+            skill: "Creativo",
             r: sp.r,
             c: sp.c,
             u: 5.7,
             v: 2.8 + i * 1.8,
             heading: "ne",
-            activityText: "Rolling Giant Snowball & Adding Carrot Nose!",
-            thoughtText: "Just needs a wool scarf and pine-cone buttons!",
+            activityText: "¡Rodando una gran bola y poniendo la zanahoria!",
+            thoughtText: "¡Solo le falta una bufanda de lana y piñas de botones!",
           })
         );
       }
@@ -3256,16 +3256,16 @@
             roleGroup: "village",
             role: "selfie_tourist",
             spriteType: "selfie_tourist",
-            roleLabel: "Panoramic Selfie Photographer",
-            skill: "Tourist",
+            roleLabel: "Turista sacando selfies",
+            skill: "Turista",
             r: sp.r,
             c: sp.c,
             u: 5.5,
             v: 5.2 - (i % 3) * 1.2,
             heading: i % 2 === 0 ? "ne" : "nw",
             timer: 1.2 + i * 0.95,
-            activityText: `Snapping Panorama Photos at ${sp.id ? sp.id.replace(/_/g, " ") : "Summit View"}`,
-            thoughtText: "Say 'Fondue'! Wait till everyone sees this Matterhorn view!",
+            activityText: "Haciendo fotos panorámicas de la estación",
+            thoughtText: "¡Patata! ¡Qué vista tan espectacular del Cervino!",
           })
         );
       }
@@ -3280,13 +3280,13 @@
             roleGroup: "village",
             role: "parent_pulling_sled",
             spriteType: "parent_pulling_sled",
-            roleLabel: "Parent Pulling Wooden Toboggan",
-            skill: "Family",
+            roleLabel: "Familia tirando de trineo",
+            skill: "Familiar",
             r: tc.r,
             c: tc.c,
             speed: 0.95,
-            activityText: "Pulling Cozy Wooden Sled Along Village Lane",
-            thoughtText: "Next stop: hot cocoa and the twinkling holiday spruce!",
+            activityText: "Tirando del trineo de madera por el pueblo",
+            thoughtText: "¡Próxima parada: chocolate caliente y el árbol iluminado!",
           })
         );
 
@@ -3297,13 +3297,13 @@
             roleGroup: "village",
             role: "dog_walker",
             spriteType: "dog_walker",
-            roleLabel: "Alpine Dog Walker",
+            roleLabel: "Paseador de perro alpino",
             skill: "Local",
             r: dc.r,
             c: dc.c,
             speed: 1.05,
-            activityText: "Walking Happy Mountain Pup Through Snowflakes",
-            thoughtText: "He loves bounding into every fresh snowdrift!",
+            activityText: "Paseando a su perro feliz entre copos de nieve",
+            thoughtText: "¡Le encanta saltar en cada ventisquero fresco!",
           })
         );
       }
@@ -3319,16 +3319,16 @@
               roleGroup: "spa",
               role: "hottub_bather",
               spriteType: "hottub_bather",
-              roleLabel: "Thermal Spa & Hot-Tub Bather",
-              skill: "Wellness",
+              roleLabel: "Bañista de spa y jacuzzi",
+              skill: "Bienestar",
               r: hs.r,
               c: hs.c,
               u: 3.8 + (i % 2) * 0.9,
               v: 3.8 + ((i + 1) % 2) * 0.9,
               heading: i % 2 === 0 ? "sw" : "se",
               warmth: 100,
-              activityText: "Soaking in Steaming Mineral Hot Tub in Wool Beanie",
-              thoughtText: "40°C mineral steam while snowflakes melt on my nose!",
+              activityText: "Remojándose en agua termal con gorro de lana",
+              thoughtText: "¡Vapor mineral a 40°C mientras nieva suavemente!",
             })
           );
         }
@@ -3345,16 +3345,16 @@
             roleGroup: "village",
             role: "alphorn_musician",
             spriteType: "alphorn_musician",
-            roleLabel: "Traditional Swiss Alphorn Trio",
-            skill: "Musician",
+            roleLabel: "Trío de trompa alpina suiza",
+            skill: "Músico",
             r: hs.r,
             c: hs.c,
             u: 3.4 + i * 1.8,
             v: 4.5,
             heading: "sw",
             timer: 5.0 + i * 4.0,
-            activityText: "Blowing Deep Resonant Swiss Alphorn Harmonies",
-            thoughtText: "Echoing traditional Valais horn chords off the granite peaks!",
+            activityText: "Tocando armonías profundas con la trompa alpina",
+            thoughtText: "¡El eco del Valais resuena entre las cumbres de granito!",
           })
         );
       }
@@ -3374,15 +3374,15 @@
             roleGroup: "village",
             role: "traveler_luggage",
             spriteType: "traveler_luggage",
-            roleLabel: "Arriving Rail-Depot Traveler",
-            skill: "Arrival",
+            roleLabel: "Viajero recién llegado en tren",
+            skill: "Llegada",
             r: startC.r,
             c: startC.c,
             targetR: hotel.r,
             targetC: hotel.c,
             speed: 1.02,
-            activityText: `Rolling Wheeled Suitcase Toward ${hotel.id ? hotel.id.replace(/_2x2|_/g, " ") : "Chalet"}`,
-            thoughtText: "Just stepped off the Swiss cogwheel train — can't wait to check in!",
+            activityText: "Llevando su maleta rumbo al hotel alpino",
+            thoughtText: "¡Recién bajado del tren de cremallera, deseando registrarme!",
             meta: { hotelId: hotel.id || "grand_hotel_2x2" },
           })
         );
@@ -3401,14 +3401,14 @@
             roleGroup: "crew",
             role: "snow_shoveler",
             spriteType: "snow_shoveler",
-            name: `Keeper ${["Reto", "Sepp"][i % 2]}`,
-            roleLabel: "Promenade Snowkeeper",
-            skill: "Crew",
+            name: `Operario ${["Reto", "Sepp"][i % 2]}`,
+            roleLabel: "Limpiador de nieve del paseo",
+            skill: "Equipo",
             r: sc.r,
             c: sc.c,
             speed: 0.65,
-            activityText: "Shoveling Fresh Powder Off Heated Stone Steps",
-            thoughtText: "Keeping every chalet doorway crisp, dry, and slip-free!",
+            activityText: "Paleando nieve fresca en los escalones de piedra",
+            thoughtText: "¡Manteniendo cada entrada limpia, seca y segura!",
           })
         );
       }
@@ -3422,13 +3422,13 @@
           role: "groomer",
           spriteType: "piste_groomer",
           name: "PistenBully 600 Polar",
-          roleLabel: "Corduroy Piste Groomer",
-          skill: "Fleet",
+          roleLabel: "Máquina pisapistas",
+          skill: "Flota",
           r: groomHome.r,
           c: groomHome.c,
           speed: 1.15,
-          activityText: "Laying Fresh Velvet Corduroy Across Main Pistes",
-          thoughtText: "Diesel purring — sculpting 100% corduroy perfection!",
+          activityText: "Dejando pana perfecta en las pistas principales",
+          thoughtText: "¡Motor al punto: esculpiendo pistas al 100%!",
         })
       );
 
@@ -3440,14 +3440,14 @@
             roleGroup: "fleet",
             role: "winch_cat",
             spriteType: "winch_cat_yellow",
-            name: "Yellow Steep-Chute Winch Cat",
-            roleLabel: "Couloir Winch Groomer",
-            skill: "Fleet",
+            name: "Pisapistas amarilla con cabrestante",
+            roleLabel: "Pisapistas de corredores",
+            skill: "Flota",
             r: winchHome.r,
             c: winchHome.c,
             speed: 0.98,
-            activityText: "Winch-Grooming Steep Black-Diamond Mogul Couloir",
-            thoughtText: "4-ton crane winch anchored firmly to the summit ridge!",
+            activityText: "Pisando con cable el empinado corredor negro",
+            thoughtText: "¡Cabrestante de 4 toneladas anclado a la cima!",
           })
         );
       }
@@ -3460,14 +3460,14 @@
           roleGroup: "crew",
           role: "ski_patrol",
           spriteType: "ski_patrol",
-          name: "Patrol Captain Moritz",
-          roleLabel: "Mountain Rescue Ski Patrol",
-          skill: "Rescue",
+          name: "Capitán Moritz",
+          roleLabel: "Patrulla de rescate en montaña",
+          skill: "Rescate",
           r: patrolHome.r,
           c: patrolHome.c,
           speed: 1.85,
-          activityText: "Sweeping High-Mountain Couloirs & Safety Nets",
-          thoughtText: "Radio clear — watching over every beginner and expert!",
+          activityText: "Revisando corredores altos y redes de seguridad",
+          thoughtText: "¡Radio despejada: cuidando a cada esquiador!",
         })
       );
 
@@ -3478,14 +3478,14 @@
           roleGroup: "fleet",
           role: "snowmobile",
           spriteType: "snowmobile",
-          name: "Rescue Lynx Snowmobile",
-          roleLabel: "Rapid-Response Patrol Sled",
-          skill: "Rescue",
+          name: "Motonieve de rescate Lynx",
+          roleLabel: "Unidad rápida de patrulla",
+          skill: "Rescate",
           r: sledPad.r,
           c: sledPad.c,
           speed: 2.15,
-          activityText: "Patrolling Ridge Traverses on Rescue Snowmobile",
-          thoughtText: "Ready to zip to any yard-sale wipeout in seconds!",
+          activityText: "Patrullando la cresta en motonieve de rescate",
+          thoughtText: "¡Listo para acudir a cualquier caída en segundos!",
         })
       );
 
@@ -3497,15 +3497,15 @@
           roleGroup: "fleet",
           role: "horse_sleigh",
           spriteType: "horse_sleigh",
-          name: "Zermatt Velvet Horse-Sleigh",
-          roleLabel: "Scenic Village Sleigh Tour",
-          skill: "Transit",
+          name: "Trineo de caballos Zermatt",
+          roleLabel: "Paseo panorámico en trineo",
+          skill: "Tránsito",
           r: sleighHome.r,
           c: sleighHome.c,
           speed: 1.08,
           timer: 9.0,
-          activityText: "Trotting Jingling Horse-Drawn Sleigh Along Village Avenue",
-          thoughtText: "Wool lap-blankets and silver sleigh bells in the twilight!",
+          activityText: "Recorriendo la avenida del pueblo al trote",
+          thoughtText: "¡Mantas de lana y cascabeles de plata al atardecer!",
         })
       );
 
@@ -3517,15 +3517,15 @@
             roleGroup: "fleet",
             role: "ski_shuttle_bus",
             spriteType: "ski_shuttle_bus",
-            name: "E-Alpin Ski-Shuttle Bus",
-            roleLabel: "Zero-Emission Resort Shuttle",
-            skill: "Transit",
+            name: "Lanzadera eléctrica E-Alpin",
+            roleLabel: "Autobús sin emisiones",
+            skill: "Tránsito",
             r: busHome.r,
             c: busHome.c,
             speed: 1.48,
             timer: 11.0,
-            activityText: "Shutting Skiers Between Chalets & Base Terminals",
-            thoughtText: "Whisper-quiet electric drive with heated ski racks!",
+            activityText: "Llevando esquiadores entre chalets y remontes",
+            thoughtText: "¡Silencioso motor eléctrico y portaesquís calefactados!",
           })
         );
       }
@@ -3543,14 +3543,14 @@
           roleGroup: "wildlife",
           role: "st_bernard",
           spriteType: "st_bernard",
-          name: "Barry the St. Bernard",
-          roleLabel: "Alpine Rescue Mascot Dog",
-          skill: "Mascot",
+          name: "Barry el San Bernardo",
+          roleLabel: "Perro mascota de rescate alpino",
+          skill: "Mascota",
           r: dogHome.r,
           c: dogHome.c,
           speed: 0.85,
-          activityText: "Trotting Cheerfully with Cedar Rescue Barrel",
-          thoughtText: "Woof! Plenty of ear scratches at the waffle deck!",
+          activityText: "Trotando alegre con su barril de rescate",
+          thoughtText: "¡Guau! ¡Muchas caricias en la terraza de gofres!",
         })
       );
 
@@ -3563,14 +3563,14 @@
             roleGroup: "wildlife",
             role: "alpine_ibex",
             spriteType: "alpine_ibex",
-            name: i === 0 ? "Matterhorn Bull Ibex" : "granite Ridge Ibex".replace(/^g/, "G"),
-            roleLabel: "High-Summit Alpine Ibex",
-            skill: "Wildlife",
+            name: i === 0 ? "Íbice macho del Cervino" : "Íbice de cresta de granito",
+            roleLabel: "Íbice alpino de alta cima",
+            skill: "Fauna",
             r: cc.r,
             c: cc.c,
             speed: 0.95,
-            activityText: "Bounding Effortlessly Across Lv 4 Granite Crags",
-            thoughtText: "Surveying the entire valley from the highest spire!",
+            activityText: "Saltando sin esfuerzo por riscos de nivel 4",
+            thoughtText: "¡Vigilando todo el valle desde la aguja más alta!",
           })
         );
       }
@@ -3584,16 +3584,16 @@
             roleGroup: "wildlife",
             role: "red_deer",
             spriteType: "red_deer",
-            name: i === 0 ? "Antlered Alpine Stag" : "Forest Hind Deer",
-            roleLabel: "Timberline Red Deer",
-            skill: "Wildlife",
+            name: i === 0 ? "Ciervo alpino astado" : "Cierva del bosque",
+            roleLabel: "Ciervo rojo de alta montaña",
+            skill: "Fauna",
             r: dc.r,
             c: dc.c,
             speed: 0.78,
             activityText: poi.feedingCells.length > 0
-              ? "Grazing Sweet Hay at Timber Wildlife Feeding Rack"
-              : "Foraging Quietly Beneath Frosted Larch Groves",
-            thoughtText: "Peaceful winter sanctuary at the edge of the pines!",
+              ? "Comiendo heno dulce en el comedero de madera"
+              : "Pastando tranquilo bajo los alerces nevados",
+            thoughtText: "¡Refugio invernal tranquilo junto al pinar!",
           })
         );
       }
@@ -3606,17 +3606,17 @@
             roleGroup: "wildlife",
             role: "golden_eagle",
             spriteType: "golden_eagle",
-            name: i === 0 ? "Summit Golden Eagle" : "Glacier Thermal Eagle",
-            roleLabel: "High-Altitude Golden Eagle",
-            skill: "Apex",
+            name: i === 0 ? "Águila real de cima" : "Águila termal del glaciar",
+            roleLabel: "Águila real de gran altura",
+            skill: "Cumbre",
             r: clamp(eyrie.r + 2 + i * 2, 1, n - 2),
             c: clamp(eyrie.c + (i === 0 ? -2 : 3), 1, n - 2),
             anchorR: clamp(eyrie.r + 3, 2, n - 3),
             anchorC: clamp(eyrie.c, 3, n - 4),
             extraZ: 19.4 + i * 1.1,
             phase: i * Math.PI,
-            activityText: "Soaring Wide Thermal Figure-Eights Above Summit Eyrie",
-            thoughtText: "Riding crisp updrafts high above the 3S tramway cables!",
+            activityText: "Planeando en ochos sobre el nido de la cima",
+            thoughtText: "¡Aprovechando las térmicas por encima del teleférico 3S!",
           })
         );
       }
@@ -3626,9 +3626,9 @@
       // -----------------------------------------------------------------------
       // 10a. `hot_air_balloon` (3 colorful balloons drifting across upper-mid valley, extraZ 16..20)
       const balloonNames = [
-        "Montgolfiere 'Alpenrose'",
-        "Helvetia Sky-Balloon",
-        "Matterhorn Gold Balloon",
+        "Globo «Alpenrose»",
+        "Globo celeste Helvetia",
+        "Globo dorado Cervino",
       ];
       for (let i = 0; i < 3; i++) {
         const bAnchorR = clamp(Math.round(n * (0.28 + i * 0.16)), 4, n - 6);
@@ -3643,8 +3643,8 @@
             spriteType: "hot_air_balloon",
             maxFrames: 4,
             name: balloonNames[i],
-            roleLabel: "Alpine Hot-Air Balloon",
-            skill: "Scenic",
+            roleLabel: "Globo aerostático alpino",
+            skill: "Panorámico",
             r: bAnchorR,
             c: bAnchorC,
             anchorR: bAnchorR,
@@ -3656,8 +3656,8 @@
             burnerGlow: i === 0 ? 1.0 : 0.0,
             frame: i === 0 ? 2 : i % 2,
             phase: i * 2.1,
-            activityText: i === 0 ? "Firing Propane Burner Above Sunlit Glacier Valley!" : "Drifting Peacefully Over Chalets & Spruces",
-            thoughtText: "360-degree panorama from Matterhorn crags down to the Ferris wheel!",
+            activityText: i === 0 ? "¡Encendiendo el quemador sobre el valle glaciar!" : "Flotando tranquilamente sobre chalets y abetos",
+            thoughtText: "¡Panorámica de 360° desde el Cervino hasta la noria!",
             meta: {
               baseZ: initZ,
               orbitR: 2.6 + i * 0.45,
@@ -3671,9 +3671,9 @@
 
       // 10b. `alpine_paraglider` (3 tandem paragliders launching near Lv 4 peaks in figure-8s, extraZ 11..15)
       const gliderNames = [
-        "Tandem Wing 'Adler'",
-        "Glacier Thermal Glider",
-        "Valais Sky-Paraglider",
+        "Parapente biplaza «Adler»",
+        "Planeador termal del glaciar",
+        "Parapente celeste Valais",
       ];
       const launchPool = poi.peakLaunchCells.length > 0 ? poi.peakLaunchCells : [{ r: 4, c: Math.floor(n * 0.5) }];
       for (let i = 0; i < 3; i++) {
@@ -3690,8 +3690,8 @@
             spriteType: "alpine_paraglider",
             maxFrames: 4,
             name: gliderNames[i],
-            roleLabel: "Summit Tandem Paraglider",
-            skill: "Aerial",
+            roleLabel: "Parapente biplaza de cima",
+            skill: "Aéreo",
             r: gAnchorR,
             c: gAnchorC,
             anchorR: gAnchorR,
@@ -3701,8 +3701,8 @@
             extraZ: initZ,
             groundShadowZ: initZ,
             phase: i * 2.09,
-            activityText: "Carving Banking Figure-Eights on Ridge Updrafts!",
-            thoughtText: "Nothing between our boots and the snow-dusted pines below!",
+            activityText: "¡Trazando ochos sobre las corrientes de la cresta!",
+            thoughtText: "¡Nada entre nuestras botas y los pinos nevados!",
             meta: {
               baseZ: initZ,
               figR: 2.8 + (i % 2) * 0.5,
@@ -3715,15 +3715,15 @@
       // 10c. `torchlight_skier` (Synchronized 10-instructor flare snake for Alpenglow, Night & Finale!)
       const torchNames = [
         "Instructor Kaspar",
-        "Instructor Heidi",
+        "Instructora Heidi",
         "Instructor Flurin",
-        "Instructor Seraina",
+        "Instructora Seraina",
         "Instructor Dario",
-        "Instructor Ladina",
+        "Instructora Ladina",
         "Instructor Andri",
-        "Instructor Nina",
+        "Instructora Nina",
         "Instructor Corsin",
-        "Instructor Saskia",
+        "Instructora Saskia",
       ];
       const spine = this._torchParadeWaypoints;
       const spineLen = Math.max(2, spine.length);
@@ -3739,8 +3739,8 @@
             spriteType: "torchlight_skier",
             maxFrames: 4,
             name: torchNames[i],
-            roleLabel: "Torchlight Parade Instructor",
-            skill: "Master",
+            roleLabel: "Instructor del desfile de antorchas",
+            skill: "Maestro",
             r: wp.r,
             c: wp.c,
             u: 4.0,
@@ -3749,8 +3749,8 @@
             torchGlow: 0.94,
             warmth: 98,
             thrill: 97,
-            activityText: "Carving Synchronized S-Turns in Glowing Torchlight Snake!",
-            thoughtText: "Hold exact formation — golden magnesium flares lighting the corduroy!",
+            activityText: "¡Bajando en serpiente sincronizada de antorchas!",
+            thoughtText: "¡Mantener formación: bengalas doradas iluminando la pista!",
             meta: {
               slot: i,
               spinePos: sPos,
@@ -3762,11 +3762,11 @@
 
       // 10d. `retro_neon_skier` (5 flashy 80s neon freestyle skiers ripping pistes & park kickers!)
       const neonNames = [
-        "Neon-Viper Rico",
-        "Magenta-Blaze Trixie",
+        "Víbora-Neón Rico",
+        "Destello-Magenta Trixie",
         "Turbo-Daffy Jean-Luc",
-        "Laser-Carve Bianca",
-        "Synth-Shred Sven",
+        "Corte-Láser Bianca",
+        "Synth-Rider Sven",
       ];
       for (let i = 0; i < 5; i++) {
         const pc = this._pickFrom(pistePool, i * 9 + 4, defaultPiste);
@@ -3779,8 +3779,8 @@
             baseSprite: "retro_neon_skier",
             maxFrames: 4,
             name: neonNames[i],
-            roleLabel: "80s Neon Freestyle Skier",
-            skill: "80s Neon",
+            roleLabel: "Esquiador neón de los 80",
+            skill: "Neón 80s",
             state: "skiing",
             r: pc.r,
             c: pc.c,
@@ -3789,8 +3789,8 @@
             heading: i % 2 === 0 ? "sw" : "se",
             speed: 2.08,
             thrill: 98,
-            activityText: "Ripping Hot-Dog Moguls & Popping Spread-Eagle Jumps!",
-            thoughtText: "1988 Valais Freestyle Cup vibes — watch this Daffy split!",
+            activityText: "¡Atacando baches y clavando saltos ochenteros!",
+            thoughtText: "¡Estilo Copa Freestyle 1988 — mira este salto Daffy!",
             meta: {
               carvePhase: i * 1.15,
               carveAmp: 1.05,
@@ -3806,10 +3806,10 @@
 
       // 10e. `davos_toboggan_pair` (4 parent+kid wooden sled pairs sliding gentle chutes & trudging back!)
       const sledNames = [
-        "Papa Marc & Little Leo",
-        "Mama Nadia & Mia",
-        "Uncle Stefan & Noah",
-        "Auntie Clara & Leni",
+        "Papá Marc y el pequeño Leo",
+        "Mamá Nadia y Mia",
+        "Tío Stefan y Noah",
+        "Tía Clara y Leni",
       ];
       const sledLanePool =
         poi.tubingCells.length >= 2
@@ -3830,8 +3830,8 @@
             baseSprite: "davos_toboggan_pair",
             maxFrames: 4,
             name: sledNames[i],
-            roleLabel: "Davos Wooden Sled Pair",
-            skill: "Toboggan",
+            roleLabel: "Pareja en trineo Davos",
+            skill: "Trineo",
             state: i % 2 === 0 ? "sliding" : "trudging",
             r: i % 2 === 0 ? topR : botR,
             c: topSled.c,
@@ -3845,9 +3845,9 @@
             speed: 1.62,
             activityText:
               i % 2 === 0
-                ? "Whooshing Down Banked Snow Chute on Ash-Wood Davos Sled!"
-                : "Hiking Back Up Gentle Run for Another Toboggan Slide!",
-            thoughtText: "Hold tight to the steering strap — snow spray everywhere!",
+                ? "¡Bajando veloz en trineo de madera Davos!"
+                : "¡Subiendo a pie para otra bajada en trineo!",
+            thoughtText: "¡Agárrate fuerte a la cuerda — nieve por todas partes!",
           })
         );
       }
@@ -3868,8 +3868,8 @@
             role: "husky_dogsled",
             spriteType: "husky_dogsled",
             maxFrames: 4,
-            name: i === 0 ? "Yukon Star Husky Team" : "Glacier Trail Mushers",
-            roleLabel: "Arctic Husky Dog-Sled Team",
+            name: i === 0 ? "Equipo Husky Estrella del Yukón" : "Trineo del sendero glaciar",
+            roleLabel: "Trineo de huskies árticos",
             skill: "Mushing",
             r: hc.r,
             c: hc.c,
@@ -3877,8 +3877,8 @@
             v: 3.8,
             speed: 1.44,
             timer: 10.5 + i * 5.0,
-            activityText: "Mushing Eager Siberian Huskies Along Packed Snow Trail!",
-            thoughtText: "Hike! Hike! Warm fur blankets and brass sled lantern aglow!",
+            activityText: "¡Avanzando con huskies siberianos por el sendero!",
+            thoughtText: "¡Vamos, vamos! ¡Mantas abrigadas y farol encendido!",
           })
         );
       }
@@ -3894,17 +3894,17 @@
             role: "yeti_mascot",
             spriteType: "yeti_mascot",
             maxFrames: 4,
-            name: i === 0 ? "Fluffy the Matterhorn Yeti" : "Bobo the Glacier Yeti",
-            roleLabel: "Friendly Alpine Yeti Mascot",
-            skill: "Mascot",
+            name: i === 0 ? "Fluffy, el Yeti del Cervino" : "Bobo, el Yeti glaciar",
+            roleLabel: "Mascota Yeti amistosa",
+            skill: "Mascota",
             r: yc.r,
             c: yc.c,
             u: 4.2,
             v: 3.8 + i * 1.1,
             speed: 0.82,
             timer: 3.4 + i * 2.2,
-            activityText: "Strolling Festival Plaza & High-Fiving Kids!",
-            thoughtText: "Big fluffy wave for the camera — YETI SELFIE time!",
+            activityText: "¡Paseando por la plaza y chocando manos con niños!",
+            thoughtText: "¡Gran saludo peludo para la cámara — hora del SELFIE YETI!",
             meta: { waveTimer: 0 },
           })
         );
@@ -3920,17 +3920,17 @@
             role: "festival_parade_trio",
             spriteType: "festival_parade_trio",
             maxFrames: 4,
-            name: i === 0 ? "Valais Trycheln & Accordion Trio" : "Zermatt Star-Lantern Folk Band",
-            roleLabel: "Swiss Cowbell & Accordion Trio",
-            skill: "Folk Band",
+            name: i === 0 ? "Trío de cencerros y acordeón Valais" : "Banda folclórica Zermatt",
+            roleLabel: "Trío suizo de cencerros y acordeón",
+            skill: "Folclore",
             r: fc.r,
             c: fc.c,
             u: 3.8,
             v: 4.2,
             speed: 0.76,
             timer: 5.2 + i * 3.1,
-            activityText: "Ringing Brass Trycheln Cowbells & Playing Polka Harmonies!",
-            thoughtText: "♪ ♫ Festive Alpine melodies warming the winter market!",
+            activityText: "¡Tocando cencerros de latón y polcas alpinas!",
+            thoughtText: "♪ ♫ ¡Melodías alpinas animando el mercado de invierno!",
           })
         );
       }
@@ -4008,10 +4008,10 @@
         for (let i = 0; i < chains.length; i++) totalTrackCells += chains[i].steps.length;
         const targetSleds = totalTrackCells >= 6 ? 4 : 3;
         const sledTitles = [
-          "Toboggan-Blitz Cart #1",
-          "Matterhorn Coaster #2",
-          "Eiger Express Sled #3",
-          "Glacier Rocket Cart #4",
+          "Vagón Tobogán-Blitz #1",
+          "Montaña Rusa Cervino #2",
+          "Trineo Expreso Eiger #3",
+          "Cohete Glaciar #4",
         ];
         while (this.coasterSleds.length > targetSleds) {
           this.coasterSleds.pop();
@@ -4030,16 +4030,16 @@
               spriteType: "coaster_sled",
               maxFrames: 4,
               name: sledTitles[k % sledTitles.length],
-              roleLabel: "Alpine Mountain Coaster",
-              skill: "Thrill",
+              roleLabel: "Montaña rusa alpina",
+              skill: "Emoción",
               r: st.r,
               c: st.c,
               u: 4.0,
               v: 4.0,
               heading: "sw",
               thrill: 99,
-              activityText: "Banked High-G Descent on Tubular Mountain Coaster!",
-              thoughtText: "Hands up — zero-brake gravity run through the curves!",
+              activityText: "¡Descenso a toda velocidad por los peraltes!",
+              thoughtText: "¡Manos arriba: gravedad pura en cada curva!",
               meta: {
                 chainIdx,
                 pathPos: initPos,
@@ -4080,16 +4080,16 @@
             role: "ice_artisan",
             spriteType: "ice_artisan",
             maxFrames: 4,
-            name: i === 0 ? "Master Sculptor Lukas" : "Ice Artisan Chiara",
-            roleLabel: "Crystal Ice Sculptor",
-            skill: "Artisan",
+            name: i === 0 ? "Maestro escultor Lukas" : "Artesana de hielo Chiara",
+            roleLabel: "Escultor de hielo cristalino",
+            skill: "Artesano",
             r: sp.r,
             c: sp.c,
             u: 5.5,
             v: 2.7 + (i % 2) * 2.4,
             heading: "ne",
-            activityText: "Chiseling Shimmering Glacier Ice Blocks into Festival Art!",
-            thoughtText: "Every prism facet catches the alpenglow like a diamond!",
+            activityText: "¡Tallando bloques de hielo glaciar para el festival!",
+            thoughtText: "¡Cada faceta brilla con el arrebol como un diamante!",
           })
         );
       }
@@ -4105,7 +4105,7 @@
             : [defaultPiste]
           : [];
       const targetPhotogs = photoPool.length > 0 ? (initial || photoPool.length >= 3 ? 3 : 2) : 0;
-      const photogNames = ["Action-Cam Gian", "Pro Lens Elena", "Summit Shutter Marco"];
+      const photogNames = ["Gian Cámara-Acción", "Elena Lente-Pro", "Marco Clic-Cima"];
       for (let i = existingPhotogs.length; i < targetPhotogs; i++) {
         const pp = photoPool[(i * 2) % photoPool.length];
         this.guests.push(
@@ -4116,16 +4116,16 @@
             spriteType: "slope_photographer",
             maxFrames: 4,
             name: photogNames[i % photogNames.length],
-            roleLabel: "Pro Slope Photographer",
-            skill: "Press",
+            roleLabel: "Fotógrafo profesional de pista",
+            skill: "Prensa",
             r: pp.r,
             c: pp.c,
             u: 5.8,
             v: 5.6 - (i % 3) * 1.4,
             heading: i % 2 === 0 ? "ne" : "nw",
             timer: 2.1 + i * 1.35,
-            activityText: "Framing Telephoto Action Shots Beside Terrain Park & Summit!",
-            thoughtText: "1/2000s shutter ready — catch that mid-air spread-eagle!",
+            activityText: "Captando fotos de acción junto al snowpark y la cima",
+            thoughtText: "¡Obturador a 1/2000s listo para el salto!",
             meta: { flashPulseTimer: 0 },
           })
         );
@@ -4139,8 +4139,8 @@
           roleGroup: "fleet",
           role: "vip_helicopter",
           spriteType: "vip_helicopter",
-          name: "Air-Zermatt VIP Red Heli",
-          roleLabel: "Summit Heli-Ski Charter",
+          name: "Helicóptero VIP Air-Zermatt",
+          roleLabel: "Vuelo chárter de heliesquí",
           skill: "VIP",
           r: pad.r,
           c: pad.c,
@@ -4150,8 +4150,8 @@
           v: 4.0,
           extraZ: startHigh ? 20.0 : 4.2,
           heading: "sw",
-          activityText: "Touching Down on Illuminated Summit Helipad",
-          thoughtText: "Dropping VIP powder hounds onto untouched Lv 4 bowls!",
+          activityText: "Aterrizando en el helipuerto iluminado de cima",
+          thoughtText: "¡Llevando esquiadores VIP a laderas vírgenes de nivel 4!",
           meta: { cycleTime: startHigh ? 0.0 : 9.5 }, // 28s full flight/landing cycle
         })
       );
@@ -4385,7 +4385,7 @@
           sp.meta.burnerForceTimer = 6.2;
           sp.burnerGlow = 1.0;
           sp.frame = 2 + (i % 2);
-          sp.activityText = "Festive Finale Burner Salute Above the Valley!";
+          sp.activityText = "¡Saludo festivo con quemadores sobre el valle!";
         }
       }
 
@@ -4396,10 +4396,10 @@
           const ts = this.torchlightParade[i];
           ts.meta.spinePos = (i * 0.62) % spine.length;
           ts.torchGlow = 1.0;
-          ts.activityText = "Leading Grand Finale Torchlight S-Turn Snake!";
+          ts.activityText = "¡Encabezando el gran desfile de antorchas!";
         }
         const midWp = spine[Math.floor(spine.length * 0.45)];
-        this.addFloatingPopup(midWp.r, midWp.c, "🔥 Torchlight Parade!", "#ffd54f");
+        this.addFloatingPopup(midWp.r, midWp.c, "🔥 ¡Desfile de antorchas!", "#ffd54f");
       }
 
       // Dispatch / whistle Swiss Rack-Railway train!
@@ -4409,7 +4409,7 @@
           this.train.meta.pathPos = 0;
           this.train.meta.stationLockout = 0;
         }
-        this.train.activityText = "Sounding Festive Brass Whistle Along Illuminated Viaduct!";
+        this.train.activityText = "¡Haciendo sonar el silbato sobre el viaducto iluminado!";
       }
 
       // Trigger procedural fanfare + whistle + burst SFX
@@ -4428,7 +4428,7 @@
       }
 
       const bannerCell = pads[0];
-      this.addFloatingPopup(bannerCell.r, bannerCell.c, "🎆 GRAND ALPINE FINALE!", "#fde68a");
+      this.addFloatingPopup(bannerCell.r, bannerCell.c, "🎆 ¡GRAN FINAL ALPINO!", "#fde68a");
       this._stepTorchlightParade(0);
       this._rebuildCellBuckets();
       this.emitEvent({ type: "festive_finale_started", duration: 14.0 });
@@ -4567,12 +4567,12 @@
                 ? 1.0
                 : clamp(0.86 + 0.14 * Math.sin(this.simTime * 15.0 + s.uid), 0.72, 1.0);
             if (s.meta.burnerForceTimer <= 0) {
-              s.activityText = "Firing Propane Burner Above Sunlit Glacier Valley!";
+              s.activityText = "¡Encendiendo el quemador sobre el valle glaciar!";
             }
           } else {
             s.frame = Math.floor(this.simTime * 2.4 + s.uid) % 2;
             s.burnerGlow = 0;
-            s.activityText = "Drifting Peacefully Over Chalets & Spruces";
+            s.activityText = "Flotando tranquilamente sobre chalets y abetos";
           }
           continue;
         }
@@ -4637,7 +4637,7 @@
         if (sled.meta.rideRevenueTimer <= 0) {
           sled.meta.rideRevenueTimer = 16.5 + i * 3.2;
           if (i < 2) {
-            this.earn(22, sled.r, sled.c, "🎢 +$22 Coaster Thrill!", "tickets", false);
+            this.earn(22, sled.r, sled.c, "🎢 +$22 ¡Montaña rusa!", "tickets", false);
           }
         }
       }
@@ -4853,8 +4853,8 @@
             g.spriteType = g.baseSprite;
             if (isRetroNeon) g.frame = g.frame % 4;
             g.meta.wipeoutCooldown = 18.0 + (g.uid % 12);
-            g.activityText = "Dusted Off Powder — Back Carving Downhill!";
-            g.thoughtText = "Ski Patrol checked on me — ready to shred again!";
+            g.activityText = "Se sacudió la nieve — ¡vuelve a bajar!";
+            g.thoughtText = "La patrulla comprobó que estoy bien: ¡a esquiar!";
           }
           continue;
         }
@@ -4872,9 +4872,9 @@
               g.meta.jumpDur = 0.72;
               g.meta.jumpTimer = 0.72;
               g.meta.jumpPeakZ = 3.0;
-              const popTxt = (g.uid + Math.floor(this.simTime)) % 2 === 0 ? "RADICAL!" : "DAFFY!";
+              const popTxt = (g.uid + Math.floor(this.simTime)) % 2 === 0 ? "¡BRUTAL!" : "¡DAFFY!";
               this.addFloatingPopup(g.r, g.c, popTxt, "#f472b6");
-              g.activityText = popTxt === "DAFFY!" ? "Popping 80s Airborne Daffy Split!" : "Throwing Neon Spread-Eagle Jump!";
+              g.activityText = popTxt === "¡DAFFY!" ? "¡Clavando salto Daffy de los 80!" : "¡Salto estrella neón en el aire!";
             }
           }
 
@@ -4936,11 +4936,11 @@
                 g.thrill = Math.min(100, g.thrill + 10);
                 this.tricksLanded++;
                 if (isRetroNeon) {
-                  this.earn(feat.bonus + 6, g.r, g.c, (this.tricksLanded % 2 === 0 ? "RADICAL! " : "DAFFY! ") + `+$${feat.bonus + 6}`, "tricks", false);
+                  this.earn(feat.bonus + 6, g.r, g.c, (this.tricksLanded % 2 === 0 ? "¡BRUTAL! " : "¡DAFFY! ") + `+$${feat.bonus + 6}`, "tricks", false);
                 } else if (this.tricksLanded % 2 === 1) {
                   this.earn(feat.bonus, g.r, g.c, feat.label, "tricks", false);
                 }
-                g.activityText = isRetroNeon ? "80s Neon Spread-Eagle Over Park Kicker!" : feat.actLabel || `Landing ${feat.label.split("!")[0]}!`;
+                g.activityText = isRetroNeon ? "¡Salto estrella neón sobre el kicker!" : feat.actLabel || `¡Aterrizando ${feat.label.split("!")[0]}!`;
               }
 
               // Occasional Yard-Sale Wipeout on steep/mogul slopes!
@@ -4956,8 +4956,8 @@
                 g.timer = 1.8;
                 g.spriteType = "skier_wipeout";
                 g.extraZ = 0;
-                g.activityText = "Whoops! Yard sale in deep powder!";
-                g.thoughtText = "Lost a ski in the moguls — waving to Ski Patrol!";
+                g.activityText = "¡Uy! ¡Menuda caída en nieve profunda!";
+                g.thoughtText = "Perdí un esquí en los baches — ¡llamando a patrulla!";
                 this._dispatchPatrolToWipeout(g.r, g.c);
                 continue;
               }
@@ -4991,11 +4991,11 @@
               g.targetR = shop.r;
               g.targetC = shop.c;
               g.meta.shopId = shop.id;
-              g.activityText = "Heading Into Alpine Village for Warm Apres-Ski";
+              g.activityText = "Bajando al pueblo alpino para el après-ski";
             } else {
               // Board uphill lift pass & drop onto summit / lift top!
               if (g.runsCompleted % 4 === 1) {
-                this.earn(18, g.r, g.c, "+$18 Lift Ride", "tickets", false);
+                this.earn(18, g.r, g.c, "+$18 Viaje en remonte", "tickets", false);
                 g.cashSpent += 18;
               }
               this._teleportToSummitOrPiste(g);
@@ -5039,7 +5039,7 @@
           g.spriteType = g.baseSprite;
           if (isRetroNeon) g.frame = g.frame % 4;
           this._teleportToSummitOrPiste(g);
-          g.activityText = `Carving Fresh S-Turns Down ${g.skill} Run`;
+          g.activityText = `Bajando giros frescos por pista ${g.skill}`;
         }
       }
     }
@@ -5061,7 +5061,7 @@
         nearest.targetR = r;
         nearest.targetC = c;
         nearest.timer = 4.5;
-        nearest.activityText = "Responding to Skier Yard-Sale Tumble on Piste!";
+        nearest.activityText = "¡Acudiendo a ayudar a un esquiador caído!";
       }
     }
 
@@ -5277,7 +5277,7 @@
             if (pk.isShotOnGoal) {
               this.hockeyGoals++;
               hm.goalCooldown = 9.5;
-              this.earn(20, pk.r, pk.c, "GOAL! 🏒 +$20", "rink", false);
+              this.earn(20, pk.r, pk.c, "¡GOL! 🏒 +$20", "rink", false);
               if (this.audio && typeof this.audio.playHockeyClack === "function") {
                 this.audio.playHockeyClack(true);
               }
@@ -5498,7 +5498,7 @@
             const ok = this._moveSubTile(g, dU, dV, false);
             if (!ok || g.r >= g.targetR || g.r >= n - 4) {
               g.state = "trudging";
-              g.activityText = "Hiking Back Up Gentle Run for Another Toboggan Slide!";
+              g.activityText = "¡Subiendo a pie para otra bajada en trineo!";
             }
           } else {
             this._advanceAnim(g, dt, 4.2);
@@ -5507,7 +5507,7 @@
             const ok = this._moveSubTile(g, dU, dV, false);
             if (!ok || g.r <= g.anchorR || g.r <= 2) {
               g.state = "sliding";
-              g.activityText = "Whooshing Down Banked Snow Chute on Ash-Wood Davos Sled!";
+              g.activityText = "¡Bajando veloz en trineo de madera Davos!";
             }
           }
           continue;
@@ -5531,8 +5531,8 @@
               g.timer = 6.8 + (g.uid % 3) * 1.9;
               g.meta.waveTimer = 2.0;
               g.cameraFlash = 1.0;
-              g.activityText = "Posing & Waving Fluffy Paws for a YETI SELFIE!";
-              this.earn(16, g.r, g.c, "📸 YETI SELFIE! +$16", "apres", false);
+              g.activityText = "¡Posando y saludando para un SELFIE YETI!";
+              this.earn(16, g.r, g.c, "📸 ¡SELFIE YETI! +$16", "apres", false);
               this.cameraFlashes.push({
                 id: `flash_${this._nextUid()}`,
                 r: g.r,
@@ -5605,7 +5605,7 @@
             if (this.audio && typeof this.audio.playAlphorn === "function") {
               this.audio.playAlphorn();
             }
-            this.earn(16, g.r, g.c, "♪ Alphorn Encore! +$16", "apres", false);
+            this.earn(16, g.r, g.c, "♪ ¡Bis de trompa alpina! +$16", "apres", false);
           }
           continue;
         }
@@ -5637,7 +5637,7 @@
             g.timer = 4.5;
             g.meta.slot = (g.meta.slot + 2) % 3; // front advances to kiosk, cycles smoothly!
             if (g.meta.slot === 0) {
-              const spec = SHOP_PRICES[g.meta.kioskId] || { price: 14, label: "+$14 Treat", cat: "apres" };
+              const spec = SHOP_PRICES[g.meta.kioskId] || { price: 14, label: "+$14 Dulce", cat: "apres" };
               this.earn(spec.price, g.meta.kioskR, g.meta.kioskC, spec.label, spec.cat, false);
               g.cashSpent += spec.price;
             }
@@ -5731,8 +5731,8 @@
           tr.state = "cruising";
           tr.meta.stationLockout = 3.5;
           tr.activityText = isLoop
-            ? "Climbing Stone Viaducts Around Rack-Railway Loop"
-            : "Departing Alpine Peak Valley Depot";
+            ? "Subiendo viaductos de piedra en el circuito"
+            : "Saliendo de la estación del valle Alpine Peak";
         }
         return;
       }
@@ -5784,8 +5784,8 @@
       if (tr.meta.stationLockout <= 0 && prevIdx !== stationIdx && idxA === stationIdx) {
         tr.state = "boarding";
         tr.meta.dwellTimer = 3.2;
-        tr.activityText = "Boarding Skiers & Unloading Suitcase Travelers at Valley Depot!";
-        this.earn(25, tr.r, tr.c, "🚆 +$25 Rail Express", "rail", false);
+        tr.activityText = "¡Embarcando esquiadores y viajeros en la estación!";
+        this.earn(25, tr.r, tr.c, "🚆 +$25 Tren expreso", "rail", false);
         if (this.audio && typeof this.audio.playTrainBell === "function") {
           this.audio.playTrainBell();
         }
@@ -5819,12 +5819,12 @@
             cObj.v = 4.0 - (1 - p) * 2.2;
             cObj.extraZ = 20.5 * (1 - p * p) + 0.15;
             cObj.heading = "sw";
-            cObj.activityText = "Final Approach Onto Illuminated Summit Helipad";
+            cObj.activityText = "Aproximación final al helipuerto iluminado";
           } else if (t < 14.0) {
             if (!cObj.meta.paidThisCycle) {
               cObj.meta.paidThisCycle = true;
               this.heliDrops++;
-              this.earn(120, pad.r, pad.c, "🚁 +$120 VIP Heli-Drop!", "heli", false);
+              this.earn(120, pad.r, pad.c, "🚁 +$120 ¡Heliesquí VIP!", "heli", false);
               if (this.audio && typeof this.audio.playHeliRotor === "function") {
                 this.audio.playHeliRotor();
               }
@@ -5834,7 +5834,7 @@
             cObj.u = 4.0;
             cObj.v = 4.0;
             cObj.extraZ = 0.12;
-            cObj.activityText = "Unloading VIP Powder Skiers on Summit Helipad!";
+            cObj.activityText = "¡Desembarcando esquiadores VIP en la cima!";
           } else if (t < 22.0) {
             cObj.meta.paidThisCycle = false;
             const p = (t - 14.0) / 8.0;
@@ -5844,7 +5844,7 @@
             cObj.v = 4.0 + p * 2.0;
             cObj.extraZ = 0.15 + p * p * 20.5;
             cObj.heading = "se";
-            cObj.activityText = "Lifting Off Summit Helipad Over Matterhorn Ridge";
+            cObj.activityText = "Despegando del helipuerto sobre la cresta";
           } else {
             const ang = ((t - 22.0) / 6.0) * Math.PI * 2;
             cObj.r = clamp(pad.r + 1 + Math.round(Math.sin(ang) * 2), 1, n - 2);
@@ -5853,7 +5853,7 @@
             cObj.v = 4.0;
             cObj.extraZ = 20.6;
             cObj.heading = Math.cos(ang) >= 0 ? "se" : "nw";
-            cObj.activityText = "Banking Scenic Panorama Orbit Above Summit";
+            cObj.activityText = "Sobrevuelo panorámico sobre la cima";
           }
           cObj.z = this._getSurfaceZUnits(cObj.r, cObj.c, cObj.u, cObj.v);
           continue;
@@ -5895,7 +5895,7 @@
           }
           if (cObj.timer <= 0) {
             cObj.timer = 18.0;
-            this.earn(24, cObj.r, cObj.c, "🐕 +$24 Husky Sled!", "shops", false);
+            this.earn(24, cObj.r, cObj.c, "🐕 +$24 ¡Trineo husky!", "shops", false);
           }
           continue;
         }
@@ -5916,13 +5916,13 @@
           if (cObj.timer <= 0) {
             if (cObj.role === "horse_sleigh") {
               cObj.timer = 17.0;
-              this.earn(28, cObj.r, cObj.c, "🐴 +$28 Sleigh Tour", "shops", false);
+              this.earn(28, cObj.r, cObj.c, "🐴 +$28 Paseo en trineo", "shops", false);
               if (this.audio && typeof this.audio.playSleighBells === "function") {
                 this.audio.playSleighBells();
               }
             } else {
               cObj.timer = 19.0;
-              this.earn(18, cObj.r, cObj.c, "🚌 +$18 Ski Shuttle", "tickets", false);
+              this.earn(18, cObj.r, cObj.c, "🚌 +$18 Lanzadera", "tickets", false);
             }
           }
           continue;
@@ -6041,53 +6041,53 @@
       const checks = {
         first_chairlift: {
           ok: liftCount >= 1,
-          prog: `${liftCount}/1 Lift`,
+          prog: `${liftCount}/1 remonte`,
         },
         summit_cableway: {
           ok: hasHighCableway,
-          prog: hasHighCableway ? "Lv 3+ Cableway Active" : "Build Gondola/Bubble/3S to Lv 3+",
+          prog: hasHighCableway ? "Teleférico N3+ activo" : "Construye cabina/silla 6/3S hasta N3+",
         },
         diverse_lift_fleet: {
           ok: distinctLiftTypes.size >= 4 || liftCount >= 4,
-          prog: `${Math.max(distinctLiftTypes.size, Math.min(4, liftCount))}/4 Lift Systems`,
+          prog: `${Math.max(distinctLiftTypes.size, Math.min(4, liftCount))}/4 sistemas`,
         },
         fresh_corduroy: {
           ok: poi.pisteCells.length >= 28 && this.avgPisteQuality >= 84,
-          prog: `${poi.pisteCells.length}/28 Pistes (${Math.round(this.avgPisteQuality)}%)`,
+          prog: `${poi.pisteCells.length}/28 pistas (${Math.round(this.avgPisteQuality)}%)`,
         },
         terrain_park_shredders: {
           ok: this.tricksLanded >= 8,
-          prog: `${Math.min(8, this.tricksLanded)}/8 Park Tricks`,
+          prog: `${Math.min(8, this.tricksLanded)}/8 trucos`,
         },
         ski_school_ducklings: {
           ok:
             this.ducklingSquads.length >= 1 &&
             (Boolean(poi.shopsByType.ski_school_lodge?.length) || distinctLiftTypes.has("magic_carpet")),
-          prog: `${this.ducklingSquads.length} Duckling Squads`,
+          prog: `${this.ducklingSquads.length} grupos de patitos`,
         },
         winter_lake_festival: {
           ok: Boolean(this.hockeyMatch) && this.curlingSheets.length >= 1,
-          prog: this.hockeyMatch ? "3v3 Hockey & Curling Live" : "Place Hockey Goals & Curling Lane",
+          prog: this.hockeyMatch ? "Hockey 3v3 y curling activos" : "Coloca porterías y pista de curling",
         },
         flagship_triad: {
           ok: poi.compositeCount >= 2,
-          prog: `${poi.compositeCount}/2 Flagship 2x2 Landmarks`,
+          prog: `${poi.compositeCount}/2 hitos 2x2`,
         },
         rack_railway_viaduct: {
           ok: poi.trainPath.length >= 14 && Boolean(poi.stationCell),
-          prog: `${poi.trainPath.length}/14 Rail Tiles`,
+          prog: `${poi.trainPath.length}/14 casillas de vía`,
         },
         vip_heli_summit: {
           ok: poi.helipads.length >= 1 || Boolean(poi.shopsByType.eagles_nest_skywalk?.length),
-          prog: poi.helipads.length >= 1 ? "Summit Helipad Active" : "Place Summit Helipad / Skywalk",
+          prog: poi.helipads.length >= 1 ? "Helipuerto de cima activo" : "Coloca helipuerto / pasarela",
         },
         night_skiing_lights: {
           ok: poi.lightCount >= 10,
-          prog: `${poi.lightCount}/10 Resort Lights`,
+          prog: `${poi.lightCount}/10 luces`,
         },
         bustling_peak_150: {
           ok: this.guests.length >= 150 && this.resortRating >= 4.6,
-          prog: `${this.guests.length}/150 Guests (${this.resortRating.toFixed(1)}★)`,
+          prog: `${this.guests.length}/150 visitantes (${this.resortRating.toFixed(1)}★)`,
         },
       };
 
@@ -6128,9 +6128,9 @@
           id: raw.id,
           type: raw.entityType,
           species: raw.entityType,
-          name: rider ? `${rider.name} (On Lift)` : raw.label || "Aerial Lift Carrier",
-          roleLabel: raw.label || "Alpine Cableway",
-          skillBadge: rider ? rider.skill : "Transit",
+          name: rider ? `${rider.name} (En remonte)` : raw.label || "Cabina de remonte",
+          roleLabel: raw.label || "Teleférico alpino",
+          skillBadge: rider ? rider.skill : "Tránsito",
           spriteKey: raw.spriteKey,
           r: raw.r,
           c: raw.c,
@@ -6139,8 +6139,8 @@
           worldZ: raw.worldZ,
           worldX: raw.cableWorldX,
           worldY: raw.cableWorldY + 24,
-          activityText: raw.strand === "up" ? `Ascending ${raw.label}` : `Returning on ${raw.label}`,
-          thoughtText: "Zero-drift Swiss cableway engineering above the spruces!",
+          activityText: raw.strand === "up" ? `Subiendo en ${raw.label}` : `Regresando en ${raw.label}`,
+          thoughtText: "¡Ingeniería suiza de cable por encima de los abetos!",
           warmth: rider ? Math.round(rider.warmth) : 94,
           thrill: rider ? Math.round(rider.thrill) : 88,
           cashSpent: rider ? rider.cashSpent : 45,
@@ -6157,9 +6157,9 @@
         id: raw.id,
         type: raw.spriteType,
         species: raw.spriteType,
-        name: raw.name || "Resort Visitor",
-        roleLabel: raw.roleLabel || "Alpine Visitor",
-        skillBadge: raw.skill || "Visitor",
+        name: raw.name || "Visitante de la estación",
+        roleLabel: raw.roleLabel || "Visitante alpino",
+        skillBadge: raw.skill || "Visitante",
         spriteKey,
         r: raw.r,
         c: raw.c,
@@ -6168,9 +6168,9 @@
         worldZ: (raw.z || 0) + (raw.extraZ || 0),
         worldX: wp.x,
         worldY: wp.y,
-        activityText: raw.activityText || "Exploring Alpine Peak",
-        thoughtText: raw.thoughtText || "Loving this bustling winter wonderland!",
-        bio: raw.thoughtText || "Loving this bustling winter wonderland!",
+        activityText: raw.activityText || "Explorando Alpine Peak",
+        thoughtText: raw.thoughtText || "¡Disfrutando de este animado paraíso invernal!",
+        bio: raw.thoughtText || "¡Disfrutando de este animado paraíso invernal!",
         warmth: Math.round(raw.warmth ?? 94),
         thrill: Math.round(raw.thrill ?? 90),
         cashSpent: raw.cashSpent ?? 0,
